@@ -489,6 +489,136 @@
               "correcta": 4,
               "resolucion": "Siete habitaciones ofrecen como máximo 21 camas, que no alcanzan. Con siete habitaciones de 3 camas y una de 2 se obtienen exactamente 23 camas en 8 habitaciones.",
               "nivel": 2
+            },
+            {
+              "pregunta": "En una caja hay 12 lapiceros azules, 9 negros, 7 rojos y 4 verdes, iguales al tacto. Sin mirar, ¿cuántos se deben extraer como mínimo para tener la certeza de contar con al menos 5 lapiceros de un color y al menos 3 de otro color?",
+              "opciones": [
+                "17 lapiceros",
+                "19 lapiceros",
+                "8 lapiceros",
+                "21 lapiceros",
+                "15 lapiceros"
+              ],
+              "correcta": 1,
+              "resolucion": "Se busca la mayor extracción que aún no cumple. Si ningún color llega a 5, salen 4 + 4 + 4 + 4 = 16; si uno pasa de 4, los demás se quedan en 2: 12 + 2 + 2 + 2 = 18. El peor caso es 18, así que se necesitan 18 + 1 = 19. Quien solo mira el primer caso obtiene 17.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Dos casas, A y B, están al mismo lado de una acequia recta, a 55 m y 105 m de ella, respectivamente, y la distancia en línea recta entre ambas es 130 m. Julia sale de A, recoge agua en algún punto de la acequia y la lleva a B. Si el terreno es plano y sin obstáculos, ¿cuál es la menor distancia que puede recorrer?",
+              "opciones": [
+                "280 m",
+                "160 m",
+                "240 m",
+                "185 m",
+                "200 m"
+              ],
+              "correcta": 4,
+              "resolucion": "Medida a lo largo de la acequia, la separación es √(130² − (105 − 55)²) = 120 m. Al reflejar A respecto de la acequia, el recorrido mínimo es la recta hasta B: √(120² + (55 + 105)²) = √40000 = 200 m. Ir a la acequia, volver a A y seguir a B daría 240 m.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "En un cuadrado mágico multiplicativo de 3 × 3, formado por números positivos, el producto de cada fila, cada columna y cada diagonal es el mismo. La fila superior empieza con 2 y termina con 12, y la fila central empieza con 36. ¿Cuánto suman los tres números de la fila inferior?",
+              "opciones": [
+                "43",
+                "19",
+                "23",
+                "25",
+                "31"
+              ],
+              "correcta": 3,
+              "resolucion": "Si el centro es c, el producto común es c³ y los extremos opuestos se multiplican dando c². La esquina opuesta a 12 es c²/12; la primera columna da 2 × 36 × c²/12 = c³, luego c = 6. La fila inferior es 36/12 = 3, 216/(3 × 18) = 4 y 36/2 = 18: suma 25.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Un dado común, cuyas caras opuestas suman 7, está sobre una mesa con 2 puntos arriba, 3 en la cara que mira al observador y 6 en la cara derecha. Se hace rodar sobre sus aristas, sin deslizar: dos vuelcos hacia la derecha, dos hacia el observador y uno más hacia la derecha. Al final, ¿cuánto suman los puntos de la cara superior, la que mira al observador y la derecha?",
+              "opciones": [
+                "12",
+                "11",
+                "9",
+                "10",
+                "14"
+              ],
+              "correcta": 0,
+              "resolucion": "Tras dos vuelcos a la derecha: arriba 5, frente 3, derecha 1. Dos hacia el observador invierten arriba y frente: arriba 2, frente 4, derecha 1. En el último, la cara izquierda (6) pasa arriba y el 2 pasa a la derecha; el frente no cambia: 6 + 4 + 2 = 12.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "En una tabla de 3 × 3 se escriben los números del 1 al 9 sin repetir. Los productos de las filas, de arriba abajo, son 70, 48 y 108; los de las columnas, de izquierda a derecha, son 120, 108 y 28. ¿Cuánto suman los números de las cuatro esquinas?",
+              "opciones": [
+                "26",
+                "18",
+                "19",
+                "25",
+                "20"
+              ],
+              "correcta": 2,
+              "resolucion": "La fila 1 usa 2, 5 y 7: el 5 va en la columna de 120 y el 7 en la de 28, así que es 5, 2, 7. En la columna de 28 faltan dos números de producto 4: 1 y 4; el 1 no cabe en la fila de 108. Resultan 8, 6, 1 y 3, 9, 4. Esquinas: 5 + 7 + 3 + 4 = 19.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Los números del 1 al 10 se colocan, sin repetir, en los cinco vértices y en los cinco puntos medios de los lados de un pentágono, de modo que los tres números de cada lado suman la misma cantidad S. Se afirma:<br>I. La suma de los números de los vértices es múltiplo de 5.<br>II. S puede ser igual a 20.<br>III. Si S toma su menor valor posible, en los vértices están los números del 1 al 5.<br>¿Cuáles son correctas?",
+              "opciones": [
+                "Solo I y II",
+                "Solo I y III",
+                "Solo III",
+                "Solo I",
+                "I, II y III"
+              ],
+              "correcta": 1,
+              "resolucion": "Cada vértice pertenece a dos lados: 5S = 55 + V, luego V es múltiplo de 5. Como V ≤ 10 + 9 + 8 + 7 + 6 = 40, S no pasa de 19 y II falla. El menor V es 1 + 2 + 3 + 4 + 5 = 15, con S = 14, y se logra recorriendo el contorno con 1, 10, 3, 6, 5, 7, 2, 8, 4, 9.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Un bloque macizo de madera de 6 cm de largo, 5 cm de ancho y 4 cm de alto se apoya sobre una de sus caras de 6 cm × 5 cm. Se pintan las otras cinco caras y luego se corta todo el bloque en cubitos de 1 cm de arista. ¿Cuántos cubitos tienen exactamente una cara pintada?",
+              "opciones": [
+                "84 cubitos",
+                "52 cubitos",
+                "54 cubitos",
+                "40 cubitos",
+                "36 cubitos"
+              ],
+              "correcta": 2,
+              "resolucion": "En la cara superior, sin los bordes, hay 4 × 3 = 12. En las laterales se quitan las columnas extremas y la fila de arriba, pero la fila de abajo sí cuenta, pues la base no se pintó: 2(4 × 3) + 2(3 × 3) = 42. Total: 12 + 42 = 54. Quitar también la fila de abajo da 40.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Un listón de 160 cm debe dividirse en 16 trozos de 10 cm. Cada pasada de la sierra dura 4 minutos y puede cortar a la vez hasta 3 piezas, acomodadas como convenga, cada una en un solo punto. Entre una pasada y la siguiente se emplean 2 minutos en reacomodar las piezas. Sin pérdida de material, ¿cuál es el menor tiempo para terminar el trabajo?",
+              "opciones": [
+                "34 minutos",
+                "28 minutos",
+                "88 minutos",
+                "22 minutos",
+                "36 minutos"
+              ],
+              "correcta": 0,
+              "resolucion": "Cada pasada añade a lo más 3 piezas, y al inicio solo se puede duplicar: 1, 2, 4, 7, 10, 13, 16. Son 6 pasadas y 5 pausas: 6 × 4 + 5 × 2 = 34 minutos. Duplicar siempre daría 4 pasadas y 22 minutos, pero la sierra no admite 4 ni 8 piezas a la vez.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Se quiere saber qué día de la semana fue el 1 de marzo de cierto año y se dispone de dos informaciones:<br>I. Febrero de ese año tuvo cinco jueves.<br>II. Enero de ese año tuvo cinco lunes, cinco martes y cinco miércoles.<br>Para responder con certeza:",
+              "opciones": [
+                "basta cualquiera de las dos por separado",
+                "se necesitan las dos informaciones juntas",
+                "basta la información II, pero no la I",
+                "basta la información I, pero no la II",
+                "las dos juntas todavía no son suficientes"
+              ],
+              "correcta": 3,
+              "resolucion": "Con I, febrero tuvo 29 días y fue de jueves a jueves, así que el 1 de marzo fue viernes. Con II, enero empezó en lunes y el 1 de febrero fue jueves, pero no se sabe si el año fue bisiesto: el 1 de marzo pudo ser jueves o viernes.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Una productora tiene un bidón lleno con 18 L de leche y dos jarras vacías, una de 7 L y otra de 4 L. Los recipientes no tienen marcas y no se puede desperdiciar leche. Si cada vertido de un recipiente a otro cuenta como un trasvase, ¿cuántos trasvases necesita como mínimo para que en la jarra de 7 L queden exactamente 6 L?",
+              "opciones": [
+                "4 trasvases",
+                "8 trasvases",
+                "5 trasvases",
+                "7 trasvases",
+                "6 trasvases"
+              ],
+              "correcta": 4,
+              "resolucion": "En el orden bidón, jarra de 7, jarra de 4: 18-0-0, 11-7-0, 11-3-4, 15-3-0, 15-0-3, 8-7-3, 8-6-4. Son 6 trasvases: con 3 L en la jarra de 4 L, la de 7 L llena solo puede cederle 1 L. Empezar llenando la jarra de 4 L exige más trasvases.",
+              "nivel": 3
             }
           ],
           "resumen": "La clase aborda máximos y mínimos mediante razonamiento aplicado a problemas lógicos, geométricos y algebraicos. En las situaciones lógicas se buscan configuraciones que reduzcan personas, movimientos o aperturas, y se analiza cómo aprovechar elementos compartidos. En geometría se conserva el perímetro mientras aumenta el área, y se minimizan recorridos de rebote reflejando segmentos o descomponiendo trayectorias en componentes. En álgebra se emplea la desigualdad entre media aritmética y geométrica para hallar mínimos y reconocer cuándo se alcanza la igualdad. También se presenta un método abreviado para ciertas expresiones, aplicado a ejercicios de mínimos. La idea transversal es interpretar con cuidado qué pide el problema, identificar las restricciones y razonar cómo alcanzar el máximo o mínimo solicitado.",
@@ -3728,6 +3858,136 @@
               "correcta": 0,
               "resolucion": "El exceso de peso es 5 − 3 = 2 kg. El cobro es 6 + 2 × 2 = S/ 10.",
               "nivel": 2
+            },
+            {
+              "pregunta": "En una estación meteorológica de Marcona, el sensor P envía 2 mensajes juntos cada 6 minutos y el sensor Q envía 1 mensaje cada 8 minutos. Ambos hicieron su primer envío al mismo tiempo y también coincidieron en el último. Si en total se recibieron 58 mensajes, ¿en cuántos instantes envió mensajes uno solo de los sensores?",
+              "opciones": [
+                "37",
+                "25",
+                "31",
+                "27",
+                "21"
+              ],
+              "correcta": 1,
+              "resolucion": "En T minutos: 2(T/6 + 1) + (T/8 + 1) = 58, de donde T = 120. P hizo 21 envíos y Q, 16; coincidieron cada 24 minutos, es decir, 120/24 + 1 = 6 veces. Envió uno solo en (21 − 6) + (16 − 6) = 25 instantes. Restar 6 una sola vez da 31, que incluye las coincidencias.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Un programa sigue este procedimiento:<br>1. Leer un entero positivo N y asignar C = 0.<br>2. Si N es menor que 5, mostrar C y terminar.<br>3. Si N es múltiplo de 3, reemplazarlo por N/3; si no lo es, reemplazarlo por N − 1.<br>4. Aumentar C en 1 y volver al paso 2.<br>¿Para cuántos valores de N el programa muestra 2?",
+              "opciones": [
+                "7",
+                "11",
+                "4",
+                "3",
+                "8"
+              ],
+              "correcta": 0,
+              "resolucion": "Se razona hacia atrás. Muestran 1 los que llegan a un número menor que 5 en un paso: 5, 6, 9 y 12. A estos se llega desde sus triples (15, 18, 27 y 36) o restando 1 (desde 6, 7, 10 y 13), pero 6 se descarta porque, al ser múltiplo de 3, se divide. Son 4 + 3 = 7 valores.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Con 25 fichas se forman cinco filas:<br>C H I R I<br>H I R I M<br>I R I M O<br>R I M O Y<br>I M O Y A<br>La palabra CHIRIMOYA se lee desde la C hasta la A, pasando cada vez a la ficha contigua de la derecha o de abajo. Si se retira la ficha del centro, ¿de cuántas maneras se puede leer la palabra?",
+              "opciones": [
+                "70",
+                "64",
+                "36",
+                "34",
+                "35"
+              ],
+              "correcta": 3,
+              "resolucion": "Con todas las fichas hay 8 pasos, 4 hacia la derecha y 4 hacia abajo: 8!/(4! × 4!) = 70 lecturas. Por el centro pasan 6 × 6 = 36, pues hay 6 caminos para llegar a él y 6 para seguir hasta la A. Quedan 70 − 36 = 34. Restar solo los 6 de llegada da 64.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Con palitos iguales se arman mallas rectangulares de cuadraditos cuyo lado es un palito. La malla 1 tiene 1 fila y 2 columnas; la malla 2, 2 filas y 4 columnas; la malla 3, 3 filas y 6 columnas, y así sucesivamente. Si en cierta malla se usaron 612 palitos, ¿cuántos de ellos no están en el borde de la malla?",
+              "opciones": [
+                "564 palitos",
+                "288 palitos",
+                "540 palitos",
+                "504 palitos",
+                "576 palitos"
+              ],
+              "correcta": 2,
+              "resolucion": "La malla n tiene 2n(n + 1) palitos horizontales y n(2n + 1) verticales: 4n² + 3n = 612, de donde n = 12. Mide 12 × 24 y su borde usa 2(12 + 24) = 72 palitos, así que en el interior hay 612 − 72 = 540. Restar solo 12 + 24 = 36 da 576.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Un lunes a mediodía, dos relojes de agujas marcan la hora exacta. Desde entonces, uno se adelanta 5 minutos por cada hora real y el otro se atrasa 3 minutos por cada hora real. ¿Qué hora marcarán ambos la primera vez que vuelvan a señalar la misma hora?",
+              "opciones": [
+                "6:00",
+                "4:30",
+                "7:30",
+                "12:00",
+                "1:30"
+              ],
+              "correcta": 4,
+              "resolucion": "Cada hora se separan 5 + 3 = 8 minutos y coinciden al acumular 12 horas: 720/8 = 90 horas reales. La hora real es 6:00, pero el primero lleva 90 × 5 = 450 minutos (7 h 30 min) de adelanto y marca 1:30; el segundo, con 4 h 30 min de atraso, también marca 1:30.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Un taller de cerámica empezó entre las 4 y las 5 de la tarde, cuando las agujas del reloj formaban 54° y el minutero aún no alcanzaba al horario. Terminó entre las 6 y las 7 de esa tarde, cuando formaban 84° y el minutero ya había pasado al horario. ¿Cuánto duró el taller?",
+              "opciones": [
+                "2 h 48 min",
+                "2 h 36 min",
+                "2 h 45 min",
+                "2 h 24 min",
+                "2 h 33 min"
+              ],
+              "correcta": 1,
+              "resolucion": "El minutero le gana 5,5° por minuto al horario. Desde las 4:00, 120 − 5,5m = 54 da m = 12; desde las 6:00, 5,5m − 180 = 84 da m = 48. De 4:12 a 6:48 hay 2 h 36 min. Si se supone quieto al horario, se obtienen 4:11 y 6:44, es decir, 2 h 33 min.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "En una asociación de 80 artesanos, cada uno practica al menos una de tres especialidades: 48 practican cerámica, 44 tejido y 36 platería. Los que practican exactamente dos son el cuádruple de los que practican las tres. ¿Cuántos artesanos practican una sola especialidad?",
+              "opciones": [
+                "40 artesanos",
+                "48 artesanos",
+                "8 artesanos",
+                "32 artesanos",
+                "56 artesanos"
+              ],
+              "correcta": 0,
+              "resolucion": "Sea x el número de los que practican las tres. La suma 48 + 44 + 36 = 128 excede en 48 al total, porque los de dos especialidades se cuentan una vez de más y los de tres, dos veces: 4x + 2x = 48 y x = 8. Con exactamente dos hay 32, y con una sola, 80 − 32 − 8 = 40.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Para una función de teatro en Huamanga se vendieron 50 entradas: de adulto a S/ 18, de universitario a S/ 10 y de niño a S/ 5. Se recaudaron S/ 378 y se vendió al menos una de cada tipo. Se afirma:<br>I. Se recaudó más por entradas de niño que por entradas de universitario.<br>II. Se vendieron más entradas de universitario que de adulto.<br>III. Más de la mitad de las entradas vendidas fueron de niño.<br>¿Cuáles son necesariamente verdaderas?",
+              "opciones": [
+                "Solo III",
+                "I, II y III",
+                "Solo II y III",
+                "Solo I y III",
+                "Solo II"
+              ],
+              "correcta": 2,
+              "resolucion": "Si se vendieron a, u y n entradas, al eliminar n queda 13a + 5u = 128. Las únicas ternas son (1, 23, 26) y (6, 10, 34). En ambas u es mayor que a y n supera 25. En la primera, los niños aportan S/ 130 y los universitarios S/ 230, de modo que I no es segura.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Hace 6 años, la edad de Nora era el triple de la edad de su hijo Iván. Cuando Iván tenga la edad que Nora tiene ahora, sus edades sumarán 100 años. ¿Qué edad tenía Nora cuando nació Iván?",
+              "opciones": [
+                "33 años",
+                "28 años",
+                "39 años",
+                "17 años",
+                "22 años"
+              ],
+              "correcta": 4,
+              "resolucion": "Hoy Iván tiene x y Nora, 3(x − 6) + 6 = 3x − 12; la diferencia es 2x − 12. Cuando Iván tenga 3x − 12, Nora tendrá 5x − 24: 8x − 36 = 100 y x = 17. Nora tiene hoy 39 y la diferencia, que no cambia, es 39 − 17 = 22: la edad que tenía al nacer Iván.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Milagros compró cuadernos de S/ 7 y plumones de S/ 5, al menos uno de cada tipo. Se quiere saber cuántos cuadernos compró y se dispone de dos informaciones:<br>I. Compró 8 artículos en total.<br>II. Gastó S/ 46 en total.<br>Para responder con certeza:",
+              "opciones": [
+                "basta cualquiera de las dos por separado",
+                "las dos juntas todavía no son suficientes",
+                "basta la información I, pero no la II",
+                "basta la información II, pero no la I",
+                "se necesitan las dos informaciones juntas"
+              ],
+              "correcta": 3,
+              "resolucion": "Con II, 7c + 5p = 46 solo admite enteros positivos si 46 − 7c es múltiplo de 5: c = 3 y p = 5, así que basta. Con I, c + p = 8 permite desde 1 hasta 7 cuadernos. Pensar que dos incógnitas exigen dos ecuaciones olvida que las cantidades son enteras.",
+              "nivel": 3
             }
           ],
           "resumen": "La clase enseña a resolver problemas de frecuencia de sucesos mediante intervalos, tiempos y longitudes. Para cortes en una línea, se resta uno al número de partes; para estacas en una figura abierta, se suma uno a los segmentos, mientras que en una figura cerrada no se añade ni se resta. En tratamientos, se calcula el número de tomas con el tiempo total dividido entre el intervalo, más uno, y se multiplica por la dosis; las unidades deben coincidir. Se aplica este razonamiento a la atención de clientes, dosis de medicamentos y campanadas, donde se cuentan intervalos entre golpes. También se plantea la coincidencia de ciclos periódicos con el mínimo común múltiplo. La clase comienza un ejercicio sobre rieles y postes, pero la transcripción termina antes de desarrollar su solución.",
@@ -6969,6 +7229,136 @@
               "correcta": 0,
               "resolucion": "Los giros y las traslaciones conservan las longitudes de los lados. Por ello, el perímetro sigue siendo 5 + 5 + 6 = 16 cm.",
               "nivel": 1
+            },
+            {
+              "pregunta": "Una lámina rectangular ABCD, con AB = 8 cm y BC = 6 cm, está de pie sobre una mesa recta, apoyada en el lado AB; A queda a la izquierda y B a la derecha. La lámina avanza hacia la derecha volcándose sin deslizar: en cada vuelco gira 90° sobre el vértice de apoyo delantero. ¿Qué longitud recorre el vértice A en los cinco primeros vuelcos?",
+              "opciones": [
+                "17π cm",
+                "12π cm",
+                "20π cm",
+                "16π cm",
+                "15π cm"
+              ],
+              "correcta": 3,
+              "resolucion": "Los apoyos son B, C, D, A y B, así que A describe arcos de 90° con radios 8, 10 (diagonal), 6, 0 y 8 cm. Recorre (π/2)(8 + 10 + 6 + 0 + 8) = 16π cm. En el cuarto vuelco A es el centro del giro y no se mueve; quedarse en 12π es contar solo un ciclo de cuatro vuelcos.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "En un plano, el eje X apunta a la derecha y el eje Y hacia arriba. Un punto P gira 90° en sentido horario alrededor de C(1; 2); luego se refleja respecto de la recta x = 5 y, por último, se traslada 4 unidades a la izquierda y 1 hacia arriba. Si termina en (3; -2), ¿cuáles eran las coordenadas de P?",
+              "opciones": [
+                "(6; 8)",
+                "(6; 4)",
+                "(-4; 0)",
+                "(5; 8)",
+                "(9; 3)"
+              ],
+              "correcta": 1,
+              "resolucion": "Se deshace desde el final: sin la traslación, (7; -3); al reflejar en x = 5, (3; -3). Respecto de C ese punto está 2 a la derecha y 5 abajo; al girar 90° en sentido antihorario queda 5 a la derecha y 2 arriba: P(6; 4). Repetir el giro horario daría (-4; 0).",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Las calles de un barrio de Tacna forman una cuadrícula completa. Una mensajera va de la esquina (0; 0) a la esquina (5; 4), avanzando en cada paso una cuadra al este o una cuadra al norte. Hay un quiosco en (2; 1) y una farmacia en (4; 3). ¿Cuántas rutas pasan por exactamente uno de esos dos lugares?",
+              "opciones": [
+                "58 rutas",
+                "130 rutas",
+                "94 rutas",
+                "68 rutas",
+                "36 rutas"
+              ],
+              "correcta": 0,
+              "resolucion": "Por el quiosco pasan 3 × 20 = 60 rutas; por la farmacia, 35 × 2 = 70; por ambos, 3 × 6 × 2 = 36. Solo por el quiosco hay 60 − 36 = 24 y solo por la farmacia, 70 − 36 = 34. En total, 24 + 34 = 58. El valor 94 cuenta también las rutas que pasan por los dos lugares.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Con alambre se arma un prisma recto cuyas bases son triángulos equiláteros de 5 cm de lado y cuyas aristas laterales miden 12 cm. Un sensor debe recorrer todas las aristas, sin salirse del alambre, empezando y terminando en el mismo vértice; si es necesario, puede repetir aristas. ¿Cuál es la menor longitud que puede recorrer?",
+              "opciones": [
+                "66 cm",
+                "76 cm",
+                "88 cm",
+                "81 cm",
+                "102 cm"
+              ],
+              "correcta": 2,
+              "resolucion": "Las aristas suman 6 × 5 + 3 × 12 = 66 cm. A cada vértice llegan 3 aristas, y para volver al inicio debe usarse en cada uno un número par: hay que repetir. Como los 3 vértices de una base no pueden emparejarse entre sí, se repite alguna lateral. Lo mínimo: una lateral y una de cada base, 12 + 5 + 5 = 22. Total: 66 + 22 = 88 cm.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "En un almacén, las paredes M y N son perpendiculares. Un robot, considerado como un punto, está a 3 m de M y a 4 m de N; su estación de carga está a 9 m de M y a 1 m de N. El robot debe tocar primero la pared M, luego la pared N y después llegar a la estación. ¿Cuál es la longitud mínima de su recorrido?",
+              "opciones": [
+                "3√17 m",
+                "3√5 m",
+                "17 m",
+                "√61 m",
+                "13 m"
+              ],
+              "correcta": 4,
+              "resolucion": "Al reflejar la posición inicial respecto de M y la estación respecto de N, el recorrido quebrado se convierte en un segmento. Sus componentes son 3 + 9 = 12 m y 4 + 1 = 5 m, por lo que mide √(12² + 5²) = 13 m. Si se refleja en una sola pared, no se cumple una de las dos condiciones.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Con cubitos iguales se arma un bloque macizo de 7 cubitos de largo, 5 de ancho y 4 de alto. Apoyado en la mesa sobre su cara de 7 por 5, se pinta toda su superficie, excepto la base. Luego se separan los cubitos. ¿Cuántos tienen exactamente dos caras pintadas?",
+              "opciones": [
+                "24 cubitos",
+                "28 cubitos",
+                "40 cubitos",
+                "32 cubitos",
+                "16 cubitos"
+              ],
+              "correcta": 1,
+              "resolucion": "En las aristas de la cara superior, sin las esquinas, hay 2 × 5 + 2 × 3 = 16. En cada arista vertical, bajo la esquina superior, hay 3 cubitos con dos caras pintadas, incluido el de la esquina inferior, porque la base no se pinta: 4 × 3 = 12. Total: 28. Con 24 se olvidan esas esquinas de abajo.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Un dado cuyas caras opuestas suman 7 está en una casilla de un tablero: muestra 1 arriba, 2 hacia el observador y 3 a la derecha. Se hace rodar volcándolo a la casilla vecina: dos veces a la derecha, luego dos veces hacia el observador y, al final, una vez a la izquierda. ¿Cuánto suman los puntos de las caras que quedaron contra el tablero después de cada vuelco?",
+              "opciones": [
+                "20 puntos",
+                "17 puntos",
+                "21 puntos",
+                "15 puntos",
+                "18 puntos"
+              ],
+              "correcta": 3,
+              "resolucion": "Al volcarlo, la cara del lado hacia el que rueda pasa a apoyarse. A la derecha se apoyan 3 y luego 1; hacia el observador, 2 y luego 6; a la izquierda, 3. La suma es 3 + 1 + 2 + 6 + 3 = 15. Las caras superiores suman 20, y 21 resulta de añadir el 6 de la posición inicial.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Sobre una cuadrícula de 3 por 3 casillas se levantan torres de cubitos iguales; algunas casillas pueden quedar vacías. Vistas de frente, las columnas izquierda, central y derecha tienen alturas máximas de 3, 1 y 3 cubitos. Vistas de lado, las filas delantera, central y posterior tienen alturas máximas de 2, 3 y 1. ¿Cuál es la diferencia entre el mayor y el menor número de cubitos posible?",
+              "opciones": [
+                "7 cubitos",
+                "5 cubitos",
+                "9 cubitos",
+                "8 cubitos",
+                "6 cubitos"
+              ],
+              "correcta": 4,
+              "resolucion": "Máximo: cada torre llega al menor de los topes de su fila y su columna: (2 + 1 + 2) + (3 + 1 + 3) + (1 + 1 + 1) = 15. Mínimo: las dos torres de 3 van en la fila central; basta añadir una de 2 en la delantera y una de 1 en la posterior, en la columna central: 3 + 3 + 2 + 1 = 9. Diferencia: 6.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "En una máquina, el engranaje A, de 20 dientes, engrana por fuera con B, de 50 dientes. En el mismo eje de B está fijada la polea C, de 14 cm de radio, unida por una faja cruzada, que no resbala, a la polea D, de 7 cm de radio. Visto de frente, A gira en sentido horario. Juzgue las afirmaciones:<br>I. D gira en sentido horario.<br>II. D da más vueltas por minuto que A.<br>III. Cuando A completa 5 vueltas, D completa 4.<br>¿Cuáles son correctas?",
+              "opciones": [
+                "Solo I",
+                "Solo II y III",
+                "Solo I y III",
+                "I, II y III",
+                "Solo I y II"
+              ],
+              "correcta": 2,
+              "resolucion": "B y C giran en sentido antihorario y la faja cruzada vuelve a invertirlo: D gira en sentido horario. Con 5 vueltas de A, B y C dan 5 × 20/50 = 2, y D da 2 × 14/7 = 4. Por eso D gira más lento que A, aunque dé el doble de vueltas que C.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Un terreno triangular ABC se divide con dos cercos paralelos a BC que parten de los puntos P y Q del lado AB y llegan al lado AC. En AB se tiene, en orden, AP = 10 m, PQ = 20 m y QB = 20 m. Si la franja comprendida entre los dos cercos tiene 72 m², ¿cuál es el área de la franja comprendida entre el segundo cerco y el lado BC?",
+              "opciones": [
+                "144 m²",
+                "72 m²",
+                "216 m²",
+                "225 m²",
+                "120 m²"
+              ],
+              "correcta": 0,
+              "resolucion": "Los triángulos con vértice A tienen lados en razón 10 : 30 : 50 = 1 : 3 : 5 y áreas en razón 1 : 9 : 25. La franja central equivale a 9 − 1 = 8 partes y la última, a 25 − 9 = 16. Si 8 partes son 72 m², 16 son 144 m². Que PQ y QB sean iguales no hace iguales las áreas.",
+              "nivel": 3
             }
           ],
           "resumen": "La clase presenta la rotación como un movimiento alrededor de un centro que conserva la forma y el tamaño, determinado por un ángulo y un sentido horario o antihorario. Distingue la traslación, en la que todos los puntos avanzan en la misma dirección y distancia. Luego aplica estas ideas a ruedas que ruedan sin deslizar: para hallar vueltas se relaciona el recorrido con la longitud de la circunferencia, y para hallar el trayecto del centro se consideran los tramos rectos y los arcos que describe al pasar por esquinas. También resuelve ejercicios de perímetros generados por segmentos que giran y de secuencias de figuras que repiten posiciones. Para estas secuencias, identifica el ciclo y usa múltiplos del número de figuras del patrón para determinar posiciones lejanas y superponer láminas.",
@@ -10562,6 +10952,136 @@
               "correcta": 0,
               "resolucion": "Los sectores de bus y bicicleta suman 108° + 36° = 144°. Les corresponden 120 × 144 / 360 = 48 vecinos.",
               "nivel": 2
+            },
+            {
+              "pregunta": "Una cooperativa cafetalera vende solo a Lima, Arequipa y Trujillo. En 2024 vendió 500 sacos: 40 % a Lima, 35 % a Arequipa y el resto a Trujillo. En 2025 el total de sacos vendidos creció 20 %, la participación de Lima bajó a 30 % y Arequipa compró 45 sacos más que en 2024. ¿En qué porcentaje aumentó el número de sacos vendidos a Trujillo?",
+              "opciones": [
+                "60 %",
+                "20 %",
+                "37,5 %",
+                "33,3 %",
+                "75 %"
+              ],
+              "correcta": 0,
+              "resolucion": "En 2024: Lima 200, Arequipa 175 y Trujillo 125. En 2025 el total es 600: Lima 180, Arequipa 220 y Trujillo 600 − 400 = 200. El aumento es 75 sacos sobre los 125 iniciales: 75/125 = 60 %. Dividir entre los 200 finales daría 37,5 %.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Cuatro equipos jugaron todos contra todos, una sola vez. Se dieron 3 puntos por victoria, 1 por empate y 0 por derrota. La tabla final fue:<br>Halcones: 7 puntos, 3 goles a favor y 0 en contra.<br>Cóndores: 5 puntos, 4 goles a favor y 2 en contra.<br>Pumas: 4 puntos, 3 goles a favor y 3 en contra.<br>Zorros: 0 puntos, 1 gol a favor y 6 en contra.<br>¿Cuál fue el resultado del partido entre Cóndores y Zorros?",
+              "opciones": [
+                "3 - 0",
+                "2 - 1",
+                "4 - 1",
+                "4 - 0",
+                "3 - 1"
+              ],
+              "correcta": 4,
+              "resolucion": "Cóndores empató con Halcones (0 - 0) y con Pumas, y venció a Zorros; Pumas perdió con Halcones. Si Zorros le hubiera anotado a Pumas, Cóndores - Pumas sería 2 - 2 y Pumas ya sumaría 3 goles en contra sin contar esa derrota. Luego le anotó a Cóndores: 1 - 1 con Pumas y 4 − 1 = 3 goles a Zorros.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Un huerto rectangular tiene un perímetro de 26 m y sus lados miden números enteros de metros. Para hallar su área se dan dos informaciones:<br>(1) El área, en metros cuadrados, es un cuadrado perfecto.<br>(2) Ningún lado mide 1 m ni un número primo de metros.<br>¿Qué se concluye sobre la suficiencia de estos datos?",
+              "opciones": [
+                "La información (1) basta por sí sola, pero la (2) no.",
+                "Ambas juntas bastan, pero ninguna por separado.",
+                "Cada una de las informaciones basta por separado.",
+                "Ni siquiera juntas las dos informaciones bastan.",
+                "La información (2) basta por sí sola, pero la (1) no."
+              ],
+              "correcta": 2,
+              "resolucion": "Los lados suman 13: (1; 12), (2; 11), (3; 10), (4; 9), (5; 8) o (6; 7). Con (1), las áreas 12, 22, 30, 36, 40 y 42 solo dejan 36. Con (2), se descartan todos los pares que tienen 1 o un primo y queda (4; 9), también de área 36. No hace falta juntar los datos.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "En un corral de Andahuaylas hay solo gallinas y cuyes. Se desea saber cuántos cuyes hay.<br>(1) El número total de patas excede en 30 al doble del número total de cabezas.<br>(2) Hay 20 gallinas más que cuyes.<br>¿Qué se concluye sobre la suficiencia de estos datos?",
+              "opciones": [
+                "Ambas juntas bastan, pero ninguna por separado.",
+                "La información (1) basta por sí sola, pero la (2) no.",
+                "La información (2) basta por sí sola, pero la (1) no.",
+                "Cada una de las informaciones basta por separado.",
+                "Ni siquiera juntas las dos informaciones bastan."
+              ],
+              "correcta": 1,
+              "resolucion": "Sean g gallinas y c cuyes. De (1), 2g + 4c = 2(g + c) + 30; las gallinas se cancelan y 2c = 30, así que c = 15. De (2), g = c + 20 admite muchos valores de c. Parece que (1) requiere otro dato por tener dos incógnitas, pero fija la cantidad pedida.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "En un taller textil, una caja contiene 10 conos de hilo rojo, 7 azules, 5 verdes y 2 blancos. Se extraen conos al azar, sin mirar y sin devolverlos. ¿Cuántos se deben extraer, como mínimo, para tener la certeza de contar con al menos 4 conos de un color y, además, al menos 2 de otro color?",
+              "opciones": [
+                "6 conos",
+                "18 conos",
+                "13 conos",
+                "14 conos",
+                "12 conos"
+              ],
+              "correcta": 3,
+              "resolucion": "Hay dos formas de fallar: sacar a lo más 3 de cada color, 3 + 3 + 3 + 2 = 11, o sacar muchos de un solo color y a lo más 1 de los otros, 10 + 1 + 1 + 1 = 13. El peor caso es 13, así que se necesitan 14. Considerar solo la primera forma lleva a 12, que no garantiza lo pedido.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "En una agencia de turismo del Cusco, todos los guías hablan quechua, ningún practicante habla quechua y algunos fotógrafos son guías. Considere las afirmaciones:<br>I. Algunos practicantes son fotógrafos.<br>II. Ningún practicante es guía.<br>III. Algunos fotógrafos no son practicantes.<br>¿Cuáles se deducen necesariamente?",
+              "opciones": [
+                "I, II y III",
+                "Solo III",
+                "Solo I y II",
+                "Solo II",
+                "Solo II y III"
+              ],
+              "correcta": 4,
+              "resolucion": "Si un practicante fuera guía, hablaría quechua, lo que contradice los datos: II se cumple. Los fotógrafos que son guías hablan quechua y, por ello, no son practicantes: III se cumple. Nada relaciona a los practicantes con los demás fotógrafos, de modo que I es posible, pero no segura.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Alonso, Beatriz, Carmen y Diego son de Ica, Piura, Puno y Tacna, no necesariamente en ese orden. Expusieron en los turnos 1, 2, 3 y 4, uno por turno, sobre agua, energía, residuos y transporte, un tema cada uno. Se sabe que:<br>• Carmen expuso inmediatamente después de la persona de Puno.<br>• Quien trató el agua expuso antes que Beatriz, y ella, antes que Carmen.<br>• Alonso trató los residuos y no es de Puno.<br>• La persona de Tacna trató la energía y expuso antes que la de Piura.<br>¿Quién es de Puno y en qué turno expuso?",
+              "opciones": [
+                "Beatriz, en el turno 2",
+                "Beatriz, en el turno 3",
+                "Diego, en el turno 2",
+                "Diego, en el turno 1",
+                "Alonso, en el turno 3"
+              ],
+              "correcta": 0,
+              "resolucion": "El agua no la trataron Beatriz, Carmen ni Alonso: fue Diego. Antes de Carmen va alguien de Puno; no es Alonso ni Diego, pues Beatriz expuso entre Diego y Carmen: es Beatriz, que trató el transporte. Carmen, con energía, es de Tacna; el de Piura va después y es Alonso. Orden: Diego, Beatriz, Carmen, Alonso.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Una de cinco personas guardó la llave del laboratorio y todas saben quién fue. Ellas declaran:<br>Renato: «La tiene Sonia o Tomás».<br>Sonia: «Úrsula no la tiene».<br>Tomás: «Renato miente».<br>Úrsula: «La tiene Tomás o Víctor».<br>Víctor: «Úrsula miente».<br>Si exactamente dos de las cinco declaraciones son verdaderas, ¿quién tiene la llave y quiénes dijeron la verdad?",
+              "opciones": [
+                "La tiene Sonia; dijeron la verdad Renato y Víctor",
+                "La tiene Tomás; dijeron la verdad Renato y Úrsula",
+                "La tiene Úrsula; dijeron la verdad Tomás y Víctor",
+                "La tiene Renato; dijeron la verdad Tomás y Víctor",
+                "La tiene Víctor; dijeron la verdad Tomás y Úrsula"
+              ],
+              "correcta": 2,
+              "resolucion": "Renato y Tomás se contradicen, y también Úrsula y Víctor: en cada pareja hay una sola verdad. Ya son dos verdaderas, así que Sonia miente y Úrsula tiene la llave. Entonces fallan Renato y Úrsula, y aciertan Tomás y Víctor. Con cualquier otra persona, Sonia diría la verdad y habría tres verdaderas.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Don Julio y doña Rosa tuvieron juntos varios hijos, varones y mujeres. Cada hija tiene el triple de hermanos varones que de hermanas, y cada hijo varón tiene 2 hermanos varones más que hermanas. Dos de estos hermanos no tienen descendencia y cada uno de los demás tiene exactamente 2 hijos con parejas ajenas a la familia. ¿Cuántos primos hermanos tiene cada nieto dentro de esta familia?",
+              "opciones": [
+                "16 primos",
+                "12 primos",
+                "13 primos",
+                "10 primos",
+                "14 primos"
+              ],
+              "correcta": 1,
+              "resolucion": "Con v varones y m mujeres: v = 3(m − 1) y v − 1 = m + 2, de donde m = 3 y v = 6. De los 9 hermanos, 7 tienen 2 hijos cada uno: 14 nietos. A cada nieto se le descuentan él mismo y su hermano: 14 − 2 = 12 primos. Restar solo al propio nieto daría 13.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Un programa recibe un número entero mayor que 1 y repite esta operación hasta obtener 1, momento en que se detiene: si el número es múltiplo de 3, lo divide entre 3; si no lo es, le resta 1. ¿Cuánto suman todos los números iniciales con los que el programa realiza exactamente tres operaciones?",
+              "opciones": [
+                "103",
+                "52",
+                "74",
+                "79",
+                "92"
+              ],
+              "correcta": 3,
+              "resolucion": "Se retrocede desde 1: se puede venir de 3n, o de n + 1 si este no es múltiplo de 3. Con una operación: 3 y 2; con dos: 9, 4 y 6; con tres: 27, 10, 12, 5, 18 y 7. Suman 79. Obtener 92 se debe a aceptar que 3 pasa a 2, cuando en realidad pasa a 1.",
+              "nivel": 3
             }
           ],
           "resumen": "La clase presenta cómo interpretar gráficos de barras, líneas y sectores, incluso cuando aparecen combinados en un mismo problema. Explica que las barras permiten comparar categorías, las líneas muestran cambios entre variables y los sectores representan frecuencias relativas. Luego resuelve ejercicios: leer ventas por año y relacionar totales mediante porcentajes; aprovechar proporciones en gráficos circulares; obtener porcentajes de una parte respecto del total; e interpretar intervalos de edades en una tabla. En problemas más extensos, combina gráficos de barras, líneas y sectores para analizar exportaciones, calcular variaciones porcentuales, estimar cantidades y convertir datos expresados en miles o millones. También aplica porcentajes a gastos familiares, ventas, encuestas e inversiones, destacando la importancia de identificar con cuidado qué cantidad representa el total y qué dato solicita cada pregunta.",

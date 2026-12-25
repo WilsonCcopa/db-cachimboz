@@ -18,7 +18,8 @@
                 "Porque el resumen requiere el uso de verbos conjugados obligatoriamente.",
                 "Porque los exámenes de admisión prohíben el uso de sinónimos en las respuestas."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El tema solo nombra aquello de lo que trata el texto; el resumen, en cambio, cuenta lo que se dice sobre ese asunto. Quien resume está contestando otra pregunta: la de la síntesis."
             },
             {
               "pregunta": "Al analizar la estructura de una oración para hallar el tema, el profesor sugiere enfocarse en el sujeto y dejar de lado el predicado. Si en un texto leemos: 'El racionalismo acentúa el papel de la razón en la adquisición del conocimiento', ¿qué parte de la oración nos aporta la información clave para identificar el tema?",
@@ -28,7 +29,8 @@
                 "El verbo conjugado 'acentúa', porque indica la acción principal.",
                 "Los complementos circunstanciales de tiempo y modo."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El tema responde a «¿de qué o de quién se habla?», y eso lo indica el sujeto. El predicado («acentúa el papel de la razón…») ya es lo que se afirma sobre él, útil más bien para la idea principal."
             },
             {
               "pregunta": "Una de las características del tema es que debe ser una 'frase nominal'. Si en una pregunta de examen de admisión te presentan las siguientes opciones para el tema de un texto sobre la fotosíntesis, ¿cuál deberías descartar inmediatamente por NO cumplir con esta característica?",
@@ -38,7 +40,8 @@
                 "La fotosíntesis transforma la energía solar.",
                 "Fases de la fotosíntesis vegetal."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "«Transforma» es un verbo conjugado, así que el enunciado es una oración que afirma algo. Una frase nominal tiene como núcleo un sustantivo (importancia, proceso, fases) y solo nombra el asunto."
             },
             {
               "pregunta": "El video menciona que el tema debe ser 'genérico'. Si un texto describe la vida de Julio Ramón Ribeyro, sus cuentos más famosos y su estilo literario, ¿cuál de los siguientes enunciados cumple mejor con la característica de generalidad sin desbordar el contenido?",
@@ -48,7 +51,8 @@
                 "Los personajes marginados en los cuentos de Ribeyro.",
                 "La biografía de los escritores peruanos de la generación del 50."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Vida, cuentos y estilo giran en torno a un mismo autor, de modo que su nombre los abarca todos. Hablar de la literatura del siglo XX o de la generación del 50 desborda el texto, y los personajes marginados son solo una parte."
             },
             {
               "pregunta": "¿Qué procedimiento recomienda seguir el profesor cuando en un texto aparecen dos o más sujetos con la misma jerarquía de importancia?",
@@ -58,7 +62,8 @@
                 "Cambiar el tema por la idea principal del primer párrafo.",
                 "Buscar un tercer sujeto que no aparezca en el texto para generalizar."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Si dos sujetos pesan lo mismo, quedarse con uno dejaría fuera parte del contenido. Por eso se integran en una sola frase, por ejemplo «El racionalismo y el empirismo», que cubre todo el texto."
             },
             {
               "pregunta": "En el análisis del texto sobre el racionalismo, el profesor identifica un 'sujeto tácito' en la segunda oración: '(El racionalismo) contrasta con el empirismo...'. ¿Cómo ayuda este reconocimiento a la determinación del tema central del texto completo?",
@@ -68,7 +73,8 @@
                 "Indica que el autor ha cambiado de tema repentinamente.",
                 "Sugiere que el tema debe ser una oración completa con verbo."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Un sujeto tácito no se escribe, pero sigue siendo aquello de lo que se habla. Al recuperarlo se nota que el racionalismo continúa como centro, mientras que el empirismo aparece solo como término de contraste."
             },
             {
               "pregunta": "El profesor advierte que las respuestas en los exámenes a menudo no son directas, sino que utilizan la 'paráfrasis'. Si el sujeto principal es 'César Vallejo', pero la opción correcta dice 'Un poeta vanguardista peruano', ¿qué habilidad está evaluando el examen según el video?",
@@ -78,7 +84,8 @@
                 "La destreza para redactar poemas similares al autor.",
                 "La velocidad de lectura por encima de la comprensión."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Parafrasear es decir lo mismo con otras palabras. Vallejo es un poeta peruano ligado a la vanguardia, así que la descripción nombra al mismo sujeto y el postulante debe advertir esa equivalencia."
             },
             {
               "pregunta": "Si un estudiante aplica la técnica de leer todo el texto y luego preguntarse '¿de qué me ha hablado el autor?', y se siente frustrado por la cantidad de información acumulada, ¿qué alternativa técnica propone el video para evitar esta confusión?",
@@ -88,7 +95,8 @@
                 "Contar cuántas palabras tiene el texto antes de empezar.",
                 "Subrayar únicamente los adjetivos y adverbios."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Avanzar por oraciones divide la información en partes manejables: en cada una se pregunta de quién se habla y se observa qué sujeto se repite. Leer solo el título y el final dejaría fuera gran parte del texto."
             },
             {
               "pregunta": "El video establece que el tema es el 'punto de partida para la comprensión'. Si un alumno no logra identificar correctamente el tema, ¿qué otras preguntas frecuentes del examen de admisión se verían afectadas directamente?",
@@ -98,7 +106,8 @@
                 "Preguntas sobre el número de páginas del libro original.",
                 "Preguntas sobre la biografía del evaluador del examen."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Idea principal, título, síntesis y tesis se construyen alrededor del asunto central: dicen algo de él, lo rotulan, lo condensan o lo defienden. Si se falla en el tema, el error se arrastra a todas ellas."
             },
             {
               "pregunta": "Al analizar un texto, se observa que un sujeto aparece brevemente en un párrafo y luego desaparece, mientras que otro se mantiene en toda la lectura. Según la técnica del video, ¿cuál de estos sujetos debe ser considerado como el tema?",
@@ -108,7 +117,8 @@
                 "Ambos deben unirse obligatoriamente en una frase nominal.",
                 "Ninguno, se debe buscar un sujeto externo al texto."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El tema debe abarcar todo el texto, y eso solo lo logra el sujeto que permanece de principio a fin. El que asoma en un párrafo es un dato secundario; se unirían ambos solo si tuvieran igual jerarquía."
             },
             {
               "pregunta": "¿Cómo define el profesor el 'tema' para que sea un concepto práctico y útil?",
@@ -118,7 +128,8 @@
                 "Como la moraleja de la historia.",
                 "Como la biografía del autor."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Pensar el tema como sujeto principal da un método concreto: basta preguntar «¿de quién o de qué se habla?». El resumen y la moraleja, en cambio, ya dicen algo sobre ese asunto."
             },
             {
               "pregunta": "¿Qué tipo de estructura gramatical debe tener siempre el tema de un texto?",
@@ -128,7 +139,8 @@
                 "Un párrafo completo.",
                 "Una pregunta retórica."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El tema nombra un asunto sin afirmar nada de él, y para nombrar basta un sustantivo con sus modificadores, como «El proceso de la fotosíntesis». Una oración bimembre ya incluye un predicado."
             },
             {
               "pregunta": "¿Cuál es la principal característica del tema respecto a los verbos conjugados?",
@@ -138,7 +150,8 @@
                 "Solo puede usar verbos en pasado.",
                 "Los verbos deben ir al inicio de la frase."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Un verbo conjugado convierte la frase en oración y hace que afirme o niegue algo, tarea propia de la idea principal. El tema se limita a nombrar: «La contaminación del mar», no «El mar está contaminado»."
             },
             {
               "pregunta": "¿Qué significa que el tema debe ser 'genérico' según el video?",
@@ -148,7 +161,8 @@
                 "Que debe referirse a un solo dato específico del texto.",
                 "Que debe ser un título llamativo y comercial."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Genérico quiere decir con el alcance justo: que cubra todo lo tratado sin quedarse en un detalle ni irse a un campo más amplio. No equivale a vago, pues el asunto debe quedar bien delimitado."
             },
             {
               "pregunta": "¿Qué técnica sugiere el profesor para hallar el tema en textos extensos?",
@@ -158,7 +172,8 @@
                 "Traducir el texto a otro idioma.",
                 "Buscar la palabra que más se repite con un contador."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Al ubicar de quién habla cada oración se ve qué sujeto domina en todo el texto. Contar palabras repetidas engaña, porque el sujeto puede aparecer como pronombre, sinónimo o sujeto tácito."
             },
             {
               "pregunta": "Según la RAE, mencionada en el video, ¿qué es el tema?",
@@ -168,7 +183,8 @@
                 "El índice de un libro.",
                 "El nombre del protagonista."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El diccionario académico relaciona el tema con el asunto o materia de un discurso, es decir, aquello de lo que se trata. La conclusión es lo que se sostiene al final, y un protagonista solo existe en los relatos."
             },
             {
               "pregunta": "¿Cuál es el sujeto predominante en el texto de ejemplo analizado en el video?",
@@ -178,7 +194,8 @@
                 "El racionalismo.",
                 "Europa continental."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "El texto afirma que el racionalismo acentúa el papel de la razón y luego, con sujeto tácito, que contrasta con el empirismo. Se sigue hablando del primero; el empirismo solo sirve de comparación."
             },
             {
               "pregunta": "¿Qué término es sinónimo de 'tema' en las preguntas de examen de admisión?",
@@ -188,7 +205,8 @@
                 "Prefacio.",
                 "Glosario."
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "«Tópico» puede designar el asunto del que trata un texto, igual que «tema». Epílogo y prefacio son partes de un libro (cierre y presentación), y el glosario es una lista de términos explicados."
             },
             {
               "pregunta": "¿Qué papel NO le corresponde al tema según el video?",
@@ -198,7 +216,8 @@
                 "Ser el punto de partida de la comprensión.",
                 "Ser una frase nominal."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Afirmar o negar exige un verbo conjugado, y eso le toca a la idea principal. El tema es una frase nominal que solo indica de quién o de qué se habla y sirve de base para comprender lo demás."
             },
             {
               "pregunta": "¿Qué frase célebre menciona el profesor al final del video?",
@@ -326,6 +345,461 @@
               "correcta": 3,
               "resolucion": "Los avisos impresos y los mensajes por celular se presentan como medios para difundir información de la asociación.",
               "nivel": 2
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Sobre muros y troncos crecen costras grises o anaranjadas que muchos confunden con suciedad. Son líquenes: asociaciones en las que un hongo da estructura y retiene humedad, mientras un alga o una cianobacteria produce alimento con la luz. Como toman directamente del aire buena parte de lo que necesitan, también acumulan contaminantes, y varias especies desaparecen donde abunda el dióxido de azufre. Por eso los investigadores registran qué líquenes sobreviven en cada zona de una ciudad y, con esos datos, trazan mapas de la pureza del aire. Cuando reaparece una especie sensible, interpretan que la contaminación ha disminuido.<br>¿Cuál es el tema del fragmento?",
+              "opciones": [
+                "Los líquenes como indicadores de la calidad del aire",
+                "Los efectos del dióxido de azufre sobre los seres vivos",
+                "La asociación de hongos y algas que forma los líquenes",
+                "El crecimiento de los líquenes en los muros y los troncos",
+                "La contaminación del aire en las ciudades y sus causas"
+              ],
+              "correcta": 0,
+              "resolucion": "Todo el pasaje conduce al uso de los líquenes para conocer el estado del aire: su composición y su sensibilidad se explican porque sustentan ese uso. La unión de hongo y alga es un detalle previo, y la contaminación urbana en general resulta demasiado amplia.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>En los mercados, la yapa —ese puñado extra de papas o esa fruta que el vendedor añade sin cobrar— parece un simple gesto de simpatía. Sin embargo, cumple una función económica precisa. Quien la recibe vuelve al mismo puesto, aunque el de enfrente venda a igual precio, y el vendedor asegura así una clientela estable. El cliente, a su vez, obtiene algo más que mercadería: información franca sobre qué producto está fresco y la posibilidad de pagar otro día. La yapa cuesta poco y sostiene una confianza que beneficia a ambas partes.<br>Una estudiante anotó cuatro enunciados:<br>I. La función económica de la yapa.<br>II. La yapa sostiene una confianza que favorece a vendedor y cliente.<br>III. El cliente recibe información franca sobre la frescura del producto.<br>IV. Las costumbres de los mercados.<br>¿Qué representa cada enunciado respecto del fragmento?",
+              "opciones": [
+                "I: tema; II: idea secundaria; III: idea principal; IV: asunto demasiado amplio",
+                "I: tema; II: idea principal; III: idea secundaria; IV: asunto demasiado amplio",
+                "I: idea secundaria; II: idea principal; III: asunto demasiado amplio; IV: tema",
+                "I: asunto demasiado amplio; II: idea principal; III: idea secundaria; IV: tema",
+                "I: idea principal; II: tema; III: idea secundaria; IV: asunto demasiado amplio"
+              ],
+              "correcta": 1,
+              "resolucion": "El tema es una frase nominal que nombra el asunto exacto (la función económica de la yapa); la idea principal afirma algo sobre él mediante una oración. La información franca solo ejemplifica un beneficio, y «las costumbres de los mercados» abarca mucho más de lo tratado.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>En los caminos incas, los tambos eran edificios levantados cada cierta distancia. En ellos descansaban funcionarios y ejércitos, y se guardaban alimentos, ropa y armas para abastecerlos. Los pueblos cercanos se turnaban para atenderlos como parte de sus obligaciones con el Estado. Tras la conquista, los tambos no desaparecieron: las autoridades españolas dictaron normas para mantenerlos, pues viajeros y comerciantes necesitaban dónde alojarse. Algunos funcionaron como posadas, y junto a otros crecieron poblados cuyo nombre aún conserva la palabra «tambo».<br>Un postulante propuso como tema «El almacenamiento de víveres en los tambos incas». ¿Cuál es la mejor evaluación de su propuesta?",
+              "opciones": [
+                "Es inválida: el tema debe expresarse con una oración que tenga verbo.",
+                "Es adecuada: el almacenamiento es el asunto que une todo el pasaje.",
+                "Es parcial: omite otras funciones y la etapa posterior a la conquista.",
+                "Es ajena: el pasaje trata sobre los viajeros y no sobre los tambos.",
+                "Es demasiado amplia: abarca la red completa de caminos del Estado inca."
+              ],
+              "correcta": 2,
+              "resolucion": "El sujeto constante son los tambos, vistos como alojamiento y depósito, antes y después de la conquista. La propuesta recoge un solo dato de la primera parte; un tema adecuado sería «la función de los tambos en la época inca y en la colonial».",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Cuando un personaje camina sobre la nieve en una película, casi nunca oímos sus pasos verdaderos. En el rodaje, los micrófonos se orientan hacia las voces, de modo que los demás ruidos llegan débiles o se pierden. Después, frente a una pantalla, un especialista los inventa otra vez: aprieta una bolsa de maicena para imitar la nieve, sacude unos guantes para sugerir el aleteo de un ave, quiebra un tallo de apio para que cruja un hueso. El público no advierte el artificio; al contrario, cree que la escena suena natural.<br>¿Qué frase nombra mejor el tema, aunque no aparezca de forma literal?",
+              "opciones": [
+                "El registro de las voces de los actores durante el rodaje",
+                "La utilidad de los objetos domésticos en los decorados",
+                "La dificultad de filmar escenas con nieve o con animales",
+                "El empleo de la música para emocionar al público del cine",
+                "La recreación en estudio de los ruidos de una película"
+              ],
+              "correcta": 4,
+              "resolucion": "El pasaje explica por qué los ruidos se pierden en el rodaje y cómo un especialista los produce después. Las voces solo aparecen como causa de esa pérdida, la música no se menciona y los objetos sirven para generar sonidos, no para decorar.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee las dos opiniones:<br>Primera autora: Cerrar el centro histórico a los autos fue un acierto. Hay menos ruido, las familias pasean con calma y las fachadas ya no se cubren de hollín. Una calle antigua, pensada para peatones y carretas, no tiene por qué soportar cientos de vehículos al día.<br>Segundo autor: Nadie discute que el aire mejoró, pero la medida castiga a quien vive y trabaja ahí. Las bodegas reciben su mercadería a mano, los ancianos caminan varias cuadras para tomar un taxi y muchos negocios se han mudado. Un centro sin vecinos es un decorado.<br>¿Cuál es el tema común de ambas opiniones?",
+              "opciones": [
+                "El perjuicio que sufren los negocios del centro histórico",
+                "El transporte público en las ciudades con calles antiguas",
+                "La conservación de las fachadas de las calles antiguas",
+                "El cierre del centro histórico al tránsito vehicular",
+                "Los beneficios ambientales de un centro sin vehículos"
+              ],
+              "correcta": 3,
+              "resolucion": "El tema de un debate debe incluir a los dos participantes sin tomar partido: ambos evalúan la misma medida. Los beneficios ambientales y el perjuicio a los negocios son razones de una u otra postura, no el asunto que comparten.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Cuando era niño, mi abuela juntaba en una tina el agua con que enjuagaba la ropa y con ella regaba los geranios del patio. Yo lo creía una manía. Este verano, mientras en mi barrio de Tacna cortaban el servicio tres veces por semana, entendí que era una lección. El agua del enjuague todavía sirve para regar, limpiar pisos o descargar el inodoro, y separarla no cuesta casi nada. Por eso, los edificios nuevos deberían construirse con un depósito que la recupere: lo que una familia aprendió por necesidad puede convertirse en norma para todos.<br>Por su propósito dominante, ¿cómo se clasifica el fragmento?",
+              "opciones": [
+                "Expositivo, porque informa con objetividad sobre los usos del agua.",
+                "Descriptivo, porque detalla el patio, la tina y las plantas de la abuela.",
+                "Argumentativo, porque la anécdota sirve para sustentar una propuesta.",
+                "Instructivo, porque enseña los pasos para recuperar agua en casa.",
+                "Narrativo, porque relata hechos de la infancia en orden temporal."
+              ],
+              "correcta": 2,
+              "resolucion": "El recuerdo inicial es narrativo, pero está al servicio de una tesis: los edificios nuevos deberían recuperar el agua del enjuague. La clasificación depende del propósito que organiza el conjunto, no de la secuencia con que empieza.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee las bases de un concurso de reciclaje:<br>«Ganará el distrito que haya reciclado más kilos por habitante, no el que reúna más toneladas. El ganador del año pasado, el distrito Sur, no puede competir en esta edición».<br>Distrito | Habitantes | Toneladas recicladas<br>Norte | 20 000 | 100<br>Centro | 50 000 | 200<br>Sur | 10 000 | 80<br>Si 1 tonelada equivale a 1000 kilos, ¿qué distrito gana y qué clase de texto forman las bases?",
+              "opciones": [
+                "Sur; es mixto, pues la tabla muestra su mayor reciclaje por habitante.",
+                "Centro; es discontinuo, pues basta comparar las toneladas de la tabla.",
+                "Centro; es mixto, pues el párrafo y la tabla premian al mayor volumen.",
+                "Norte; es mixto, pues la regla del párrafo guía la lectura de la tabla.",
+                "Norte; es continuo, pues la tabla solo repite lo que dice el párrafo."
+              ],
+              "correcta": 3,
+              "resolucion": "Por habitante, Norte recicló 100 000/20 000 = 5 kilos; Centro, 200 000/50 000 = 4, y Sur, 80 000/10 000 = 8, pero Sur está excluido. El ganador se obtiene al integrar párrafo y tabla, rasgo del texto mixto; mirar solo las toneladas lleva por error a Centro.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Cuatro fragmentos tratan sobre un mismo puente de fibra vegetal:<br>I. «Debe renovarse con ichu y no con cables de acero, pues el saber de los tejedores se perderá si nadie lo practica».<br>II. «Sus barandas, trenzadas con fibra dorada, son ásperas al tacto; el piso, angosto y flexible, se curva hacia el centro».<br>III. «Aquella mañana, los tejedores cortaron las sogas viejas, las vieron caer al río y, antes del anochecer, tendieron las nuevas».<br>IV. «En un puente colgante, el peso se reparte mediante sogas tensadas que lo transmiten a los apoyos de los extremos».<br>Según la secuencia que predomina en cada uno, ¿cómo se clasifican, en ese orden?",
+              "opciones": [
+                "Argumentativo, narrativo, descriptivo, expositivo",
+                "Argumentativo, descriptivo, narrativo, expositivo",
+                "Expositivo, narrativo, descriptivo, argumentativo",
+                "Expositivo, descriptivo, narrativo, argumentativo",
+                "Argumentativo, expositivo, narrativo, descriptivo"
+              ],
+              "correcta": 1,
+              "resolucion": "El primero defiende una postura con una razón; el segundo presenta cualidades del puente; el tercero encadena acciones en el tiempo, y el cuarto explica cómo funciona. Que todos compartan asunto no los vuelve del mismo tipo: decide el propósito de cada uno.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>La totora es una planta acuática de tallos largos que crece en lagunas y humedales. En el lago Titicaca, los pobladores la cortan, la secan y la emplean para construir balsas y viviendas; los uros, además, habitan islas flotantes hechas con ella. Los brotes tiernos de la totora se comen, y el tallo verde alimenta al ganado. Por otra parte, sus raíces retienen sustancias que llegan con las aguas residuales, por lo que se utiliza en algunos proyectos de tratamiento de agua.<br>¿Qué oración, añadida al final, introduciría un rasgo propio de la argumentación?",
+              "opciones": [
+                "Los totorales sirven de refugio y lugar de anidación a muchas aves.",
+                "Después del corte, la planta vuelve a brotar desde sus partes sumergidas.",
+                "Los tallos flotan porque su interior contiene pequeñas cámaras de aire.",
+                "En la costa norte, con esta planta se arman los caballitos de totora.",
+                "El Estado debería pagar a las comunidades que conservan los totorales."
+              ],
+              "correcta": 4,
+              "resolucion": "El fragmento expone información verificable. Decir lo que el Estado «debería» hacer introduce una postura que necesita defenderse con razones; las demás oraciones solo suman datos y mantienen el propósito de informar, incluso cuando explican una causa.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee las dos opiniones:<br>Primer especialista: Los mantos de Paracas se dañan con la luz y la humedad. Conviene guardar los originales en bóvedas oscuras y exhibir copias fieles: el visitante aprende lo mismo y la pieza llega intacta a las próximas generaciones.<br>Segunda especialista: También me preocupa que esos mantos se deterioren, y por eso apoyo las vitrinas con luz tenue y las exhibiciones breves. Pero una copia no reemplaza el encuentro con el hilo que alguien tejió hace unos dos mil años. Ese asombro también educa, y se pierde si el original nunca sale de la bóveda.<br>¿Qué enunciado describe mejor este texto dialéctico?",
+              "opciones": [
+                "Ambos quieren conservar los mantos, pero discrepan sobre si basta una copia.",
+                "Ambos temen el deterioro, pero discrepan sobre las causas que lo producen.",
+                "Ambos valoran el asombro del visitante, pero discrepan sobre cómo provocarlo.",
+                "Ambos rechazan las copias, pero discrepan sobre cuánto debe durar la muestra.",
+                "Ambos quieren exhibir los originales, pero discrepan sobre la luz adecuada."
+              ],
+              "correcta": 0,
+              "resolucion": "La segunda voz concede el punto de partida («también me preocupa») y cuestiona la solución: para ella, la copia no sustituye al original. El primero no propone exhibir originales ni habla del asombro, y ninguno discute qué causa el daño.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Los murciélagos cargan con una fama injusta. De las más de mil especies conocidas, apenas tres se alimentan de sangre; las demás comen insectos, frutos, néctar u otros animales pequeños. En una sola noche, un murciélago insectívoro puede devorar cientos de insectos, entre ellos varios que atacan los cultivos. Los que buscan néctar llevan polen de una flor a otra, y los que comen frutos dispersan semillas en zonas taladas. Sin embargo, todavía hay lugares donde se queman las cuevas en que duermen, sin distinguir qué especie las habita.<br>¿Qué afirmación es incompatible con el fragmento?",
+              "opciones": [
+                "Algunas plantas se reproducen gracias a la visita de ciertos murciélagos.",
+                "La mala fama de los murciélagos se basa en la dieta de muy pocas especies.",
+                "Ciertos murciélagos pueden favorecer la recuperación de zonas sin árboles.",
+                "Exterminar a los murciélagos resultaría provechoso para la agricultura.",
+                "La quema de cuevas puede matar a murciélagos que no se alimentan de sangre."
+              ],
+              "correcta": 3,
+              "resolucion": "Si hay murciélagos que devoran insectos dañinos para los cultivos y otros que transportan polen, eliminarlos perjudicaría a la agricultura. Las demás afirmaciones se desprenden de los datos sobre la dieta, el polen, las semillas y la quema indiscriminada.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>La papa no conquistó Europa de inmediato. Llegó desde los Andes en el siglo XVI y durante mucho tiempo se cultivó como curiosidad botánica o se destinó a los animales, pues muchos campesinos desconfiaban de un tubérculo al que atribuían enfermedades. En el siglo XVIII, cuando las guerras y las malas cosechas de cereales provocaron hambrunas, varios gobiernos promovieron su siembra: rendía más por hectárea y, enterrada, quedaba más protegida de los ejércitos que arrasaban el trigo. La necesidad, más que la curiosidad, terminó por llevarla a la mesa.<br>¿Cuál es la idea principal?",
+              "opciones": [
+                "La papa rendía más por hectárea que los cereales sembrados en Europa.",
+                "La papa se difundió en Europa gracias al interés de los botánicos.",
+                "La papa fue rechazada por los campesinos porque la creían dañina.",
+                "La papa acabó con las hambrunas que las guerras causaron en Europa.",
+                "La papa fue aceptada en Europa tarde y, sobre todo, por necesidad."
+              ],
+              "correcta": 4,
+              "resolucion": "El inicio («no conquistó Europa de inmediato») y el cierre («la necesidad… terminó por llevarla a la mesa») encierran la idea que organiza el pasaje. El rendimiento y la desconfianza son apoyos, y no se afirma que la papa terminara con las hambrunas.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>En los Andes tropicales, los glaciares funcionan como un colchón: guardan agua en forma de hielo durante los meses de lluvia y la sueltan poco a poco cuando el cielo se despeja. Gracias a ello, muchos ríos mantienen algo de caudal en plena estación seca. En las últimas décadas el hielo retrocede con rapidez, y algunos ríos llevan por ahora más agua que antes. Varias comunidades lo han celebrado y han ampliado sus sembríos.<br>Un docente formuló estas preguntas:<br>I. ¿Qué quiere decir el autor con «colchón»?<br>II. Si el hielo desapareciera por completo, ¿qué pasaría con esos ríos en agosto?<br>III. ¿Qué se desprende sobre el origen del agua adicional que hoy llevan algunos ríos?<br>IV. ¿De qué asunto trata el fragmento en su conjunto?<br>¿Qué evalúa cada una, en ese orden?",
+              "opciones": [
+                "Sentido contextual, extrapolación, inferencia, tema central",
+                "Sentido contextual, inferencia, extrapolación, tema central",
+                "Inferencia, extrapolación, sentido contextual, tema central",
+                "Sentido contextual, tema central, inferencia, extrapolación",
+                "Tema central, extrapolación, inferencia, sentido contextual"
+              ],
+              "correcta": 0,
+              "resolucion": "La primera pide el valor de una palabra en su contexto; la segunda plantea una condición nueva («si desapareciera»), propia de la extrapolación; la tercera pide una conclusión implícita a partir de los datos dados, y la última, el asunto global.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Quien recorre un museo suele creer que los antiguos griegos preferían el mármol blanco. Los restos de pigmento hallados en muchas esculturas indican lo contrario: había túnicas rojas, cabellos ocres y ojos pintados. El tiempo, la intemperie y algunas limpiezas agresivas borraron los colores, y siglos después varios artistas europeos convirtieron esa blancura en un ideal de belleza. Es como si alguien hallara una fotografía desteñida de su abuela y concluyera que en aquella época el mundo era pálido.<br>¿Qué función cumple la comparación con la fotografía?",
+              "opciones": [
+                "Lamentar que los museos descuiden las obras que exhiben.",
+                "Aclarar el error de tomar un deterioro por un rasgo original.",
+                "Probar con un dato nuevo que las esculturas tuvieron color.",
+                "Mostrar que la fotografía conserva el pasado mejor que el arte.",
+                "Refutar la idea de que los griegos pintaban sus esculturas."
+              ],
+              "correcta": 1,
+              "resolucion": "La foto perdió su color igual que las estatuas: creer que el pasado era pálido equivale a creer que los griegos querían mármol blanco. La comparación no aporta evidencia, pues esta se halla en los restos de pigmento; solo hace visible el error.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Una cooperativa cafetalera de Satipo paga un sobreprecio a los socios que entregan solo granos maduros, cosechados a mano. El primer año lo obtuvo casi la mitad de ellos; el segundo, dos de cada tres. La producción total apenas varió, pero los ingresos de la cooperativa crecieron, porque los compradores pagan más por un café parejo. Aun así, algunos socios dejaron el programa: escoger grano por grano exige más jornales y, en las parcelas pequeñas, el sobreprecio no siempre cubre ese gasto.<br>I. Los mayores ingresos de la cooperativa se debieron más a la calidad que a la cantidad.<br>II. El programa resultó rentable para todos los socios que participaron en él.<br>III. En el segundo año, la mayoría de los socios obtuvo el sobreprecio.<br>IV. El costo de la mano de obra influyó en el retiro de algunos socios.<br>¿Cuáles son todas las afirmaciones compatibles con el fragmento?",
+              "opciones": [
+                "III y IV",
+                "I y III",
+                "I, III y IV",
+                "II, III y IV",
+                "I, II y III"
+              ],
+              "correcta": 2,
+              "resolucion": "La producción casi no cambió y los compradores pagaron más por la calidad (I); dos de cada tres es mayoría (III), y el gasto en jornales explica los retiros (IV). La II contradice que en algunas parcelas el sobreprecio no cubra el gasto.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Al anochecer, los arrieros se detuvieron junto a la boca de una cueva y encendieron una fogata. La llama más alta alumbraba las piedras; cerca de ella, una llama de pelaje oscuro descansaba después de llevar su carga de sal. Cuando arreció el frío, el más joven se cubrió la boca con la manta y contó que su abuelo había dormido en ese mismo lugar, medio siglo antes, durante una nevada que cerró el camino por tres días.<br>¿Qué relación semántica existe entre los dos usos de «llama» y entre los dos usos de «boca»?",
+              "opciones": [
+                "Homonimia en «llama» y también en «boca»",
+                "Polisemia en «llama» y homonimia en «boca»",
+                "Paronimia en «llama» y polisemia en «boca»",
+                "Polisemia en «llama» y también en «boca»",
+                "Homonimia en «llama» y polisemia en «boca»"
+              ],
+              "correcta": 4,
+              "resolucion": "La llama de fuego (voz latina) y el animal (voz quechua) no comparten origen ni rasgos de significado: solo coinciden en la forma. En cambio, la boca de la cueva extiende el sentido de «abertura» que ya tiene la boca del rostro.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>En el humedal, los guardaparques anotan cada mañana las aves que llegan. Las garzas se agrupan en la orilla; los patos prefieren el centro de la laguna, y las gaviotas aparecen cuando el viento sopla desde el mar. Hace poco hallaron una garza joven con el ala herida. La curaron, le pusieron un anillo numerado en la pata y la soltaron en el mismo sitio. Desde entonces, cualquier visitante que la vea puede avisar el número y ayudar a conocer su ruta.<br>I. «Garza», «pato» y «gaviota» son cohipónimos, porque nombran clases de un mismo género.<br>II. «Ave» es hiperónimo de «garza», porque su significado la incluye.<br>III. «Ala» es hipónimo de «ave», porque nombra una parte de ella.<br>¿Qué afirmaciones son correctas?",
+              "opciones": [
+                "I, II y III",
+                "Solo I y II",
+                "Solo II",
+                "Solo I",
+                "Solo II y III"
+              ],
+              "correcta": 1,
+              "resolucion": "La hiponimia exige poder decir «es un tipo de»: la garza, el pato y la gaviota son tipos de ave, género que los incluye. Un ala no es un tipo de ave, sino una de sus partes; confundir parte y clase es el error de la tercera afirmación.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>El acreedor llegó temprano y el deudor lo esperaba en la puerta. Habían convenido una señal: si el farol de la tienda estaba encendido, había dinero; si estaba apagado, debía volver otro día. Esa mañana brillaba. El trato fue áspero al inicio y más suave al final, cuando ambos aceptaron repartir en cuotas lo que faltaba. Se despidieron sin darse la mano, pero con una fecha escrita en el cuaderno y la promesa de no hablar del asunto delante de los clientes.<br>¿Qué tipo de antonimia presentan, en ese orden, los pares acreedor/deudor, encendido/apagado y áspero/suave?",
+              "opciones": [
+                "Recíproca, gradual y complementaria",
+                "Gradual, complementaria y recíproca",
+                "Recíproca, complementaria y gradual",
+                "Complementaria, recíproca y gradual",
+                "Complementaria, gradual y recíproca"
+              ],
+              "correcta": 2,
+              "resolucion": "No hay acreedor sin deudor: cada término supone al otro. El farol está encendido o apagado, sin término medio, de modo que afirmar uno niega el otro. Entre áspero y suave sí hay grados, como muestra un trato que se fue suavizando.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Una administradora publicó este aviso: «El museo busca guías para turistas con experiencia». Varias personas llamaron para preguntar si los visitantes debían demostrar experiencia, cuando ella quería exigírsela a quienes postularan al puesto. ¿Qué redacción elimina la ambigüedad y expresa lo que la administradora quería decir?",
+              "opciones": [
+                "El museo busca guías para turistas con experiencia comprobada.",
+                "El museo busca guías para turistas que tengan experiencia.",
+                "El museo busca guías que atiendan a turistas con experiencia.",
+                "El museo busca guías con experiencia para atender a turistas.",
+                "El museo busca a turistas con experiencia para que sean guías."
+              ],
+              "correcta": 3,
+              "resolucion": "La ambigüedad nace de la posición de «con experiencia», que puede modificar a «guías» o a «turistas». Al colocarla junto a «guías» queda una sola lectura; añadir «comprobada» o «que tengan» conserva la duda, porque el modificador sigue junto a «turistas».",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Completa el comunicado con las palabras que exige el contexto:<br>«Para evitar accidentes, la nueva ordenanza ___ la venta de productos pirotécnicos en el mercado. Se multará a quien la ___, pues, con tanto material inflamable y varios cables pelados, un incendio es un peligro ___».",
+              "opciones": [
+                "proscribe / infrinja / inminente",
+                "prescribe / infrinja / inminente",
+                "proscribe / inflija / inminente",
+                "prescribe / inflija / eminente",
+                "proscribe / infrinja / eminente"
+              ],
+              "correcta": 0,
+              "resolucion": "Son parónimos: proscribir es prohibir, mientras que prescribir es ordenar; infringir es incumplir una norma, e infligir, causar un daño o un castigo; inminente es lo que está por ocurrir, y eminente, lo que sobresale. El contexto habla de prohibir, incumplir y riesgo cercano.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>El documental no intenta consolar a nadie. Sin música ni comentarios, ofrece un retrato crudo de una familia de Puno que pierde sus cultivos por una helada. La cámara acompaña con respeto: no busca lágrimas ni interroga al dolor, pero tampoco esconde las manos vacías, la deuda con el banco ni el silencio de la cena. Al terminar, uno comprende que la directora ha confiado en los hechos, convencida de que no necesitaban adornos.<br>¿Qué palabra reemplaza mejor a «crudo» en el fragmento?",
+              "opciones": [
+                "rudimentario",
+                "destemplado",
+                "descarnado",
+                "despiadado",
+                "inmaduro"
+              ],
+              "correcta": 2,
+              "resolucion": "Aquí «crudo» califica un retrato que muestra los hechos sin adornos ni suavizarlos, es decir, descarnado. «Despiadado» implicaría crueldad, pero la cámara «acompaña con respeto»; los demás términos responden a otros usos de la palabra, ajenos al contexto.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>En la caleta, cada lancha tiene su turno para tender la red frente a las peñas. No hay cuaderno, sorteo ni multa que lo ordene; es un acuerdo tácito que los hijos aprenden mirando a sus padres. Si alguien llega de otro puerto y se adelanta, nadie le grita: simplemente dejan de ayudarlo a varar su embarcación. Al segundo día, el forastero comprende y espera. Así se ha evitado, por años, que el mar se vacíe y que los vecinos se enemisten.<br>¿Cuál es el antónimo contextual de «tácito»?",
+              "opciones": [
+                "expreso",
+                "reciente",
+                "quebrantado",
+                "silencioso",
+                "sobreentendido"
+              ],
+              "correcta": 0,
+              "resolucion": "El acuerdo es tácito porque nadie lo escribió ni lo declaró; lo contrario es un acuerdo expreso, es decir, manifestado con claridad. «Sobreentendido» es sinónimo, y «quebrantado» se opone a respetado, no a tácito.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Durante décadas, las lluvias de la cuenca fueron regulares y las familias de Oxapampa sembraban con confianza. Hoy los manantiales menguan, la tala avanza y los suelos sin raíces se deslizan con cada aguacero. Para paliar el daño, varios agricultores plantan árboles nativos en las quebradas y cercan los lugares donde brota el agua. El resultado es todavía modesto, pero ya se nota: donde volvió la sombra, el suelo conserva la humedad por más tiempo.<br>¿Qué reemplazo altera el sentido del fragmento?",
+              "opciones": [
+                "«manantiales» por «ojos de agua»",
+                "«modesto» por «limitado»",
+                "«paliar» por «mitigar»",
+                "«menguan» por «decrecen»",
+                "«regulares» por «mediocres»"
+              ],
+              "correcta": 4,
+              "resolucion": "Las lluvias eran «regulares» porque llegaban con constancia, y por eso se sembraba con confianza; «mediocres» toma otra acepción, la de calidad mediana, y rompe esa relación. Los otros cambios conservan las ideas de fuente, disminución, alivio y alcance reducido.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>En el taller de retablos, la maestra Justina era parca en elogios. Miraba la pieza, la giraba hacia la ventana y decía apenas «ya casi». Los aprendices tardamos en comprender que ese «ya casi» valía más que los aplausos de la feria, donde cualquiera llamaba obra maestra a un muñeco torcido. Cuando por fin me dijo «está bien», guardé el retablo y no quise venderlo. Nunca volví a recibir un premio que me alegrara tanto.<br>En la expresión «parca en elogios», ¿cuál es el antónimo contextual de «parca»?",
+              "opciones": [
+                "mezquina",
+                "locuaz",
+                "escueta",
+                "pródiga",
+                "severa"
+              ],
+              "correcta": 3,
+              "resolucion": "Ser parca en elogios es darlos en muy poca cantidad; lo contrario es ser pródiga en ellos, darlos con abundancia. «Locuaz» se opone a la persona de pocas palabras, pero aquí se mide la cantidad de elogios; «escueta» y «mezquina» se acercan al sentido original.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>La conductora del noticiero, de voz grave y pausada, anunció que la sequía era ya un problema grave en los valles del sur: dos represas estaban por debajo de la cuarta parte de su capacidad. No sonrió en todo el bloque. Su gesto grave convenció a los televidentes más que las cifras, y esa noche muchas familias cerraron el caño mientras se cepillaban los dientes. A veces, la manera de decir una noticia también informa.<br>¿Qué antónimos corresponden, en orden, a los tres usos de «grave»?",
+              "opciones": [
+                "leve, agudo, risueño",
+                "aguda, leve, risueño",
+                "suave, simple, liviano",
+                "aguda, risueño, leve",
+                "aguda, liviano, sencillo"
+              ],
+              "correcta": 1,
+              "resolucion": "Una voz grave se opone a una aguda; un problema grave, a uno leve; un gesto grave, es decir, serio, a uno risueño. La misma palabra cambia de antónimo según aquello que califica, y por eso no basta recordar una sola pareja del diccionario.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>A comienzos del siglo XX, Leland Locke demostró que muchos quipus siguen un orden decimal: la posición del nudo en la cuerda indica si se trata de unidades, decenas o centenas, y el tipo de nudo ayuda a precisar la cifra. Gracias a esa clave se leen hoy cantidades y sumas. Sin embargo, un grupo considerable de quipus no obedece esas reglas. Varios cronistas, además, refieren que los quipucamayocs se ayudaban de las cuerdas para relatar hazañas y genealogías. Nadie ha conseguido todavía leer con seguridad esos otros quipus.<br>¿Qué se infiere razonablemente del fragmento?",
+              "opciones": [
+                "La mayoría de los quipus conservados contendría genealogías incas.",
+                "Los quipus sin orden decimal serían ensayos fallidos de aprendices.",
+                "Algunos quipus pudieron registrar información distinta de cantidades.",
+                "Locke habría descifrado las hazañas guardadas en ciertos quipus.",
+                "Los cronistas habrían aprendido a leer los quipus sin orden decimal."
+              ],
+              "correcta": 2,
+              "resolucion": "Hay quipus que no siguen las reglas numéricas y testimonios de su uso para relatar: ambos datos permiten suponer otros contenidos. Que nadie los lea con seguridad descarta que Locke o los cronistas dejaran su clave, y nada indica una mayoría ni ensayos fallidos.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Un fondo regional aplica sus reglas sin excepciones. Todo proyecto que financia incluye un plan de reforestación. Ningún proyecto con plan de reforestación empieza en los meses secos, porque los plantones no resistirían sin lluvia. Los proyectos que no reciben dinero del fondo pueden empezar cuando sus responsables lo decidan. En el distrito de Ayna, la reparación de un canal comenzó en julio, uno de los meses secos de la zona.<br>¿Qué se deduce necesariamente sobre la reparación del canal?",
+              "opciones": [
+                "No fue financiada por el fondo regional.",
+                "Recibió dinero del fondo antes de julio.",
+                "Fue rechazada por el fondo debido a su fecha.",
+                "Incluye un plan de reforestación propio.",
+                "Empezó en julio por falta de presupuesto."
+              ],
+              "correcta": 0,
+              "resolucion": "Si empezó en un mes seco, no tiene plan de reforestación; y si no lo tiene, el fondo no la financió, pues exige ese plan en todos sus proyectos. No puede asegurarse que fuera rechazada: quizá sus responsables nunca pidieron el dinero.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Una posta de Huancavelica repartió filtros de agua a cuarenta familias de un centro poblado. Fueron bien recibidos y casi todas los usaron a diario. A los tres meses, los casos de diarrea infantil en esas familias se habían reducido a la mitad. El responsable comparó las cifras con las que él mismo había registrado antes del reparto y concluyó que los filtros explicaban la mejora. Con ese argumento, solicitó presupuesto para entregar filtros en toda la provincia.<br>¿Qué dato nuevo debilitaría más la conclusión del responsable?",
+              "opciones": [
+                "En las familias con filtro, los casos siguieron bajando al sexto mes.",
+                "Otras postas de la región pidieron filtros del mismo fabricante.",
+                "Las familias con filtro tenían, en promedio, dos niños pequeños.",
+                "En las familias sin filtro, los casos también bajaron a la mitad.",
+                "La provincia aprobó un presupuesto menor que el solicitado."
+              ],
+              "correcta": 3,
+              "resolucion": "Si la mejora fue igual donde no hubo filtros, debe existir otra causa común, como un cambio de estación, y la inferencia pierde apoyo. Que los casos sigan bajando la refuerza, y el presupuesto o los pedidos de otras postas no informan sobre la causa.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Anselmo puso dos platos en la mesa y, al darse cuenta, guardó uno. Afuera, los vecinos seguían llegando con flores que ya no había dónde poner. Él agradecía con un gesto, como quien recibe un vuelto equivocado y no se anima a reclamar. Cuando todos se marcharon, se sentó frente a la silla vacía y sirvió el café como cada tarde: el suyo, sin azúcar; el otro, con dos cucharadas. Después apagó la radio, que seguía encendida en la estación que él nunca escuchaba.<br>¿Qué se infiere sobre Anselmo?",
+              "opciones": [
+                "Olvida las cosas a causa de una enfermedad propia de la vejez.",
+                "Está disgustado porque los vecinos llegaron sin avisarle.",
+                "Recibe flores de sus vecinos porque celebra un aniversario.",
+                "Espera a un familiar que se ha retrasado para tomar el café.",
+                "Acaba de perder a la persona con quien compartía la mesa."
+              ],
+              "correcta": 4,
+              "resolucion": "Los indicios se refuerzan entre sí: el plato de más, las flores, la silla vacía, el segundo café a gusto de otro y la radio en una estación ajena apuntan a una muerte reciente. Un olvido aislado o las flores por separado admitirían otra lectura; el conjunto, no.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Una reserva natural ofrece doscientos cupos de ingreso por día: la mitad se destina a grupos escolares y la otra mitad, al público general. Los cupos de un grupo no pueden pasar al otro. En julio, los doscientos se ocuparon todos los días. En agosto, los cupos escolares quedaron casi vacíos, aunque los del público general volvieron a ocuparse por completo cada día. La administración evalúa ahora si conviene cambiar el reparto para el próximo año.<br>I. En agosto se ocuparon, en total, menos cupos que en julio.<br>II. En agosto hubo personas del público general que se quedaron sin cupo.<br>III. En ambos meses, el público general ocupó cien cupos diarios.<br>¿Qué afirmaciones se infieren necesariamente?",
+              "opciones": [
+                "Solo III",
+                "Solo I y III",
+                "Solo I y II",
+                "I, II y III",
+                "Solo I"
+              ],
+              "correcta": 1,
+              "resolucion": "El público general llenó sus cien cupos en ambos meses (III) y en agosto faltaron escolares, sin que otros tomaran su lugar (I). La II es posible, pero no necesaria: que los cupos se ocupen por completo no prueba que quedara gente fuera.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>A las tres de la tarde, la plaza de un distrito de Piura registra varios grados menos que la avenida vecina. No es por el viento, que sopla igual en ambas, sino por los algarrobos: su copa impide que el sol caliente el suelo, y sus hojas liberan vapor de agua que refresca el aire. De noche la diferencia continúa, porque el pavimento de la avenida, que carece de sombra, devuelve el calor que acumuló durante el día.<br>Si los algarrobos se reemplazaran por toldos que dieran exactamente la misma sombra, ¿qué ocurriría probablemente con la plaza?",
+              "opciones": [
+                "Seguiría tan fresca como hoy, pues la sombra no cambiaría.",
+                "Tendría el calor de la avenida, pues se quedaría sin árboles.",
+                "Sería más fresca que la avenida de día, pero no de noche.",
+                "Sería más fresca que hoy, pues los toldos no liberan vapor.",
+                "Sería menos fresca que hoy, pero más fresca que la avenida."
+              ],
+              "correcta": 4,
+              "resolucion": "El pasaje señala dos causas de la frescura: la sombra y el vapor de las hojas. Con toldos se conserva la primera y se pierde la segunda, así que la ventaja frente a la avenida se reduce sin anularse, incluso de noche, porque el suelo seguiría sin acumular tanto calor.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Quienes recopilan huainos suelen preguntar cuál es la versión original. La pregunta me parece mal planteada. Un huaino pasa de una fiesta a otra, y cada cantora le agrega una estrofa, le quita otra o le cambia el nombre del río. Esas variantes no lo estropean: son la prueba de que sigue vivo. Cuando una canción queda fija en una grabación que todos imitan sin mover una sílaba, empieza a parecerse a una pieza de vitrina: se conserva, pero ya no conversa con nadie.<br>Un grupo juvenil canta un huaino antiguo con una estrofa nueva sobre la migración. ¿Qué opinaría probablemente la autora?",
+              "opciones": [
+                "Que la estrofa vale si luego se graba y nadie la cambia",
+                "Que el grupo debió buscar primero la versión original",
+                "Que la estrofa nueva muestra la vitalidad de la canción",
+                "Que un huaino antiguo debe conservarse sin alteraciones",
+                "Que el cambio estropea la canción, aunque la difunda"
+              ],
+              "correcta": 2,
+              "resolucion": "La autora sostiene que las variantes prueban que un huaino «sigue vivo»; una estrofa sobre un asunto actual es justamente una de ellas. Exigir la versión original, fijar la grabación o prohibir cambios son actitudes que ella cuestiona.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>A mediados del siglo XIX, el guano de las islas se convirtió en la principal fuente de ingresos del Estado peruano. Parecía inagotable. Confiados en él, los gobiernos eliminaron impuestos, aumentaron el número de empleados públicos y contrataron préstamos que se pagarían con las ventas futuras. En la década de 1870, los mejores depósitos se agotaban y otros fertilizantes competían en el mercado. Los ingresos cayeron, pero las deudas y los gastos permanecieron. El problema, entonces, no fue tener guano, sino apoyar las cuentas públicas en un solo recurso.<br>Según la lógica del autor, si el Estado hubiera mantenido otras fuentes de ingresos, probablemente…",
+              "opciones": [
+                "habría vendido el guano a mejor precio en el extranjero.",
+                "habría evitado la competencia de los otros fertilizantes.",
+                "habría necesitado más préstamos para sostener sus gastos.",
+                "habría afrontado con menos dificultad la caída del guano.",
+                "habría conservado por más tiempo los depósitos de las islas."
+              ],
+              "correcta": 3,
+              "resolucion": "Para el autor, la causa de la crisis fue depender de un solo recurso; con otros ingresos, la caída del guano habría golpeado menos las cuentas públicas. Esa condición no alteraría el agotamiento de los depósitos, la competencia ni el precio del producto.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>Cuando se ensancha una avenida congestionada, el alivio suele durar poco. Las primeras semanas se viaja más rápido, y la noticia se difunde. Entonces regresan quienes evitaban esa ruta, quienes salían de madrugada para ganarle al tráfico y quienes habían preferido el bus. Al cabo de unos años, los nuevos carriles están tan llenos como los antiguos. El espacio adicional no atendió una demanda fija: la hizo crecer. Por eso, algunas ciudades invierten primero en transporte público y dejan la ampliación de pistas para el final.<br>Un centro comercial duplicará su estacionamiento gratuito, que hoy se llena a diario. Si se cumple la lógica del fragmento, ¿qué ocurrirá con el tiempo?",
+              "opciones": [
+                "Más clientes irán en auto y el lugar volverá a llenarse.",
+                "Los clientes llegarán de madrugada para asegurar un sitio.",
+                "Irán los mismos autos de hoy, pues la demanda no cambiará.",
+                "Los clientes actuales hallarán sitio y sobrarán espacios.",
+                "Más clientes irán en bus y el lugar quedará casi vacío."
+              ],
+              "correcta": 0,
+              "resolucion": "El principio del pasaje es que ampliar el espacio aumenta la demanda. Trasladado al estacionamiento, la facilidad para hallar sitio atraerá a quienes antes iban de otro modo, hasta llenarlo otra vez. Prever espacios sobrantes supone una demanda fija, justo lo que se niega.",
+              "nivel": 3
+            },
+            {
+              "pregunta": "Lee el fragmento:<br>La telemedicina ha acercado a los especialistas a comunidades de Loreto a las que antes solo se llegaba tras muchas horas de río. Una enfermera envía la fotografía de una lesión y recibe indicaciones el mismo día; así se evitan viajes costosos y se detectan a tiempo los casos graves. Los resultados de los dos primeros años son alentadores. Ahora bien, todo ese sistema descansa en algo que el informe oficial apenas menciona: una señal de internet que se interrumpe con cada tormenta.<br>¿Qué asunto desarrollaría con mayor probabilidad el párrafo siguiente?",
+              "opciones": [
+                "Las dificultades de las enfermeras para reconocer una lesión",
+                "Los riesgos de que la atención dependa de una conexión inestable",
+                "Las causas de las tormentas que se producen en la selva de Loreto",
+                "Las ventajas económicas de evitar los viajes largos por el río",
+                "Los logros de la telemedicina en otras regiones de la Amazonía"
+              ],
+              "correcta": 1,
+              "resolucion": "«Ahora bien» cierra la lista de logros y abre una objeción: el sistema se apoya en una señal que falla. Lo esperable es que se examine esa debilidad; volver a las ventajas ignora el giro, y las tormentas interesan solo porque cortan la conexión.",
+              "nivel": 3
             }
           ]
         },
@@ -343,7 +817,8 @@
                 "La velocidad de lectura mecánica.",
                 "El conocimiento ortográfico del estudiante."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Reconocer la postura de un autor y contrastarla con la propia realidad exige interpretar y evaluar, no solo recordar. Eso es lectura crítica: el lector toma posición frente a lo que lee."
             },
             {
               "pregunta": "Los textos continuos están formados por oraciones organizadas en párrafos. Si un estudiante debe leer un reportaje periodístico sobre el cambio climático para extraer las causas principales, ¿qué tipo de estructura textual está procesando?",
@@ -353,7 +828,8 @@
                 "Texto continuo.",
                 "Texto mixto."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Un reportaje se desarrolla en oraciones y párrafos que se leen de corrido, rasgo propio del texto continuo. Sería discontinuo si la información viniera en tablas, gráficos o mapas, y mixto si combinara ambos formatos."
             },
             {
               "pregunta": "A partir de 2017, San Marcos introdujo cambios en su examen de admisión. Si en una prueba te encuentras con un texto que incluye un gráfico estadístico sobre la pobreza en el Perú junto a un artículo de opinión, ¿a qué tipo de texto te estás enfrentando según la clasificación mencionada?",
@@ -363,7 +839,8 @@
                 "Texto descriptivo simple.",
                 "Texto argumentativo lineal."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El gráfico estadístico no se lee en líneas y párrafos, sino relacionando sus datos: es información discontinua. Al ir junto a un artículo escrito, el conjunto combina ambos formatos y también se llama mixto."
             },
             {
               "pregunta": "En un texto narrativo, se relata una historia en un tiempo y lugar. Si lees el inicio de 'Cien años de soledad' donde el coronel Aureliano Buendía recuerda el día que conoció el hielo, ¿cuál es la intención principal de este fragmento?",
@@ -373,7 +850,8 @@
                 "Describir químicamente la composición del hielo.",
                 "Debatir sobre la existencia del coronel."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Hay un personaje, el coronel Buendía, y un hecho ubicado en el tiempo: el día en que conoció el hielo. Contar sucesos vividos por personajes es lo propio de la narración; no se busca convencer ni explicar el hielo."
             },
             {
               "pregunta": "Un texto descriptivo presenta características de algo o alguien. Si un vendedor te detalla las especificaciones técnicas, la potencia y el diseño de un equipo de sonido para que lo compres, aunque su fin último sea vender, ¿qué tipo de secuencia textual está utilizando predominantemente en su discurso?",
@@ -383,7 +861,8 @@
                 "Descriptiva.",
                 "Expositiva."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Potencia, diseño y especificaciones son características del objeto, y enumerarlas es describir. Vender es el propósito final, pero la secuencia se reconoce por la forma del discurso: aquí no hay una tesis defendida con razones."
             },
             {
               "pregunta": "El texto expositivo busca informar con objetividad. Si un médico publica un artículo sobre los protocolos de higiene para prevenir enfermedades sin incluir opiniones personales, ¿qué característica esencial define a este texto?",
@@ -393,7 +872,8 @@
                 "El uso de personajes ficticios.",
                 "La intención de vender medicamentos."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El artículo informa sobre protocolos y deja fuera las opiniones de quien escribe. Esa neutralidad define al texto expositivo; si dominaran la primera persona y el juicio propio, pasaría a ser subjetivo."
             },
             {
               "pregunta": "El texto argumentativo tiene como fin convencer. Si un autor escribe un ensayo sosteniendo que 'el uso excesivo de videojuegos daña la socialización de los niños' y utiliza estudios psicológicos para respaldarlo, ¿qué elemento es fundamental para validar su tesis?",
@@ -403,7 +883,8 @@
                 "Las imágenes decorativas.",
                 "La extensión del texto."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Una tesis es una postura discutible y por sí sola no convence: necesita razones que la respalden. Los estudios psicológicos cumplen aquí esa función, pues dan sustento a lo que afirma el ensayo."
             },
             {
               "pregunta": "Los textos dialécticos presentan dos posturas enfrentadas. En el ejemplo del video, Borges y Sábato conversan sobre las fábulas. Si Borges sugiere que a Esopo le interesaba más la idea de animales hablando que la moraleja, y Sábato afirma que el arte no debe ser moralizador, ¿qué relación existe entre sus posturas?",
@@ -423,7 +904,8 @@
                 "Leer lo más rápido posible.",
                 "Memorizar los colores del gráfico."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "En una infografía el sentido se reparte entre cifras y palabras, así que hay que ir de unas a otras y comprobar si la conclusión coincide con los porcentajes. Leer solo el texto dejaría la mitad de la información fuera."
             },
             {
               "pregunta": "Cassany propone una lectura reflexiva. Si un postulante lee un texto filosófico complejo a una velocidad de 500 palabras por minuto y no logra captar las ideas centrales, ¿qué principio de la lectura eficaz mencionado en el video está violando?",
@@ -433,7 +915,8 @@
                 "Que los textos filosóficos no se deben leer.",
                 "Que debe leer más rápido para acabar el examen."
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "Leer rápido sin captar las ideas centrales no es leer con eficacia. Un texto filosófico denso pide bajar el ritmo, hacer pausas y releer, porque lo que importa es comprender y no la cantidad de palabras por minuto."
             },
             {
               "pregunta": "¿Qué significa el acrónimo DECO en el contexto del examen de admisión de San Marcos?",
@@ -443,7 +926,8 @@
                 "Desarrollo de Conocimientos",
                 "Departamento de Comprensión"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "DECO une las dos primeras letras de «destrezas» y de «cognitivas». El nombre refleja el enfoque del examen: evaluar cómo el postulante comprende, infiere y razona, más que cuánto recuerda."
             },
             {
               "pregunta": "¿Cómo se define un texto continuo según el video?",
@@ -453,7 +937,8 @@
                 "Texto que presenta diálogos teatrales.",
                 "Texto que incluye mapas y tablas."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Se llama continuo porque la información fluye de oración en oración y de párrafo en párrafo, en lectura lineal. Los mapas, tablas e imágenes pertenecen, en cambio, a los textos discontinuos."
             },
             {
               "pregunta": "¿Qué tipo de texto busca convencer al lector a través de una tesis y argumentos?",
@@ -463,7 +948,8 @@
                 "Texto argumentativo",
                 "Texto expositivo"
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Tesis y argumentos son las piezas básicas de la argumentación: se plantea una postura y se dan razones para que el lector la acepte. El texto expositivo también trata un tema, pero solo busca informar."
             },
             {
               "pregunta": "¿Cuál es la característica principal de un texto expositivo?",
@@ -473,7 +959,8 @@
                 "Describir las cualidades de un objeto.",
                 "Presentar un diálogo entre dos personas."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Exponer es dar a conocer un tema con datos y explicaciones, sin tomar partido. Relatar historias corresponde a la narración, y detallar las cualidades de un objeto, a la descripción."
             },
             {
               "pregunta": "¿A partir de qué año el examen de San Marcos comenzó a incluir textos discontinuos y con imágenes?",
@@ -493,7 +980,8 @@
                 "Expositivo",
                 "Dialéctico"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El adjetivo expresa cualidades (alto, frío, antiguo), justo lo que se necesita para mostrar cómo es algo o alguien. La narración, en cambio, se apoya sobre todo en verbos de acción que hacen avanzar los hechos."
             },
             {
               "pregunta": "¿Qué nombre recibe el texto donde se presentan dos autores o fuentes informativas que polemizan sobre un tema?",
@@ -503,7 +991,8 @@
                 "Texto dialéctico",
                 "Texto descriptivo"
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Lo dialéctico supone confrontar puntos de vista: dos autores o fuentes tratan el mismo tema desde posiciones distintas. «Continuo» solo describe el formato en párrafos, no la existencia de una polémica."
             },
             {
               "pregunta": "¿Cuál es el límite de palabras por minuto recomendado para una lectura reflexiva según Cassany?",
@@ -523,7 +1012,8 @@
                 "Un manual de instrucciones.",
                 "Una noticia sobre economía."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "La novela de García Márquez relata hechos con personajes, tiempo y lugar, por lo que ilustra bien la narración. La receta y el manual dan indicaciones, y la noticia económica informa; ninguno es un texto literario."
             },
             {
               "pregunta": "¿Qué opinaba Ernesto Sábato sobre las obras de arte en el texto dialéctico presentado?",
@@ -533,7 +1023,8 @@
                 "Que deben tener moralejas claras como las fábulas.",
                 "Que no sirven para nada."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Sábato sostiene que el arte no tiene como fin dar lecciones de conducta. Eso no significa que sea inútil: lo que rechaza es reducir la obra a una enseñanza edificante, como la moraleja de una fábula."
             },
             {
               "pregunta": "Lee el siguiente horario de un taller municipal:<br>Actividad | Día | Hora<br>Teatro | Lunes | 4 p. m.<br>Dibujo | Miércoles | 3 p. m.<br>Danza | Viernes | 5 p. m.<br>¿Qué característica permite reconocerlo como un texto discontinuo?",
@@ -668,7 +1159,8 @@
                 "Que el mercado desapareció repentinamente.",
                 "Que el mercado se volvió legal y formal."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "«Florecer» está en sentido figurado: así como la planta alcanza su esplendor, una actividad crece y prospera. El contexto lo confirma, porque la crisis suele impulsar el comercio ilegal; nada indica que se volviera formal."
             },
             {
               "pregunta": "Si un estudiante lee un texto sobre la contaminación ambiental y encuentra una alternativa que dice 'la contaminación solo afecta a los animales marinos', pero el texto menciona efectos en el aire, suelo y salud humana, ¿por qué esta alternativa sería considerada incompatible según la explicación del profesor?",
@@ -678,7 +1170,8 @@
                 "Porque es una inferencia válida.",
                 "Porque el autor no mencionó a los animales."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "«Solo» excluye todo lo que no sean animales marinos, pero el texto habla también de aire, suelo y salud humana. Ese cuantificador convierte un dato parcialmente cierto en una afirmación que contradice la lectura."
             },
             {
               "pregunta": "En un texto dialéctico, el Autor A defiende el uso de la inteligencia artificial en la educación, mientras que el Autor B advierte sobre la pérdida de creatividad en los alumnos. Si se te pide identificar el tema central de la discusión, ¿cuál de las siguientes opciones sería la más adecuada según el modelo DECO?",
@@ -688,7 +1181,8 @@
                 "Las implicancias (positivas y negativas) de la inteligencia artificial en la educación.",
                 "La biografía de los creadores de la IA."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "El tema de un texto dialéctico debe incluir a ambos autores: uno defiende la inteligencia artificial en la educación y el otro alerta sobre sus riesgos. Hablar solo de ventajas dejaría fuera la mitad del debate."
             },
             {
               "pregunta": "Si un texto narra que 'Juan obtuvo una beca para estudiar un posgrado en Francia tras un riguroso concurso', y se te pide realizar una inferencia sobre las cualidades de Juan, ¿cuál sería una conclusión válida basada en los datos implícitos?",
@@ -698,7 +1192,8 @@
                 "Juan viajará a Francia de vacaciones.",
                 "Juan no sabe hablar francés."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Ganar una beca tras un concurso riguroso supone haber superado a otros por mérito, lo que permite deducir esfuerzo y buen rendimiento. Que haya pagado contradice la beca, y sobre su francés no hay ningún dato."
             },
             {
               "pregunta": "En una pregunta de extrapolación, se plantea: 'Si el gobierno no hubiera invertido en la reconstrucción de las zonas afectadas por el sismo, probablemente...'. ¿Qué característica fundamental debe tener la respuesta correcta para este tipo de pregunta?",
@@ -708,7 +1203,8 @@
                 "Debe contradecir totalmente el tema del texto.",
                 "Debe ser una afirmación certera y absoluta."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El «si… no hubiera» plantea un escenario que no ocurrió, así que solo cabe estimar qué habría pasado siguiendo la lógica del texto. La palabra «probablemente» descarta tanto la copia literal como la certeza absoluta."
             },
             {
               "pregunta": "Al analizar un gráfico sobre la preferencia de carreras universitarias, se observa que las universidades privadas tienen el triple de alumnos en 'Derecho' que las públicas. Si una opción dice 'Las universidades públicas no enseñan Derecho', ¿por qué esta afirmación es incorrecta basándose en la lectura de gráficos?",
@@ -718,7 +1214,8 @@
                 "Porque las universidades públicas son mejores.",
                 "Porque el texto no menciona a las públicas."
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "Que las privadas tengan el triple de alumnos supone que las públicas también tienen algunos, solo que menos. Una cantidad menor no equivale a cero: ese es el error típico al leer gráficos comparativos."
             },
             {
               "pregunta": "Si un texto describe a un personaje como un 'dechado de virtudes', y el estudiante desconoce el significado de 'dechado', ¿qué estrategia recomienda el profesor para deducir su significado?",
@@ -728,7 +1225,8 @@
                 "Buscar en un diccionario físico durante el examen.",
                 "Marcar cualquier opción al azar."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Las palabras vecinas orientan: si a alguien se lo asocia con «virtudes», «dechado» debe apuntar a algo ejemplar, y en efecto significa modelo. En el examen no hay diccionario, y saltarse el término deja la duda abierta."
             },
             {
               "pregunta": "En un texto sobre la 'fuga de talentos', el autor critica que los científicos se vayan al extranjero. Si se te pide extrapolar una situación contraria: 'Si el Estado invirtiera más en ciencia y tecnología, entonces...', ¿cuál sería la consecuencia lógica?",
@@ -738,7 +1236,8 @@
                 "El Estado quebraría económicamente.",
                 "Nadie estudiaría carreras de ciencias."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Si los científicos se van por falta de apoyo, invertir en ciencia elimina la causa y su efecto debería reducirse. La extrapolación invierte la condición y saca la consecuencia, siempre en términos de probabilidad."
             },
             {
               "pregunta": "Si la idea principal de un texto es 'La violencia contra la mujer ha incrementado alarmantemente en la última década', ¿por qué la opción 'El caso de María muestra la crueldad de su agresor' no puede ser la idea principal?",
@@ -748,7 +1247,8 @@
                 "Porque María no es un nombre real.",
                 "Porque el texto no tiene idea principal."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "La idea principal habla de un fenómeno general: el aumento de la violencia en una década. El caso de María es un ejemplo que lo ilustra; puede ser verdadero y aun así no abarcar todo el texto."
             },
             {
               "pregunta": "En el texto sobre los refugiados, el Texto A argumenta que su llegada perjudica a los residentes locales. Si una pregunta te pide identificar una idea compatible con el Texto A, ¿cuál elegirías?",
@@ -758,7 +1258,8 @@
                 "Los residentes locales disfrutan compartir su cultura con los refugiados.",
                 "Los refugiados no tienen intención de trabajar."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Una idea compatible va en la misma línea del texto. Si el autor sostiene que los residentes salen perjudicados, la competencia laboral y la baja de salarios concretan ese daño; decir que la economía siempre mejora lo contradice."
             },
             {
               "pregunta": "¿Qué nombre recibe el tipo de pregunta que busca un significado equivalente de una palabra según el entorno del texto?",
@@ -768,7 +1269,8 @@
                 "Etimología",
                 "Definición de diccionario"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El significado de una palabra puede variar según las que la rodean, y estas preguntas piden el valor que toma en ese texto. El sentido literal o de diccionario existe fuera del contexto y puede no encajar."
             },
             {
               "pregunta": "¿Qué es una idea incompatible en comprensión lectora?",
@@ -778,7 +1280,8 @@
                 "Una idea que refuerza la tesis del autor.",
                 "Una idea que aparece al inicio del texto."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Incompatible es lo que no puede sostenerse junto con el texto, porque lo niega o se aparta de lo que dice. Resumirlo o reforzar la tesis del autor sería, por el contrario, coincidir con él."
             },
             {
               "pregunta": "¿Cuál es la diferencia principal entre idea principal e idea secundaria?",
@@ -788,7 +1291,8 @@
                 "No hay diferencia, son lo mismo.",
                 "La idea secundaria siempre va primero."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "La diferencia está en el alcance: la principal sostiene todo el texto y las secundarias la explican, detallan o ejemplifican. No depende del lugar, pues la idea principal puede ir al inicio, al medio o al final."
             },
             {
               "pregunta": "¿Qué es una inferencia en el contexto de la habilidad verbal?",
@@ -798,7 +1302,8 @@
                 "Adivinar lo que el autor quiso decir.",
                 "Resumir el texto en una línea."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Inferir es pasar de lo dicho a lo no dicho, pero con apoyo en los datos del texto. Ese sustento la separa de adivinar, y el hecho de ir más allá de lo escrito la separa de copiar o resumir."
             },
             {
               "pregunta": "¿En qué consiste la extrapolación?",
@@ -808,7 +1313,8 @@
                 "En buscar errores ortográficos en el texto.",
                 "En memorizar los datos numéricos."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Extrapolar es llevar la lógica del texto a un escenario distinto: se modifica una condición y se deduce qué pasaría. Por eso sus preguntas suelen empezar con «Si…» y usar el condicional."
             },
             {
               "pregunta": "¿Qué característica define a un texto dialéctico?",
@@ -818,7 +1324,8 @@
                 "Es un texto narrativo sobre un diálogo de amigos.",
                 "Es un texto que no tiene título."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Lo esencial es la confrontación de puntos de vista sobre un mismo asunto. Un diálogo entre amigos dentro de un cuento no basta: ahí hay conversación narrada, no necesariamente posturas en debate."
             },
             {
               "pregunta": "¿Qué tipo de texto se introdujo en el examen de admisión de San Marcos desde 2017 que incluye imágenes o gráficos?",
@@ -828,7 +1335,8 @@
                 "Texto literario.",
                 "Texto en inglés."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Las imágenes y los gráficos no se leen en secuencia de párrafos, de ahí el nombre de discontinuo; si además hay texto escrito, es mixto. Filosófico y literario aluden al contenido, no al formato."
             },
             {
               "pregunta": "¿Qué significa que una pregunta pida el 'tema central'?",
@@ -838,7 +1346,8 @@
                 "Pide la fecha de publicación.",
                 "Pide contar el número de párrafos."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Preguntar por el tema central es preguntar de qué trata el texto, y se contesta con una frase breve que cubra todo el contenido. El autor, la fecha o el número de párrafos son datos externos a ese asunto."
             },
             {
               "pregunta": "¿Qué término suele usar San Marcos para referirse a la destreza cognitiva en sus exámenes?",
@@ -848,7 +1357,8 @@
                 "TOEFL",
                 "PISA"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "DECO abrevia «destrezas cognitivas», el enfoque del examen de San Marcos. TOEFL es una prueba de inglés y PISA es la evaluación internacional de escolares de la OCDE; el memorismo es justo lo que se quiere superar."
             },
             {
               "pregunta": "¿Qué implica la 'compatibilidad' de una idea con el texto?",
@@ -858,7 +1368,8 @@
                 "Que la idea es opuesta a lo que piensa el autor.",
                 "Que la idea es más larga que el texto original."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Una idea es compatible cuando puede afirmarse sin chocar con el texto, ya sea porque este la dice o porque se desprende de él. No hace falta que sea idéntica ni literal; basta con que no lo contradiga y tenga sustento."
             },
             {
               "pregunta": "Lee el texto:<br>La biblioteca del barrio amplió de siete a catorce días el plazo para devolver las novelas. Los libros escolares mantienen el préstamo de siete días. La modificación empezará el próximo lunes.<br><br>¿Cuál es el tema central del texto?",
@@ -993,7 +1504,8 @@
                 "Sinonimia",
                 "Antonimia recíproca"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "La frase completa admite dos lecturas: que murió el animal de Juan o que Juan, llamado burro, murió. Ese doble sentido del enunciado es la ambigüedad; la polisemia se refiere solo a los varios significados de una palabra."
             },
             {
               "pregunta": "En la frase 'La hoja del árbol cayó sobre la hoja de papel', ambas palabras 'hoja' comparten un rasgo común (delgadez/lámina). Según el video, ¿qué relación semántica existe cuando una misma palabra tiene múltiples significados relacionados por su origen o características?",
@@ -1003,7 +1515,8 @@
                 "Polisemia",
                 "Antonimia"
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Ambos usos de «hoja» conservan un rasgo común, la forma delgada y plana, porque uno nació por semejanza con el otro. En la homonimia, en cambio, la coincidencia es casual y los significados no guardan relación."
             },
             {
               "pregunta": "Si comparamos las palabras 'vino' (bebida) y 'vino' (del verbo venir), y notamos que no tienen ningún rasgo en común ni origen compartido, ¿ante qué fenómeno semántico nos encontramos?",
@@ -1013,7 +1526,8 @@
                 "Paronimia",
                 "Sinonimia"
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "La bebida y la forma del verbo «venir» coinciden por casualidad: tienen orígenes distintos y ningún rasgo compartido. Si los significados estuvieran emparentados, se trataría de polisemia."
             },
             {
               "pregunta": "En las palabras 'hierba' (planta, sustantivo) y 'hierva' (verbo hervir), además de la diferencia ortográfica (b/v), pertenecen a categorías gramaticales diferentes. ¿Qué tipo específico de homonimia es esta?",
@@ -1023,7 +1537,8 @@
                 "Homonimia Paradigmática",
                 "Homonimia Recíproca"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Suenan igual, pero una es sustantivo y la otra es forma del verbo «hervir». Cuando los homónimos pertenecen a categorías gramaticales distintas, la homonimia es parcial; sería absoluta si ambas fueran, por ejemplo, sustantivos."
             },
             {
               "pregunta": "Si decimos 'Anteayer jugamos' (pasado) y 'Ahora jugamos' (presente), el verbo 'jugamos' se escribe y pronuncia igual pero varía en su accidente gramatical de tiempo. ¿Cómo clasifica el video a este tipo de homonimia?",
@@ -1033,7 +1548,8 @@
                 "Polisemia verbal",
                 "Paronimia"
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "Las dos formas pertenecen al paradigma, es decir, a la conjugación de un mismo verbo, «jugar», y coinciden aunque una sea pasado y la otra presente. La absoluta une palabras distintas de igual categoría."
             },
             {
               "pregunta": "Dos estudiantes discuten sobre las palabras 'inicuó' (malvado) e 'inocuo' (que no hace daño). Al notar que su escritura y pronunciación son parecidas pero no idénticas, y sus significados son diferentes, ¿qué relación semántica identifican?",
@@ -1043,7 +1559,8 @@
                 "Sinonimia",
                 "Ambigüedad"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Los parónimos se parecen en escritura y sonido sin llegar a ser iguales, y por eso se confunden. «Inicuo» e «inocuo» difieren en una vocal; para ser homónimos tendrían que pronunciarse igual."
             },
             {
               "pregunta": "En la relación entre 'comprador' y 'vendedor', la existencia de uno depende necesariamente de la existencia del otro. ¿Qué tipo de antonimia se ejemplifica aquí?",
@@ -1053,7 +1570,8 @@
                 "Antonimia Complementaria",
                 "Antonimia Recíproca"
               ],
-              "correcta": 3
+              "correcta": 3,
+              "resolucion": "Nadie compra si no hay quien venda: cada término supone la existencia del otro, y eso es la reciprocidad. En la complementaria ocurre lo contrario, pues afirmar un término excluye al otro."
             },
             {
               "pregunta": "Si analizamos los términos 'vivo' y 'muerto', donde afirmar uno implica negar la posibilidad del otro (no se puede estar vivo y muerto a la vez), ¿qué clase de antonimia es?",
@@ -1063,7 +1581,8 @@
                 "Antonimia Gradual",
                 "Antonimia Gramatical"
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "Entre vivo y muerto no hay punto medio: afirmar uno obliga a negar el otro. Por eso no es gradual, como frío y caliente, ni recíproca, como padre e hijo, donde ambos términos se necesitan."
             },
             {
               "pregunta": "Al decir que 'manzana' es un tipo de 'fruta', y 'plátano' también es un tipo de 'fruta', ¿qué relación de inclusión existe entre 'manzana' y 'plátano' al pertenecer al mismo género?",
@@ -1073,7 +1592,8 @@
                 "Cohiponimia",
                 "Sinonimia"
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Manzana y plátano están en el mismo nivel, incluidos ambos en «fruta», y eso los hace cohipónimos. La hiponimia es la relación vertical: la que va de cada uno de ellos hacia «fruta»."
             },
             {
               "pregunta": "Si alguien dice 'Hace frío', y luego 'Hace calor', reconociendo que existe un punto medio como 'tibio', ¿qué tipo de antonimia admite grados de intensidad?",
@@ -1083,7 +1603,8 @@
                 "Antonimia Recíproca",
                 "Antonimia Gramatical"
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "Frío y calor son extremos de una escala con puntos intermedios, como tibio, y admiten grados: más frío, muy frío. La complementaria no tiene término medio, como ocurre entre vivo y muerto."
             },
             {
               "pregunta": "¿Qué relación semántica se produce cuando dos palabras tienen igual escritura y pronunciación pero significados diferentes sin origen común?",
@@ -1093,7 +1614,8 @@
                 "Paronimia",
                 "Sinonimia"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "La pista es «sin origen común»: la forma coincide por azar y los significados no se relacionan, como en «vino» (bebida) y «vino» (de venir). En la polisemia los sentidos provienen de una misma palabra."
             },
             {
               "pregunta": "¿Cómo se llaman las palabras homónimas que tienen igual escritura?",
@@ -1103,7 +1625,8 @@
                 "Parónimas",
                 "Antónimas"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El término une «homo» (igual) y «grafo» (escritura): se escriben igual, pero significan cosas distintas, como «vino» (la bebida) y «vino» (del verbo venir). «Homófonas», de «fono» (sonido), son las que suenan igual aunque puedan escribirse distinto."
             },
             {
               "pregunta": "¿Qué tipo de homonimia se da cuando las palabras pertenecen a la misma categoría gramatical (ej. 'lima' fruta y 'lima' ciudad, ambos sustantivos)?",
@@ -1113,7 +1636,8 @@
                 "Homonimia Paradigmática",
                 "Homonimia Relativa"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Coinciden en la forma y también en la categoría gramatical, pues ambas son sustantivos; por eso la homonimia es absoluta. Sería parcial si una fuera sustantivo y la otra verbo, como «vino» (bebida) y «vino» (de venir)."
             },
             {
               "pregunta": "¿Qué tipo de antonimia se forma agregando un prefijo a la palabra (ej. normal - anormal)?",
@@ -1123,7 +1647,8 @@
                 "Antonimia Gramatical",
                 "Antonimia Complementaria"
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "El contrario se obtiene con un recurso de la gramática, el prefijo negativo: a-normal, in-útil, des-leal. En la antonimia propia, en cambio, las palabras tienen raíces distintas, como «alto» y «bajo»."
             },
             {
               "pregunta": "¿Cuál es la relación semántica donde una palabra incluye el significado de otras por ser el género o clase mayor (ej. 'fruta' respecto a 'manzana')?",
@@ -1133,7 +1658,8 @@
                 "Cohiponimia",
                 "Polisemia"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "«Hiper» indica superioridad: el hiperónimo es el término amplio que abarca a otros, como «fruta» respecto de manzana o pera. La hiponimia mira la relación al revés, desde lo específico hacia lo general."
             },
             {
               "pregunta": "¿Cómo se llaman las palabras que tienen igual pronunciación pero diferente escritura (ej. 'bota' y 'vota')?",
@@ -1143,7 +1669,8 @@
                 "Parónimas",
                 "Sinónimas"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "«Bota» y «vota» suenan igual en español porque b y v representan el mismo sonido, pero se escriben distinto. De «homo» (igual) y «fono» (sonido) viene el nombre; las homógrafas coinciden en la escritura."
             },
             {
               "pregunta": "¿Qué relación semántica se da cuando una palabra está contenida dentro de otra de mayor amplitud (ej. 'manzana' es un ______ de 'fruta')?",
@@ -1153,7 +1680,8 @@
                 "Antónimo",
                 "Parónimo"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "«Hipo» significa debajo: la manzana es una clase específica incluida en «fruta», así que es su hipónimo. El hiperónimo es el término mayor, en este caso la propia palabra «fruta»."
             },
             {
               "pregunta": "¿Qué relación semántica existe entre 'flaco' y 'enjuto' según el video?",
@@ -1163,7 +1691,8 @@
                 "Sinonimia",
                 "Paronimia"
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "«Enjuto» se dice de alguien delgado, de pocas carnes, prácticamente lo mismo que «flaco». Son palabras de forma muy distinta con significado equivalente, lo que descarta la homonimia y la paronimia."
             },
             {
               "pregunta": "¿Cuál es la diferencia principal entre paronimia y homonimia?",
@@ -1173,7 +1702,8 @@
                 "La homonimia solo se da en verbos.",
                 "No hay diferencia, son lo mismo."
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "La diferencia está en el grado de coincidencia formal: «inicuo» e «inocuo» solo se parecen, mientras que «vino» y «vino» coinciden por completo. En ambos casos los significados son distintos."
             },
             {
               "pregunta": "¿Qué ejemplo utiliza el video para explicar la polisemia (una palabra con varios significados relacionados)?",
@@ -1183,7 +1713,8 @@
                 "Aro (anillo) y Aro (arar)",
                 "Inicuo e Inocuo"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "La cola de cabello se llama así por su parecido con la del animal: son sentidos relacionados. En rigor, la cola de pegar tiene otro origen y es homónima. Los otros pares no sirven: «vino» y «aro» son homónimos; «inicuo» e «inocuo», parónimos."
             },
             {
               "pregunta": "En «La explicación fue breve: duró apenas un minuto», ¿qué palabra puede reemplazar a «breve» sin cambiar el sentido?",
@@ -1318,7 +1849,8 @@
                 "Memorizar todo el diccionario de la RAE.",
                 "Resolver crucigramas solo los fines de semana."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El vocabulario crece con dosis pequeñas y constantes: una palabra por la mañana, otra por la tarde y otra por la noche. Los demás planes son semanales, de fin de semana o imposibles de cumplir, no un hábito diario."
             },
             {
               "pregunta": "Para determinar el sinónimo correcto de una palabra, es fundamental identificar su 'clase formal' o categoría gramatical. Si buscamos un sinónimo para el adjetivo 'flaco', ¿por qué la palabra 'flaqueza' sería una respuesta incorrecta a pesar de tener una raíz similar?",
@@ -1328,7 +1860,8 @@
                 "Porque 'flaqueza' significa fuerza y es un antónimo.",
                 "Porque 'flaqueza' es una palabra en otro idioma."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Los sinónimos deben pertenecer a la misma categoría para poder reemplazarse. «Flaco» califica (perro flaco) y «flaqueza» nombra la cualidad; no se puede decir «perro flaqueza». Un sinónimo válido sería «delgado»."
             },
             {
               "pregunta": "En el contexto de la sinonimia contextual, se plantea la oración: 'Se mantuvo frío ante la acusación'. Si reemplazamos 'frío' por 'helado', la oración pierde su sentido lógico. ¿Cuál sería el término más adecuado para sustituir 'frío' manteniendo la coherencia del texto según el ejemplo del video?",
@@ -1338,7 +1871,8 @@
                 "Enfermo",
                 "Alegre"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Ante una acusación, «frío» no alude a la temperatura, sino a una actitud: no mostrar emoción ni alterarse. Por eso encaja «sereno» o «indiferente», mientras que «congelado» repite el error de tomarlo al pie de la letra."
             },
             {
               "pregunta": "La antonimia por contrariedad implica una gradación entre dos polos opuestos. Si tenemos los términos 'óptimo' y 'pésimo', ¿qué palabra representaría un grado intermedio inferior a 'óptimo' pero superior a 'malo' según la explicación del profesor?",
@@ -1348,7 +1882,8 @@
                 "Terrible",
                 "Infinito"
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "La escala va de óptimo a bueno, regular, malo y pésimo. «Bueno» queda por debajo de lo óptimo y por encima de lo malo. «Terrible» cae en el extremo negativo y «excelente» se ubica prácticamente en el tope."
             },
             {
               "pregunta": "En la antonimia complementaria, la afirmación de un término implica necesariamente la negación del otro. Si afirmamos que un ser orgánico está 'vivo', ¿qué condición queda automáticamente descartada?",
@@ -1358,7 +1893,8 @@
                 "Que esté enfermo.",
                 "Que sea joven."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Vivo y muerto se excluyen sin término medio: si uno es verdadero, el otro es falso. Dormir, estar enfermo o ser joven son condiciones compatibles con estar vivo, así que no quedan descartadas."
             },
             {
               "pregunta": "La antonimia recíproca describe una relación donde la existencia de un término supone la del otro. Si en una transacción comercial alguien está 'comprando', ¿qué otra acción debe estar ocurriendo simultáneamente para que el concepto tenga sentido?",
@@ -1368,7 +1904,8 @@
                 "Alguien debe estar regalando.",
                 "Alguien debe estar fabricando."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Comprar y vender son dos caras de la misma transacción: no puede darse una sin la otra. Regalar o robar también implican que algo cambie de manos, pero sin el pago que define la compra."
             },
             {
               "pregunta": "El profesor menciona que los ejercicios de antonimia contextual pueden presentarse 'sin rastro verbal'. En la oración 'Juan Carlos se presentó orondo a la reunión', si el estudiante no conoce el significado de 'orondo', ¿por qué le resultará difícil o imposible resolver el ejercicio?",
@@ -1378,7 +1915,8 @@
                 "Porque 'orondo' es una palabra inventada.",
                 "Porque el nombre Juan Carlos distrae la atención."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "«Se presentó … a la reunión» admite casi cualquier adjetivo: triste, elegante, cansado. Sin pistas alrededor, el sentido de «orondo» no se puede deducir y todo depende del vocabulario previo del postulante."
             },
             {
               "pregunta": "En un ejercicio con rastro verbal: 'Los operarios construyeron un edificio', la palabra 'operarios' y 'edificio' ayudan a deducir el sentido de 'construyeron'. Si se pide el antónimo contextual, ¿cuál sería la opción lógica que implica la acción opuesta a edificar una estructura?",
@@ -1388,7 +1926,8 @@
                 "Pintaron",
                 "Limpiaron"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Construir un edificio es levantarlo; lo opuesto es echarlo abajo, y eso significa «derruir». Diseñar, pintar o limpiar son otras tareas relacionadas con un edificio, pero no invierten la acción de edificar."
             },
             {
               "pregunta": "Si un amigo intenta convencerte de no realizar un viaje peligroso y logra que cambies de opinión, ¿qué acción contraria a 'persuadir' (en el sentido de animar a hacer algo) ha realizado según el ejemplo del video?",
@@ -1398,7 +1937,8 @@
                 "Te ha felicitado.",
                 "Te ha ignorado."
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "Disuadir es lograr con razones que alguien abandone un propósito, justo lo que hace el amigo al quitarte la idea del viaje. Alentar sería empujarte a hacerlo, que es más bien cercano a persuadir."
             },
             {
               "pregunta": "Al resolver una pregunta de antonimia tradicional para la palabra 'persuadir', el profesor descarta opciones como 'rechazar' o 'atemorizar'. ¿Por qué 'disuadir' es la respuesta correcta en este caso?",
@@ -1408,7 +1948,8 @@
                 "Porque atemorizar es un sinónimo de persuadir.",
                 "Porque rechazar no es un verbo."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Persuadir mueve a alguien a hacer algo y disuadir lo mueve a dejar de hacerlo: es la misma acción de influir, en sentido opuesto. Rechazar es no aceptar y atemorizar es causar miedo, así que no se oponen directamente."
             },
             {
               "pregunta": "¿Qué tema aborda el video principalmente según la presentación inicial?",
@@ -1418,7 +1959,8 @@
                 "Historia del Perú",
                 "Geometría del espacio"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "La lección estudia relaciones de significado entre palabras: cuáles se equivalen y cuáles se oponen según el contexto. Es un tema de razonamiento verbal, ajeno a la matemática, la geometría o la historia."
             },
             {
               "pregunta": "¿Cuántas preguntas de antonimia contextual suelen venir en el examen de admisión de la UNI según el video?",
@@ -1438,7 +1980,8 @@
                 "Nivel morfológico",
                 "Estructura verbal"
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "«Clase formal» designa el grupo al que pertenece una palabra: sustantivo, adjetivo, verbo, etc., lo que tradicionalmente se llama categoría gramatical. Un grupo sintáctico, en cambio, es una combinación de palabras."
             },
             {
               "pregunta": "¿Qué abreviatura aparece en el diccionario para la palabra 'flaqueza'?",
@@ -1448,7 +1991,8 @@
                 "v. (verbo)",
                 "adv. (adverbio)"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "«Flaqueza» nombra una cualidad y admite artículo femenino: «la flaqueza». Por eso es sustantivo femenino. El adjetivo de la familia es «flaco» y el verbo, «flaquear»."
             },
             {
               "pregunta": "¿Cuál es el sinónimo conceptual de 'morir' mencionado en el video?",
@@ -1458,7 +2002,8 @@
                 "Dormir",
                 "Enfermar"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Morir y fallecer comparten el mismo concepto, dejar de vivir, y por eso son sinónimos conceptuales; cambia solo el tono, más formal en «fallecer». «Vivir» es su opuesto y «enfermar» no implica morir."
             },
             {
               "pregunta": "¿Qué palabra usa el profesor como ejemplo de antónimo recíproco de 'dar'?",
@@ -1468,7 +2013,8 @@
                 "Guardar",
                 "Vender"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Para que alguien dé, otro tiene que recibir: las dos acciones se necesitan, como comprar y vender. «Quitar» tienta porque también suena opuesto, pero dar algo no exige que alguien esté quitando."
             },
             {
               "pregunta": "¿Qué significa la palabra 'orondo' en el contexto de una persona arrogante?",
@@ -1478,7 +2024,8 @@
                 "Amable y cariñoso",
                 "Triste y melancólico"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Dicho de una persona, «orondo» describe a quien se muestra lleno de presunción y muy contento de sí mismo. También puede aludir a lo grueso o hinchado, pero el contexto de arrogancia descarta ese sentido."
             },
             {
               "pregunta": "¿Cuál es el antónimo contextual de 'orondo' (soberbio) según el ejercicio de la UNI 2016?",
@@ -1488,7 +2035,8 @@
                 "Cauto",
                 "Severo"
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "Si «orondo» equivale a presumido o soberbio, su contrario es quien no se cree superior a nadie: el humilde. «Cauto» se opone a imprudente y «tranquilo» a nervioso, rasgos que no tocan la soberbia."
             },
             {
               "pregunta": "¿Qué relación semántica existe entre 'alto' y 'bajo'?",
@@ -1498,7 +2046,8 @@
                 "Antonimia recíproca",
                 "Sinonimia absoluta"
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "Alto y bajo son extremos de una escala con puntos intermedios, como mediano: no ser alto no obliga a ser bajo. En la complementaria no hay término medio, y en la recíproca un término supone al otro."
             },
             {
               "pregunta": "¿Qué tipo de sinonimia se basa en el reemplazo de términos en un texto sin alterar el sentido?",
@@ -1508,7 +2057,8 @@
                 "Sinonimia relativa",
                 "Sinonimia eufemística"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Aquí la equivalencia se comprueba dentro del texto: dos palabras son sinónimas si una reemplaza a la otra sin cambiar el sentido. La conceptual, en cambio, se da por el significado mismo, sin necesidad de contexto."
             },
             {
               "pregunta": "En la oración «La lámpara emitía una luz <b>tenue</b> que apenas permitía distinguir los muebles», ¿qué palabra reemplaza mejor a la destacada?",
@@ -1630,7 +2180,8 @@
                 "Juanito ganará una beca para estudiar en el extranjero.",
                 "Juanito se convertirá en profesor de matemáticas."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Distraerse y no hacer tareas son datos que apuntan a un mal rendimiento, de modo que lo razonable es prever que desapruebe. Se dice «es posible» porque la inferencia es probable, no una certeza."
             },
             {
               "pregunta": "Si paseando por la calle observamos un árbol sin hojas y con las hojas caídas en el suelo, ¿qué inferencia podemos hacer sobre la estación del año en la que nos encontramos?",
@@ -1640,7 +2191,8 @@
                 "Estamos en otoño.",
                 "Estamos en primavera."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Las hojas en el suelo indican que acaban de caer, fenómeno típico del otoño. En invierno el árbol suele estar ya desnudo desde antes, y en primavera y verano tiene brotes o follaje."
             },
             {
               "pregunta": "Al observar la luna y determinar su fase, podemos inferir el momento del día. Según el video, si la luna es visible claramente, ¿en qué momento del día nos encontramos probablemente?",
@@ -1650,7 +2202,8 @@
                 "Al mediodía exacto.",
                 "Durante un eclipse solar."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "La luna se distingue con claridad sobre todo cuando el cielo está oscuro, así que lo más probable es que sea de noche. A veces también se la ve de día, pero tenue; por eso se trata de una inferencia y no de una certeza."
             },
             {
               "pregunta": "En el video se menciona el consumo de café, zumo de naranja y tostadas. Si bien se pueden consumir en cualquier momento, ¿cuál es la inferencia típica sobre el momento del día en que se ingieren estos alimentos?",
@@ -1660,7 +2213,8 @@
                 "En el desayuno (por la mañana).",
                 "En la madrugada antes de dormir."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Café, zumo y tostadas forman juntos un desayuno típico, y esa costumbre permite inferir que es de mañana. Podrían tomarse a otra hora, pero la conclusión más probable se apoya en lo habitual."
             },
             {
               "pregunta": "La inducción es un tipo de inferencia que parte de datos particulares para llegar a una conclusión general. Si observamos que el águila (ave) y el loro (ave) se aparean en primavera, ¿cuál sería la conclusión inductiva general sobre todas las aves?",
@@ -1670,7 +2224,8 @@
                 "Probablemente todas las aves se aparean en primavera.",
                 "Las aves prefieren el invierno para aparearse."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "La inducción generaliza a partir de casos: si dos aves comparten el rasgo, se propone que lo tienen todas. El «probablemente» es clave, porque un solo caso contrario bastaría para derribar la generalización."
             },
             {
               "pregunta": "Si sabemos que Laura es alumna de tercer año y tiene buenas notas, y Roberto también es alumno de tercer año y tiene buenas notas, ¿qué conclusión general inductiva podríamos formular sobre los alumnos de tercer año?",
@@ -1680,7 +2235,8 @@
                 "Los alumnos de tercer año tienen (o tendrán) buenas notas.",
                 "El tercer año es el más difícil de todos."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Laura y Roberto son casos particulares con un rasgo común, y la inducción extiende ese rasgo a todo el grupo. Es una conclusión solo probable; decir que únicamente ellos dos lo tienen no sería generalizar."
             },
             {
               "pregunta": "La deducción es el proceso inverso a la inducción. Si partimos de la premisa general 'Todas las aves se aparean en primavera' y sabemos que el pato es un ave, ¿cuál es la conclusión deductiva particular?",
@@ -1690,7 +2246,8 @@
                 "El pato se aparea en primavera.",
                 "Todas las aves son patos."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Lo que vale para todas las aves vale para cada una de ellas; como el pato es ave, hereda esa característica. «Todas las aves son patos» invierte la relación entre el grupo y el caso, un error frecuente."
             },
             {
               "pregunta": "En el ejemplo de deducción sobre la cuarentena, si la premisa general es 'Los vecinos de Comas respetan la cuarentena' y la premisa particular es 'Laura vive en Comas', ¿qué se concluye sobre Laura?",
@@ -1700,7 +2257,8 @@
                 "Laura se mudará de Comas.",
                 "Laura no es vecina de Comas."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Si los vecinos de Comas cumplen la regla y Laura es una de ellos, la regla se le aplica también. La deducción traslada al caso particular lo que se afirma del grupo entero."
             },
             {
               "pregunta": "Analizando el silogismo: 'Todos los hombres son mortales' (general) y 'Juan es un hombre' (particular). ¿Qué tipo de inferencia se utiliza para concluir que 'Juan es mortal'?",
@@ -1710,7 +2268,8 @@
                 "Abducción.",
                 "Analogía."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Se parte de una regla general, la mortalidad de todos los hombres, y se aplica a un individuo, Juan. Ese camino de lo general a lo particular es deductivo; la inducción recorre el sentido contrario."
             },
             {
               "pregunta": "Si observamos casos particulares como 'El tigre es un felino y tiene cuatro patas' y 'El león es un felino y tiene cuatro patas', y concluimos que 'Todos los felinos tienen cuatro patas', ¿qué proceso de razonamiento hemos aplicado?",
@@ -1720,7 +2279,8 @@
                 "Inferencia estadística.",
                 "Razonamiento circular."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Se observaron dos casos, tigre y león, y de ellos se sacó una afirmación sobre todos los felinos. Ir de lo particular a lo general es inducir; deducir sería partir de la regla y aplicarla a un felino concreto."
             },
             {
               "pregunta": "¿Qué es inferir según la definición básica del video?",
@@ -1730,7 +2290,8 @@
                 "Adivinar el futuro sin datos.",
                 "Memorizar datos específicos."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Inferir es dar un paso más allá de los datos, pero apoyándose en ellos. Copiar o memorizar no produce ninguna idea nueva, y adivinar sin datos carece del sustento que exige toda inferencia."
             },
             {
               "pregunta": "¿Cuáles son los dos tipos de inferencia principales mencionados en el video?",
@@ -1740,7 +2301,8 @@
                 "Teoría y Práctica.",
                 "Observación y Experimentación."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Las inferencias se distinguen por su dirección: de casos particulares a una regla general (inducción) o de la regla general a un caso (deducción). Análisis y síntesis son descomponer y recomponer, no tipos de inferencia."
             },
             {
               "pregunta": "¿En qué consiste la inducción?",
@@ -1750,7 +2312,8 @@
                 "Repetir la misma información dos veces.",
                 "No llegar a ninguna conclusión."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Inducir es generalizar: se observan varios casos, se nota lo que comparten y se formula una regla para todos. El recorrido inverso, de lo general a lo particular, corresponde a la deducción."
             },
             {
               "pregunta": "¿En qué consiste la deducción?",
@@ -1760,7 +2323,8 @@
                 "Inventar información nueva.",
                 "Generalizar a partir de un solo caso."
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "Deducir es aplicar una regla general a un caso: si todos los hombres son mortales y Juan es hombre, Juan es mortal. Si se parte de casos sueltos para formar la regla, se trata de inducción."
             },
             {
               "pregunta": "¿Qué ejemplo de animal se usó para explicar la inducción junto con el águila?",
@@ -1770,7 +2334,8 @@
                 "El loro.",
                 "El pez."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "El ejemplo buscaba concluir algo sobre todas las aves, así que los casos debían ser aves: el águila y el loro. Un perro, un gato o un pez no servirían para sostener esa generalización."
             },
             {
               "pregunta": "¿Qué estación del año se usó en el ejemplo del árbol sin hojas?",
@@ -1790,7 +2355,8 @@
                 "Pan con chicharrón.",
                 "Arroz con pollo."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Se pregunta por los alimentos del ejemplo: café, zumo de naranja y tostadas, que por costumbre se toman en la mañana y permiten inferir un desayuno. El cereal con leche o el pan con chicharrón también se desayunan, pero no forman parte de ese ejemplo."
             },
             {
               "pregunta": "¿En qué distrito vivía Laura en el ejemplo de deducción sobre la cuarentena?",
@@ -1800,7 +2366,8 @@
                 "Comas",
                 "Callao"
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "El razonamiento parte de que los vecinos de Comas respetan la cuarentena; para aplicarle esa regla a Laura, ella debía vivir en ese distrito. Con otro lugar de residencia, la conclusión no se sostendría."
             },
             {
               "pregunta": "¿Qué característica común tenían el tigre y el león en el último ejemplo de inducción?",
@@ -1810,7 +2377,8 @@
                 "Que tienen cuatro patas.",
                 "Que son animales domésticos."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Ese es el rasgo que se repite en ambos casos y que luego se extiende a todos los felinos. Comer carne también es cierto en los dos animales, pero no es la característica con la que se armó la generalización."
             },
             {
               "pregunta": "¿Cuál es la premisa general en el ejemplo clásico de deducción sobre la mortalidad?",
@@ -1820,7 +2388,8 @@
                 "Todos los hombres son mortales.",
                 "Nadie es mortal."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "Una premisa general abarca a todo el grupo, y lo señala la palabra «todos». «Juan es mortal» es la conclusión, y «algunos hombres» no bastaría para asegurar nada sobre Juan en particular."
             },
             {
               "pregunta": "En un almacén, todos los paquetes con etiqueta naranja deben colocarse en una zona refrigerada. El paquete de Lucía tiene esa etiqueta. ¿Qué se concluye mediante una deducción?",
@@ -1942,7 +2511,8 @@
                 "Resumir las ideas principales.",
                 "Traducir el texto a otro idioma."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Extrapolar es proyectar: con lo que el texto ya dice se anticipa cómo seguiría o qué pasaría en otra situación. Resumir y memorizar se quedan dentro de lo escrito, sin dar ese paso hacia lo nuevo."
             },
             {
               "pregunta": "En el video se menciona que para realizar una extrapolación efectiva, el lector debe haber alcanzado previamente una capacidad básica en comprensión lectora. ¿Qué elementos debe ser capaz de identificar primero?",
@@ -1952,7 +2522,8 @@
                 "El título, la idea principal, el tema y las ideas secundarias.",
                 "Los errores ortográficos del texto."
               ],
-              "correcta": 2
+              "correcta": 2,
+              "resolucion": "No se puede proyectar un texto que no se ha entendido. Primero hay que saber de qué trata, qué sostiene y con qué detalles lo apoya; contar párrafos o hallar errores ortográficos no aporta a esa comprensión."
             },
             {
               "pregunta": "El profesor utiliza una analogía para explicar la predicción en la extrapolación. Si alguien quisiera adivinar tu futuro, ¿qué requisito indispensable menciona el video que esa persona debe tener?",
@@ -1962,7 +2533,8 @@
                 "Ser un familiar cercano.",
                 "Haber leído el mismo libro que tú."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Toda predicción razonable necesita datos previos. Así como nadie anticipa tu futuro sin saber algo de ti, el lector no puede extrapolar sin apoyarse en la información del texto; sin ella, solo adivinaría."
             },
             {
               "pregunta": "Si un texto argumenta que 'la rutina excesiva mata la creatividad', y se plantea la pregunta de extrapolación: 'Si el autor viviera en una sociedad donde la rutina está prohibida por ley, probablemente...', ¿qué tipo de operación cognitiva se está solicitando?",
@@ -1972,7 +2544,8 @@
                 "Una crítica a la ortografía del autor.",
                 "Un resumen de la biografía del autor."
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "El escenario es imaginario, así que no hay nada que buscar literalmente. Se toma la tesis (la rutina excesiva mata la creatividad), se cruza con la nueva condición y se predice cómo reaccionaría el autor sin contradecirse."
             },
             {
               "pregunta": "En el Texto 1, el autor sugiere que a veces hace falta 'sentarse solo en el parque, dejar que se caiga el helado o mirar a la nada'. Si extrapolamos esta actitud a un contexto laboral rígido, ¿cuál sería la postura más probable del autor frente a un empleado que toma un descanso no programado para reflexionar?",
@@ -1982,7 +2555,8 @@
                 "Le prohibiría comer helado en el trabajo.",
                 "Le exigiría trabajar el doble de horas."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Quien valora sentarse solo o mirar a la nada defiende las pausas como modo de salir de la rutina. Llevada esa postura al trabajo, vería con buenos ojos el descanso; despedir o exigir el doble sería contradecirse."
             },
             {
               "pregunta": "El video menciona que la extrapolación implica aplicar la condición descrita en el texto a situaciones nuevas. Si un texto científico describe cómo un virus se propaga por el aire en lugares cerrados, y se pregunta '¿Qué sucedería si las reuniones se realizaran exclusivamente en parques ventosos?', ¿qué se espera del estudiante?",
@@ -1992,7 +2566,8 @@
                 "Que copie el párrafo donde dice 'aire'.",
                 "Que ignore el texto y use su opinión personal."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Si el virus se transmite por el aire en ambientes cerrados, un lugar abierto y ventoso dispersa las partículas y reduce el riesgo. Se cambia la condición y se deduce el efecto, sin recurrir a la opinión personal."
             },
             {
               "pregunta": "En el Texto 2, el autor reflexiona sobre su hermana que nació muerta y concluye: 'lloremos por los vivos que parecen estar muertos'. Si extrapolamos esta idea a una persona que tiene salud física pero vive sin pasiones ni metas, ¿qué opinaría el autor de ella?",
@@ -2002,7 +2577,8 @@
                 "Que debería visitar el cementerio más seguido.",
                 "Que no tiene ninguna relación con su hermana."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Para el autor hay personas que respiran, pero parecen muertas, y es por ellas por quienes hay que llorar. Alguien sano, sin pasiones ni metas, encaja en esa descripción: tener el cuerpo vivo no le basta."
             },
             {
               "pregunta": "El profesor explica que la extrapolación también puede implicar una 'confrontación de ideas'. Si el autor defiende el consumo de carne y el lector es vegano, ¿cómo ayuda la extrapolación en este análisis?",
@@ -2012,7 +2588,8 @@
                 "El lector insulta al autor.",
                 "El lector se vuelve carnívoro automáticamente."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Confrontar ideas es poner a prueba los argumentos del autor frente a otra postura y ver si resisten en otros escenarios. No implica rechazar el texto sin leerlo ni terminar aceptando lo que dice."
             },
             {
               "pregunta": "Uno de los formatos de pregunta de extrapolación mencionados es 'Si se negara...'. Si el texto afirma que 'el ejercicio mejora la salud cardiovascular', ¿cómo se formularía una pregunta de extrapolación por negación?",
@@ -2022,7 +2599,8 @@
                 "¿Cuántos tipos de ejercicios existen?",
                 "¿Quién escribió el texto?"
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "La extrapolación por negación supone falsa la afirmación del texto y pregunta qué se seguiría de ello. «¿Qué pasa si haces ejercicio?» mantiene la idea original, así que no niega nada ni crea un escenario nuevo."
             },
             {
               "pregunta": "En el análisis del Texto 1, la pregunta dice: 'Si siempre actuáramos rutinariamente...'. El texto original aboga por romper la rutina. Al plantear el escenario opuesto (actuar siempre con rutina), ¿qué se busca evaluar?",
@@ -2032,7 +2610,8 @@
                 "La velocidad de lectura.",
                 "El conocimiento de sinónimos de rutina."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Si romper la rutina permite disfrutar de las pequeñas cosas, actuar siempre con rutina llevaría a perderse ese disfrute. Al invertir la condición se invierte la consecuencia, y eso mide razonamiento, no memoria."
             },
             {
               "pregunta": "¿Qué es la extrapolación según el video?",
@@ -2042,7 +2621,8 @@
                 "Una copia literal del texto.",
                 "Un tipo de lectura veloz."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Es una inferencia porque parte de datos del texto, y su rasgo propio es mirar hacia adelante: anticipa cómo continuaría o qué ocurriría en otro caso. El resumen y la copia solo recogen lo ya dicho."
             },
             {
               "pregunta": "¿Qué se requiere haber identificado antes de realizar una extrapolación?",
@@ -2052,7 +2632,8 @@
                 "La biografía del autor.",
                 "El año de publicación."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Para proyectar las ideas de un texto hay que tener claro antes de qué trata y qué afirma. El número de páginas, el año o la vida del autor son datos externos que no revelan la lógica del contenido."
             },
             {
               "pregunta": "¿Qué implica la 'inclusión de nuevas ideas en caso de omisión del autor'?",
@@ -2062,7 +2643,8 @@
                 "Borrar partes del texto.",
                 "Cambiar el título del texto."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El autor no lo dice todo, y el lector puede completar lo que falta siempre que se desprenda de lo leído. Ese apoyo en el texto es lo que distingue la extrapolación de inventar datos."
             },
             {
               "pregunta": "¿Cuáles son las formas de plantear preguntas de extrapolación mencionadas?",
@@ -2072,7 +2654,8 @@
                 "¿Qué significa la palabra...?",
                 "Resuma el texto en una línea."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Las preguntas de extrapolación cambian una condición del texto, y por eso llevan un «si» seguido de un supuesto. Preguntar por el título, el tema o el significado de una palabra evalúa otras destrezas."
             },
             {
               "pregunta": "¿De qué trata el Texto 1 presentado en el video?",
@@ -2082,7 +2665,8 @@
                 "De cómo hacer helados.",
                 "De la historia de la humanidad."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "Sentarse solo en el parque, dejar caer el helado o mirar a la nada son ejemplos de pausas que rompen la rutina. El helado aparece como una de esas pequeñas escenas, no como el asunto del texto."
             },
             {
               "pregunta": "¿Qué sugiere el autor del Texto 1 sobre 'ser el psicoanalista del otro'?",
@@ -2102,7 +2686,8 @@
                 "La construcción de un cementerio.",
                 "La violencia en las calles."
               ],
-              "correcta": 1
+              "correcta": 1,
+              "resolucion": "El texto parte de la hermana que nació muerta y termina en quienes viven como si lo estuvieran. El tema debe reunir ambas partes; el cementerio sería, a lo sumo, un detalle asociado a la muerte."
             },
             {
               "pregunta": "¿Qué frase final del Texto 2 invita a la reflexión?",
@@ -2112,7 +2697,8 @@
                 "Nunca escribí su nombre.",
                 "La oscuridad me venció."
               ],
-              "correcta": 0
+              "correcta": 0,
+              "resolucion": "La frase invierte lo esperado: en vez de llorar a los muertos, pide llorar por quienes viven sin vivir de verdad. Con ella el autor pasa de su pérdida personal a una reflexión que alcanza a cualquier lector."
             },
             {
               "pregunta": "¿Qué consejo da el profesor a los estudiantes al final del análisis del Texto 2?",
