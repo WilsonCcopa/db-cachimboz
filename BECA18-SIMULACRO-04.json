@@ -16,7 +16,7 @@
     ],
     "respuesta": "A) 12:00 m.",
     "resolucion": "El mínimo común múltiplo de 18, 24 y 30 es 360 minutos, equivalentes a 6 horas. Seis horas después de las 6:00 a. m. serán las 12:00 m.",
-    "resolucion_latex": "$$18=2\\cdot3^2,\\quad24=2^3\\cdot3,\\quad30=2\\cdot3\\cdot5\\qquad\\operatorname{mcm}(18,24,30)=2^3\\cdot3^2\\cdot5=360\\text{ min}=6\\text{ h}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$18=2\\cdot3^2,\\quad24=2^3\\cdot3,\\quad30=2\\cdot3\\cdot5\\qquad\\operatorname{mcm}(18,24,30)=2^3\\cdot3^2\\cdot5=360\\text{ min}=6\\text{ h}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -36,7 +36,7 @@
     ],
     "respuesta": "C) S/ 1 240",
     "resolucion": "Tras el primer gasto queda 5/8 del presupuesto. Luego conserva 3/5 de ese resto, es decir, 3/8 del monto inicial. Si 3/8 equivale a S/ 465, el presupuesto era S/ 1 240.",
-    "resolucion_latex": "$$\\left(1-\\frac38\\right)\\left(1-\\frac25\\right)x=\\frac58\\cdot\\frac35x=\\frac38x=465\\Rightarrow x=1240$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\left(1-\\frac38\\right)\\left(1-\\frac25\\right)x=\\frac58\\cdot\\frac35x=\\frac38x=465\\Rightarrow x=1240$$</div>",
     "resolucion_img": ""
   },
   {
@@ -56,7 +56,7 @@
     ],
     "respuesta": "D) En ambas tiendas se pagan S/ 1 224.",
     "resolucion": "En A, los descuentos se aplican uno después de otro: queda el 80 % y luego el 85 % de ese precio. El factor final es 0,68, igual al de descontar 32 % en B.",
-    "resolucion_latex": "$$P_A=1800(0.80)(0.85)=1224\\qquad P_B=1800(0.68)=1224$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$P_A=1800(0.80)(0.85)=1224\\qquad P_B=1800(0.68)=1224$$</div>",
     "resolucion_img": ""
   },
   {
@@ -76,7 +76,7 @@
     ],
     "respuesta": "A) S/ 5 292",
     "resolucion": "Seis meses contienen dos trimestres. El capital se multiplica dos veces por 1,05, por lo que el monto final es S/ 5 292.",
-    "resolucion_latex": "$$M=4800(1+0.05)^2=4800(1.1025)=5292$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$M=4800(1+0.05)^2=4800(1.1025)=5292$$</div>",
     "resolucion_img": ""
   },
   {
@@ -116,7 +116,7 @@
     ],
     "respuesta": "C) 3 litros",
     "resolucion": "De los 24 litros, 9 son de concentrado y 15 son de agua. Para que 9 represente la mitad del agua, debe haber 18 litros de agua; por tanto, se agregan 3 litros.",
-    "resolucion_latex": "$$C=24\\left(\\frac38\\right)=9,\\quad A=24\\left(\\frac58\\right)=15\\qquad\\frac9{15+x}=\\frac12\\Rightarrow x=3$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$C=24\\left(\\frac38\\right)=9,\\quad A=24\\left(\\frac58\\right)=15\\qquad\\frac9{15+x}=\\frac12\\Rightarrow x=3$$</div>",
     "resolucion_img": ""
   },
   {
@@ -156,7 +156,7 @@
     ],
     "respuesta": "D) 5",
     "resolucion": "Para que el número sea divisible por 9, la suma de sus cifras debe ser múltiplo de 9: 4 + 7 + a + 2 = 13 + a. La única cifra que completa 18 es 5. Además, el número termina en 2, por lo que también es divisible por 2; en consecuencia, es divisible por 6.",
-    "resolucion_latex": "$$4+7+a+2=13+a=18\\Rightarrow a=5\\qquad \\overline{4752}\\text{ es par}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$4+7+a+2=13+a=18\\Rightarrow a=5\\qquad \\overline{4752}\\text{ es par}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -176,7 +176,7 @@
     ],
     "respuesta": "D) S/ 948",
     "resolucion": "Los ahorros forman una progresión aritmética de primer término 35 y diferencia 8. El término 12 es 123 y la suma de los 12 términos es S/ 948.",
-    "resolucion_latex": "$$a_{12}=35+11(8)=123,\\qquad S_{12}=\\frac{12(35+123)}2=948$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$a_{12}=35+11(8)=123,\\qquad S_{12}=\\frac{12(35+123)}2=948$$</div>",
     "resolucion_img": ""
   },
   {
@@ -196,7 +196,7 @@
     ],
     "respuesta": "C) 21",
     "resolucion": "Primero se evalúa la operación entre paréntesis: 3#2 es 10. Luego se usa ese resultado como primer elemento de la segunda operación.",
-    "resolucion_latex": "$$3\\#2=2(3)+2^2=10,\\qquad10\\#1=2(10)+1^2=21$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$3\\#2=2(3)+2^2=10,\\qquad10\\#1=2(10)+1^2=21$$</div>",
     "resolucion_img": ""
   },
   {
@@ -236,7 +236,7 @@
     ],
     "respuesta": "B) 26",
     "resolucion": "Si a es el número de entradas de adulto y e el de estudiante, se forma un sistema con el total de entradas y la recaudación. Al resolverlo, se obtiene a = 20 y e = 26.",
-    "resolucion_latex": "$$a+e=46,\\quad18a+12e=672\\qquad e=46-a\\Rightarrow6a=120\\Rightarrow a=20,\\quad e=26$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$a+e=46,\\quad18a+12e=672\\qquad e=46-a\\Rightarrow6a=120\\Rightarrow a=20,\\quad e=26$$</div>",
     "resolucion_img": ""
   },
   {
@@ -256,7 +256,7 @@
     ],
     "respuesta": "D) 38 m",
     "resolucion": "Si el ancho es x, el largo es x + 5. La ecuación de área tiene como solución positiva x = 7; las dimensiones son 7 m y 12 m.",
-    "resolucion_latex": "$$x(x+5)=84\\Rightarrow x^2+5x-84=0\\Rightarrow(x-7)(x+12)=0\\qquad P=2(7+12)=38\\text{ m}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$x(x+5)=84\\Rightarrow x^2+5x-84=0\\Rightarrow(x-7)(x+12)=0\\qquad P=2(7+12)=38\\text{ m}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -296,7 +296,7 @@
     ],
     "respuesta": "B) 4 050",
     "resolucion": "En 12 horas transcurren tres periodos de 4 horas. La cantidad inicial se multiplica por 3 en cada periodo, es decir, por 3³ = 27.",
-    "resolucion_latex": "$$n=\\frac{12}{4}=3,\\qquad N=150\\cdot3^3=150\\cdot27=4050$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$n=\\frac{12}{4}=3,\\qquad N=150\\cdot3^3=150\\cdot27=4050$$</div>",
     "resolucion_img": ""
   },
   {
@@ -316,7 +316,7 @@
     ],
     "respuesta": "A) 21 m",
     "resolucion": "Como la parábola abre hacia abajo, su vértice representa la altura máxima. Este ocurre a los 2 segundos y la altura correspondiente es 21 m.",
-    "resolucion_latex": "$$t_v=-\\frac{b}{2a}=-\\frac{20}{2(-5)}=2,\\qquad h(2)=-5(4)+20(2)+1=21$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$t_v=-\\frac{b}{2a}=-\\frac{20}{2(-5)}=2,\\qquad h(2)=-5(4)+20(2)+1=21$$</div>",
     "resolucion_img": ""
   },
   {
@@ -376,7 +376,7 @@
     ],
     "respuesta": "D) 176 m²",
     "resolucion": "La vereda aumenta 2 m a cada lado, de modo que el cuadrado exterior mide 24 m de lado. Se resta el área de la plaza al área total.",
-    "resolucion_latex": "$$A=(20+2+2)^2-20^2=24^2-20^2=576-400=176\\text{ m}^2$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$A=(20+2+2)^2-20^2=24^2-20^2=576-400=176\\text{ m}^2$$</div>",
     "resolucion_img": ""
   },
   {
@@ -396,7 +396,7 @@
     ],
     "respuesta": "C) \\(3,6\\pi\\text{ m}^3\\)",
     "resolucion": "La capacidad del cilindro es 4,5π m³. Como contiene el 80 % de esa capacidad, el volumen de agua es 3,6π m³.",
-    "resolucion_latex": "$$V=\\pi(1.5)^2(2)=4.5\\pi,\\qquad V_{agua}=0.80(4.5\\pi)=3.6\\pi\\text{ m}^3$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$V=\\pi(1.5)^2(2)=4.5\\pi,\\qquad V_{agua}=0.80(4.5\\pi)=3.6\\pi\\text{ m}^3$$</div>",
     "resolucion_img": ""
   },
   {
@@ -416,7 +416,7 @@
     ],
     "respuesta": "C) 12 m",
     "resolucion": "La altura y la sombra son los catetos opuesto y adyacente al ángulo de 30°. Se aplica la tangente de dicho ángulo.",
-    "resolucion_latex": "$$\\tan30^\\circ=\\frac{h}{12\\sqrt3}\\Rightarrow\\frac1{\\sqrt3}=\\frac{h}{12\\sqrt3}\\Rightarrow h=12\\text{ m}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\tan30^\\circ=\\frac{h}{12\\sqrt3}\\Rightarrow\\frac1{\\sqrt3}=\\frac{h}{12\\sqrt3}\\Rightarrow h=12\\text{ m}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -456,7 +456,7 @@
     ],
     "respuesta": "A) 15 m",
     "resolucion": "En un triángulo rectángulo, el circuncentro es el punto medio de la hipotenusa, por lo que esta mide el doble del radio: 17 m. Al aplicar el teorema de Pitágoras con un cateto de 8 m, el otro cateto mide 15 m.",
-    "resolucion_latex": "$$AB=2R=17\\qquad BC=\\sqrt{17^2-8^2}=\\sqrt{225}=15\\text{ m}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$AB=2R=17\\qquad BC=\\sqrt{17^2-8^2}=\\sqrt{225}=15\\text{ m}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -496,7 +496,7 @@
     ],
     "respuesta": "A) \\(216\\sqrt{3}\\text{ m}^2\\)",
     "resolucion": "Cada lado mide 12 m. El hexágono se divide en seis triángulos equiláteros de lado 12, cada uno con área 36√3 m².",
-    "resolucion_latex": "$$s=\\frac{72}{6}=12,\\qquad A=6\\left(\\frac{\\sqrt3}{4}12^2\\right)=216\\sqrt3\\text{ m}^2$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$s=\\frac{72}{6}=12,\\qquad A=6\\left(\\frac{\\sqrt3}{4}12^2\\right)=216\\sqrt3\\text{ m}^2$$</div>",
     "resolucion_img": ""
   },
   {
@@ -516,7 +516,7 @@
     ],
     "respuesta": "D) 15,9",
     "resolucion": "Se suma el producto de cada puntaje por su frecuencia y se divide entre los 40 estudiantes. El total ponderado es 636 puntos.",
-    "resolucion_latex": "$$\\bar x=\\frac{12(14)+18(16)+10(18)}{12+18+10}=\\frac{636}{40}=15.9$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\bar x=\\frac{12(14)+18(16)+10(18)}{12+18+10}=\\frac{636}{40}=15.9$$</div>",
     "resolucion_img": ""
   },
   {
@@ -536,7 +536,7 @@
     ],
     "respuesta": "D) 2 horas",
     "resolucion": "Como hay 20 datos, la mediana corresponde al promedio de las posiciones 10 y 11. La frecuencia acumulada hasta 1 hora es 4 y hasta 2 horas es 11; ambas posiciones tienen valor 2.",
-    "resolucion_latex": "$$F(1)=4,\\quad F(2)=4+7=11\\Rightarrow x_{10}=x_{11}=2\\Rightarrow Me=2$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$F(1)=4,\\quad F(2)=4+7=11\\Rightarrow x_{10}=x_{11}=2\\Rightarrow Me=2$$</div>",
     "resolucion_img": ""
   },
   {
@@ -556,7 +556,7 @@
     ],
     "respuesta": "B) \\(\\frac{9}{20}\\)",
     "resolucion": "Hay 6 múltiplos de 3 y 4 múltiplos de 5. El número 15 aparece en ambos grupos, por lo que se cuenta una sola vez: hay 9 casos favorables de 20.",
-    "resolucion_latex": "$$n(A\\cup B)=6+4-1=9\\Rightarrow P(A\\cup B)=\\frac9{20}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$n(A\\cup B)=6+4-1=9\\Rightarrow P(A\\cup B)=\\frac9{20}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -576,7 +576,7 @@
     ],
     "respuesta": "C) 0,08",
     "resolucion": "Se suman las probabilidades de llegar tarde por cada medio de transporte: 6 % corresponde a quienes usan bus y 2 % a quienes caminan.",
-    "resolucion_latex": "$$P(T)=0.60(0.10)+0.40(0.05)=0.06+0.02=0.08$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$P(T)=0.60(0.10)+0.40(0.05)=0.06+0.02=0.08$$</div>",
     "resolucion_img": ""
   },
   {
@@ -596,7 +596,7 @@
     ],
     "respuesta": "D) Ambos quioscos tienen media y mediana iguales a 16.",
     "resolucion": "Cada fila suma 80, por lo que ambas medias son 16. Al ordenar los cinco datos de cada quiosco, el valor central también es 16. El rango de A es 8 y el de B es 2.",
-    "resolucion_latex": "$$\\bar x_A=\\bar x_B=\\frac{80}{5}=16,\\qquad Me_A=Me_B=16$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\bar x_A=\\bar x_B=\\frac{80}{5}=16,\\qquad Me_A=Me_B=16$$</div>",
     "resolucion_img": ""
   },
   {
@@ -703,7 +703,7 @@
     "id": "BECA18_SIMULACRO_04_36",
     "curso": "Competencia Lectora",
     "tema": "Lectura de tablas",
-    "contexto": "Texto N.º 2\nHuertos escolares: cosechar y reducir residuos\n\nUn municipio realizó un proyecto piloto de huertos durante doce semanas. Las cuatro escuelas registraron el número de participantes, el tiempo semanal de trabajo, la cosecha obtenida y los residuos orgánicos convertidos en compost.\n\n<table border=\"1\" cellpadding=\"6\" style=\"width:100%;border-collapse:collapse;text-align:center\"><thead><tr><th>Escuela</th><th>Estudiantes</th><th>Horas por semana</th><th>Cosecha (kg)</th><th>Residuos compostados (kg)</th></tr></thead><tbody><tr><td>Amanecer</td><td>40</td><td>3</td><td>58</td><td>74</td></tr><tr><td>Río Claro</td><td>40</td><td>2</td><td>41</td><td>52</td></tr><tr><td>Valle Verde</td><td>60</td><td>3</td><td>72</td><td>90</td></tr><tr><td>Pukara</td><td>60</td><td>2</td><td>55</td><td>66</td></tr></tbody></table>\n\nLa cosecha fue pesada al finalizar cada jornada y los residuos procedieron de los comedores escolares. En total, se obtuvieron 226 kg de alimentos y se desviaron 282 kg de residuos del tacho común. Los coordinadores observaron que las escuelas con tres horas semanales registraron mayores cosechas que las escuelas con igual número de participantes y dos horas de trabajo. Sin embargo, el proyecto no midió el tamaño de cada parcela ni las condiciones iniciales del suelo. Tampoco contó con registros anteriores y cada escuela recibió distinta cantidad de lluvia.\n\nPor estas razones, la tabla permite describir y comparar lo ocurrido, pero no demuestra por sí sola que una hora adicional haya causado toda la diferencia. Los responsables recomiendan repetir el proyecto, igualar las áreas de cultivo y registrar el clima antes de decidir qué organización produce mejores resultados.",
+    "contexto": "Texto N.º 2\nHuertos escolares: cosechar y reducir residuos\n\nUn municipio realizó un proyecto piloto de huertos durante doce semanas. Las cuatro escuelas registraron el número de participantes, el tiempo semanal de trabajo, la cosecha obtenida y los residuos orgánicos convertidos en compost.\n\n<div style=\"overflow-x:auto;-webkit-overflow-scrolling:touch\"><table border=\"1\" cellpadding=\"6\" style=\"width:100%;border-collapse:collapse;text-align:center\"><thead><tr><th>Escuela</th><th>Estudiantes</th><th>Horas por semana</th><th>Cosecha (kg)</th><th>Residuos compostados (kg)</th></tr></thead><tbody><tr><td>Amanecer</td><td>40</td><td>3</td><td>58</td><td>74</td></tr><tr><td>Río Claro</td><td>40</td><td>2</td><td>41</td><td>52</td></tr><tr><td>Valle Verde</td><td>60</td><td>3</td><td>72</td><td>90</td></tr><tr><td>Pukara</td><td>60</td><td>2</td><td>55</td><td>66</td></tr></tbody></table></div>\n\nLa cosecha fue pesada al finalizar cada jornada y los residuos procedieron de los comedores escolares. En total, se obtuvieron 226 kg de alimentos y se desviaron 282 kg de residuos del tacho común. Los coordinadores observaron que las escuelas con tres horas semanales registraron mayores cosechas que las escuelas con igual número de participantes y dos horas de trabajo. Sin embargo, el proyecto no midió el tamaño de cada parcela ni las condiciones iniciales del suelo. Tampoco contó con registros anteriores y cada escuela recibió distinta cantidad de lluvia.\n\nPor estas razones, la tabla permite describir y comparar lo ocurrido, pero no demuestra por sí sola que una hora adicional haya causado toda la diferencia. Los responsables recomiendan repetir el proyecto, igualar las áreas de cultivo y registrar el clima antes de decidir qué organización produce mejores resultados.",
     "contexto_img": "",
     "pregunta": "¿Qué escuela convirtió en compost la mayor cantidad de residuos orgánicos?",
     "pregunta_b64": "",

@@ -16,7 +16,7 @@
     ],
     "respuesta": "C) 11",
     "resolucion": "La mayor cantidad que puede colocarse en cada caja es el MCD de 756 y 630, que es 126. Se llenan 6 cajas de cuadernos y 5 de fólderes: 11 en total.",
-    "resolucion_latex": "$$\\operatorname{MCD}(756,630)=126,\\qquad\\frac{756}{126}+\\frac{630}{126}=6+5=11$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\operatorname{MCD}(756,630)=126,\\qquad\\frac{756}{126}+\\frac{630}{126}=6+5=11$$</div>",
     "resolucion_img": ""
   },
   {
@@ -36,7 +36,7 @@
     ],
     "respuesta": "D) S/ 720",
     "resolucion": "Después del primer gasto queda 2/3 del dinero y, tras el segundo, conserva 3/4 de ese resto. Por tanto, los S/ 360 representan la mitad del monto inicial.",
-    "resolucion_latex": "$$\\left(1-\\frac13\\right)\\left(1-\\frac14\\right)x=\\frac23\\cdot\\frac34x=\\frac12x=360\\Rightarrow x=720$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\left(1-\\frac13\\right)\\left(1-\\frac14\\right)x=\\frac23\\cdot\\frac34x=\\frac12x=360\\Rightarrow x=720$$</div>",
     "resolucion_img": ""
   },
   {
@@ -76,7 +76,7 @@
     ],
     "respuesta": "A) S/ 3 600",
     "resolucion": "Diez meses equivalen a 10/12 de año. En la fórmula del interés simple, la tasa y el tiempo producen el factor 0,10. Por ello, el capital es S/ 3 600.",
-    "resolucion_latex": "$$360=C(0.12)\\left(\\frac{10}{12}\\right)=0.10C\\Rightarrow C=3600$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$360=C(0.12)\\left(\\frac{10}{12}\\right)=0.10C\\Rightarrow C=3600$$</div>",
     "resolucion_img": ""
   },
   {
@@ -96,7 +96,7 @@
     ],
     "respuesta": "C) S/ 50",
     "resolucion": "Con interés simple, el monto es S/ 6 000. Con capitalización anual, el monto es S/ 6 050. La diferencia entre ambos es S/ 50.",
-    "resolucion_latex": "$$M_s=5000[1+0.10(2)]=6000,\\quad M_c=5000(1.10)^2=6050\\\\M_c-M_s=50$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$M_s=5000[1+0.10(2)]=6000,\\quad M_c=5000(1.10)^2=6050\\\\ M_c-M_s=50$$</div>",
     "resolucion_img": ""
   },
   {
@@ -116,7 +116,7 @@
     ],
     "respuesta": "D) \\(1,44\\times10^{-1}\\)",
     "resolucion": "Se multiplican los coeficientes y se suman los exponentes. Como 14,4 no es un coeficiente normalizado, se mueve la coma un lugar y aumenta el exponente.",
-    "resolucion_latex": "$$(4.8\\times10^{-6})(3\\times10^4)=14.4\\times10^{-2}=1.44\\times10^{-1}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$(4.8\\times10^{-6})(3\\times10^4)=14.4\\times10^{-2}=1.44\\times10^{-1}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -196,7 +196,7 @@
     ],
     "respuesta": "B) 48",
     "resolucion": "Las diferencias entre términos son los números impares consecutivos 5, 7, 9 y 11. La siguiente diferencia es 13, por lo que el nuevo término es 35 + 13.",
-    "resolucion_latex": "$$8-3=5,\\ 15-8=7,\\ 24-15=9,\\ 35-24=11\\Rightarrow a_6=35+13=48$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$8-3=5,\\ 15-8=7,\\ 24-15=9,\\ 35-24=11\\Rightarrow a_6=35+13=48$$</div>",
     "resolucion_img": ""
   },
   {
@@ -216,7 +216,7 @@
     ],
     "respuesta": "C) 10",
     "resolucion": "El numerador es una diferencia de cuadrados. Se factoriza y se cancela el factor x − 3, permitido porque x es distinto de 3; luego se reemplaza x = 7.",
-    "resolucion_latex": "$$E=\\frac{(x-3)(x+3)}{x-3}=x+3,\\qquad E(7)=10$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$E=\\frac{(x-3)(x+3)}{x-3}=x+3,\\qquad E(7)=10$$</div>",
     "resolucion_img": ""
   },
   {
@@ -236,7 +236,7 @@
     ],
     "respuesta": "A) 200",
     "resolucion": "Al descontar el costo fijo de preparación, quedan S/ 70 correspondientes a las páginas. Al dividir ese importe entre S/ 0,35 por página, se obtienen 200 páginas.",
-    "resolucion_latex": "$$18+0.35x=88\\Rightarrow0.35x=70\\Rightarrow x=200$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$18+0.35x=88\\Rightarrow0.35x=70\\Rightarrow x=200$$</div>",
     "resolucion_img": ""
   },
   {
@@ -256,7 +256,7 @@
     ],
     "respuesta": "A) 10",
     "resolucion": "Si m y n son las cantidades de botellas de mango y naranja, su suma es 22 y el ingreso es 5m + 3n = 86. Al resolver, m = 10.",
-    "resolucion_latex": "$$m+n=22,\\quad5m+3n=86\\\\n=22-m\\Rightarrow5m+3(22-m)=86\\Rightarrow m=10$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$m+n=22,\\quad5m+3n=86\\\\ n=22-m\\Rightarrow5m+3(22-m)=86\\Rightarrow m=10$$</div>",
     "resolucion_img": ""
   },
   {
@@ -276,7 +276,7 @@
     ],
     "respuesta": "C) 20 m",
     "resolucion": "Si el ancho es x, el largo es x + 4. La solución positiva de la ecuación de área es x = 8; por tanto, el largo mide 12 m y la suma es 20 m.",
-    "resolucion_latex": "$$x(x+4)=96\\Rightarrow x^2+4x-96=0\\Rightarrow(x-8)(x+12)=0\\\\x=8,\\quad x+4=12,\\quad8+12=20$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$x(x+4)=96\\Rightarrow x^2+4x-96=0\\Rightarrow(x-8)(x+12)=0\\\\ x=8,\\quad x+4=12,\\quad8+12=20$$</div>",
     "resolucion_img": ""
   },
   {
@@ -316,7 +316,7 @@
     ],
     "respuesta": "B) 10 minutos",
     "resolucion": "La cantidad de agua después de t minutos es 600 − 35t. Al igualar esta expresión a 250, se obtiene que deben transcurrir 10 minutos.",
-    "resolucion_latex": "$$A(t)=600-35t,\\qquad600-35t=250\\Rightarrow35t=350\\Rightarrow t=10$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$A(t)=600-35t,\\qquad600-35t=250\\Rightarrow35t=350\\Rightarrow t=10$$</div>",
     "resolucion_img": ""
   },
   {
@@ -336,7 +336,7 @@
     ],
     "respuesta": "D) 20 mg",
     "resolucion": "En 12 horas transcurren cuatro periodos de 3 horas. La cantidad se multiplica cuatro veces por 1/2, por lo que queda la dieciseisava parte del valor inicial.",
-    "resolucion_latex": "$$n=\\frac{12}{3}=4,\\qquad320\\left(\\frac12\\right)^4=\\frac{320}{16}=20\\text{ mg}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$n=\\frac{12}{3}=4,\\qquad320\\left(\\frac12\\right)^4=\\frac{320}{16}=20\\text{ mg}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -356,7 +356,7 @@
     ],
     "respuesta": "D) 23",
     "resolucion": "Se eleva al cuadrado la igualdad dada. El término doble es 2 porque x multiplicado por 1/x es 1; al restarlo de 25 se obtiene 23.",
-    "resolucion_latex": "$$\\left(x+\\frac1x\\right)^2=x^2+2+\\frac1{x^2}=25\\Rightarrow x^2+\\frac1{x^2}=23$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\left(x+\\frac1x\\right)^2=x^2+2+\\frac1{x^2}=25\\Rightarrow x^2+\\frac1{x^2}=23$$</div>",
     "resolucion_img": ""
   },
   {
@@ -376,7 +376,7 @@
     ],
     "respuesta": "C) 2,16 m³",
     "resolucion": "La capacidad total es el producto de las tres dimensiones: 2,88 m³. El 75 % de dicha capacidad equivale a 2,16 m³.",
-    "resolucion_latex": "$$V=2.4(1.5)(0.8)=2.88\\text{ m}^3,\\qquad V_{agua}=0.75(2.88)=2.16\\text{ m}^3$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$V=2.4(1.5)(0.8)=2.88\\text{ m}^3,\\qquad V_{agua}=0.75(2.88)=2.16\\text{ m}^3$$</div>",
     "resolucion_img": ""
   },
   {
@@ -436,7 +436,7 @@
     ],
     "respuesta": "C) \\(64\\pi\\text{ m}^2\\)",
     "resolucion": "El área de la pista es la diferencia entre las áreas del círculo mayor y del menor. Se restan los cuadrados de sus radios y se multiplica por π.",
-    "resolucion_latex": "$$A=\\pi(10^2-6^2)=\\pi(100-36)=64\\pi\\text{ m}^2$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$A=\\pi(10^2-6^2)=\\pi(100-36)=64\\pi\\text{ m}^2$$</div>",
     "resolucion_img": ""
   },
   {
@@ -456,7 +456,7 @@
     ],
     "respuesta": "D) 51,6 m",
     "resolucion": "Con un ángulo de 45°, la diferencia de altura entre los ojos y la cima es igual a la distancia horizontal: 50 m. Se agrega la altura de los ojos.",
-    "resolucion_latex": "$$\\tan45^\\circ=\\frac{H-1.6}{50}=1\\Rightarrow H-1.6=50\\Rightarrow H=51.6\\text{ m}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\tan45^\\circ=\\frac{H-1.6}{50}=1\\Rightarrow H-1.6=50\\Rightarrow H=51.6\\text{ m}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -476,7 +476,7 @@
     ],
     "respuesta": "C) 12",
     "resolucion": "El ángulo exterior mide 180° − 150° = 30°. La suma de los ángulos exteriores de cualquier polígono convexo es 360°, por lo que hay 12 lados.",
-    "resolucion_latex": "$$\\alpha_e=180^\\circ-150^\\circ=30^\\circ,\\qquad n=\\frac{360^\\circ}{30^\\circ}=12$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\alpha_e=180^\\circ-150^\\circ=30^\\circ,\\qquad n=\\frac{360^\\circ}{30^\\circ}=12$$</div>",
     "resolucion_img": ""
   },
   {
@@ -496,7 +496,7 @@
     ],
     "respuesta": "D) 24 unidades",
     "resolucion": "La longitud horizontal es 5 − (−2) = 7 y la vertical es 6 − 1 = 5. El perímetro es dos veces la suma de ambas longitudes.",
-    "resolucion_latex": "$$b=5-(-2)=7,\\quad h=6-1=5,\\quad P=2(7+5)=24$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$b=5-(-2)=7,\\quad h=6-1=5,\\quad P=2(7+5)=24$$</div>",
     "resolucion_img": ""
   },
   {
@@ -536,7 +536,7 @@
     ],
     "respuesta": "C) 15,44",
     "resolucion": "Se multiplica cada nota por su peso, se suman los productos y se divide entre la suma de los pesos. El cociente 139/9 se aproxima a 15,44.",
-    "resolucion_latex": "$$\\bar x=\\frac{15(4)+17(3)+14(2)}{4+3+2}=\\frac{139}{9}=15.444\\ldots\\approx15.44$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\bar x=\\frac{15(4)+17(3)+14(2)}{4+3+2}=\\frac{139}{9}=15.444\\ldots\\approx15.44$$</div>",
     "resolucion_img": ""
   },
   {
@@ -596,7 +596,7 @@
     ],
     "respuesta": "D) Ambos tienen media y mediana 14, pero el rango de B duplica al de A.",
     "resolucion": "Cada conjunto suma 70, así que ambas medias son 14, y el tercer dato de ambos es 14. El rango de A es 4 y el de B es 8.",
-    "resolucion_latex": "$$\\bar x_A=\\bar x_B=\\frac{70}{5}=14,\\quad Me_A=Me_B=14,\\quad R_A=4,\\ R_B=8$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\bar x_A=\\bar x_B=\\frac{70}{5}=14,\\quad Me_A=Me_B=14,\\quad R_A=4,\\ R_B=8$$</div>",
     "resolucion_img": ""
   },
   {
@@ -703,7 +703,7 @@
     "id": "BECA18_SIMULACRO_05_36",
     "curso": "Competencia Lectora",
     "tema": "Lectura de tablas",
-    "contexto": "Texto N.º 2\nBiblioteca de barrio: cuatro meses de actividad\n\nLa biblioteca registró movimientos mensuales para conocer cómo cambiaba el uso de sus servicios. En marzo amplió el horario de atención e inició dos clubes de lectura. Ese mismo mes también comenzó el año escolar.\n\n<table border=\"1\" cellpadding=\"6\" style=\"width:100%;border-collapse:collapse;text-align:center\"><thead><tr><th>Mes</th><th>Préstamos</th><th>Renovaciones</th><th>Devoluciones tardías</th><th>Asistentes a clubes</th></tr></thead><tbody><tr><td>Enero</td><td>320</td><td>48</td><td>64</td><td>35</td></tr><tr><td>Febrero</td><td>280</td><td>56</td><td>70</td><td>30</td></tr><tr><td>Marzo</td><td>410</td><td>62</td><td>41</td><td>68</td></tr><tr><td>Abril</td><td>450</td><td>71</td><td>36</td><td>82</td></tr></tbody></table>\n\nLa tabla muestra un aumento de préstamos y asistentes desde marzo, junto con una reducción del número de devoluciones tardías. Sin embargo, estos conteos no identifican si participaron las mismas personas ni indican cuántos libros debían devolverse cada mes. Por ello, no basta con comparar cantidades absolutas para afirmar que mejoró la puntualidad.\n\nTampoco puede atribuirse todo el cambio a los clubes o al nuevo horario: el inicio de clases pudo aumentar la demanda. La biblioteca decidió conservar los registros, calcular en adelante el porcentaje de retrasos sobre el total de devoluciones esperadas y comparar los mismos meses del año siguiente.",
+    "contexto": "Texto N.º 2\nBiblioteca de barrio: cuatro meses de actividad\n\nLa biblioteca registró movimientos mensuales para conocer cómo cambiaba el uso de sus servicios. En marzo amplió el horario de atención e inició dos clubes de lectura. Ese mismo mes también comenzó el año escolar.\n\n<div style=\"overflow-x:auto;-webkit-overflow-scrolling:touch\"><table border=\"1\" cellpadding=\"6\" style=\"width:100%;border-collapse:collapse;text-align:center\"><thead><tr><th>Mes</th><th>Préstamos</th><th>Renovaciones</th><th>Devoluciones tardías</th><th>Asistentes a clubes</th></tr></thead><tbody><tr><td>Enero</td><td>320</td><td>48</td><td>64</td><td>35</td></tr><tr><td>Febrero</td><td>280</td><td>56</td><td>70</td><td>30</td></tr><tr><td>Marzo</td><td>410</td><td>62</td><td>41</td><td>68</td></tr><tr><td>Abril</td><td>450</td><td>71</td><td>36</td><td>82</td></tr></tbody></table></div>\n\nLa tabla muestra un aumento de préstamos y asistentes desde marzo, junto con una reducción del número de devoluciones tardías. Sin embargo, estos conteos no identifican si participaron las mismas personas ni indican cuántos libros debían devolverse cada mes. Por ello, no basta con comparar cantidades absolutas para afirmar que mejoró la puntualidad.\n\nTampoco puede atribuirse todo el cambio a los clubes o al nuevo horario: el inicio de clases pudo aumentar la demanda. La biblioteca decidió conservar los registros, calcular en adelante el porcentaje de retrasos sobre el total de devoluciones esperadas y comparar los mismos meses del año siguiente.",
     "contexto_img": "",
     "pregunta": "¿En qué mes se registró la mayor cantidad de préstamos?",
     "pregunta_b64": "",

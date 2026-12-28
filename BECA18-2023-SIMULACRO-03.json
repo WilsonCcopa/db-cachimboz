@@ -16,7 +16,7 @@
     ],
     "respuesta": "C) 547",
     "resolucion": "El número de hojas deja residuo 7 al dividirse entre 12, 18 y 20. El mínimo común múltiplo es 180, así que las cantidades posibles son de la forma 180k + 7. Como las hojas son la mitad de las páginas, deben estar entre 250 y 600; el mayor valor posible es 547.",
-    "resolucion_latex": "$$\\operatorname{mcm}(12,18,20)=180,\\qquad H=180k+7,\\qquad H_{\\max}=3(180)+7=547$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\operatorname{mcm}(12,18,20)=180,\\qquad H=180k+7,\\qquad H_{\\max}=3(180)+7=547$$</div>",
     "resolucion_img": ""
   },
   {
@@ -36,7 +36,7 @@
     ],
     "respuesta": "B) 220",
     "resolucion": "Los ciclos completos duran 44 y 55 segundos. El primer instante positivo en el que comienzan juntas otra fase de apagado es el mínimo común múltiplo de ambos periodos: 220 segundos.",
-    "resolucion_latex": "$$T_1=10+34=44,\\quad T_2=10+45=55,\\quad \\operatorname{mcm}(44,55)=220$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$T_1=10+34=44,\\quad T_2=10+45=55,\\quad \\operatorname{mcm}(44,55)=220$$</div>",
     "resolucion_img": ""
   },
   {
@@ -56,7 +56,7 @@
     ],
     "respuesta": "C) 152",
     "resolucion": "Para obtener el menor número de trozos, cada uno debe tener la mayor longitud que divida exactamente a los tres rollos. Esa longitud es 8 m. Al dividir la longitud total entre 8 se obtienen 152 trozos.",
-    "resolucion_latex": "$$\\gcd(720,280,216)=8,\\qquad \\frac{720+280+216}{8}=152$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\gcd(720,280,216)=8,\\qquad \\frac{720+280+216}{8}=152$$</div>",
     "resolucion_img": ""
   },
   {
@@ -96,7 +96,7 @@
     ],
     "respuesta": "A) S/ 1640",
     "resolucion": "El monitor costó S/ 1040. Después de recibir S/ 840 se tenían S/ 2800, de modo que el regalo costó S/ 600. La suma gastada es S/ 1640.",
-    "resolucion_latex": "$$(3000-1960)+(1960+840-2200)=1040+600=1640$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$(3000-1960)+(1960+840-2200)=1040+600=1640$$</div>",
     "resolucion_img": ""
   },
   {
@@ -116,7 +116,7 @@
     ],
     "respuesta": "A) S/ 1000",
     "resolucion": "Sea T el sueldo del técnico. El médico gana 1,5T. Como ese sueldo también es 1,25 veces el de la enfermera, la enfermera gana 1,2T. Al sumar los tres sueldos se obtiene 3,7T = 3700.",
-    "resolucion_latex": "$$M=1.5T,\\quad E=\\frac{M}{1.25}=1.2T,\\quad 1.5T+1.2T+T=3700\\Rightarrow T=1000$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$M=1.5T,\\quad E=\\frac{M}{1.25}=1.2T,\\quad 1.5T+1.2T+T=3700\\Rightarrow T=1000$$</div>",
     "resolucion_img": ""
   },
   {
@@ -136,7 +136,7 @@
     ],
     "respuesta": "A) 2000",
     "resolucion": "La arista mínima del cubo debe ser múltiplo de 20, 10 y 8; por ello mide 40 cm. El cociente entre los volúmenes indica que caben 40 cajitas, cada una con 50 mascarillas.",
-    "resolucion_latex": "$$a=\\operatorname{mcm}(20,10,8)=40,\\quad \\frac{40^3}{20\\cdot10\\cdot8}=40,\\quad 40\\cdot50=2000$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$a=\\operatorname{mcm}(20,10,8)=40,\\quad \\frac{40^3}{20\\cdot10\\cdot8}=40,\\quad 40\\cdot50=2000$$</div>",
     "resolucion_img": ""
   },
   {
@@ -156,7 +156,7 @@
     ],
     "respuesta": "C) \\(\\frac12\\)",
     "resolucion": "Hay ocho resultados equiprobables para el sexo de tres crías. Son favorables los tres casos con exactamente dos machos y el caso con tres machos: cuatro de ocho.",
-    "resolucion_latex": "$$P(X\\ge2)=\\binom32\\left(\\frac12\\right)^3+\\binom33\\left(\\frac12\\right)^3=\\frac48=\\frac12$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$P(X\\ge2)=\\binom32\\left(\\frac12\\right)^3+\\binom33\\left(\\frac12\\right)^3=\\frac48=\\frac12$$</div>",
     "resolucion_img": ""
   },
   {
@@ -176,7 +176,7 @@
     ],
     "respuesta": "A) 0,575",
     "resolucion": "Se aplica la probabilidad total, ponderando la aprobación de cada grupo por su proporción dentro del curso.",
-    "resolucion_latex": "$$P(A)=\\frac{30}{40}(0.70)+\\frac{10}{40}(0.20)=0.525+0.05=0.575$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$P(A)=\\frac{30}{40}(0.70)+\\frac{10}{40}(0.20)=0.525+0.05=0.575$$</div>",
     "resolucion_img": ""
   },
   {
@@ -196,7 +196,7 @@
     ],
     "respuesta": "C) 24 %",
     "resolucion": "El 60 % llegó a la entrevista y se dividió en dos grupos de 30 % del total. Se suman los aprobados en cada grupo.",
-    "resolucion_latex": "$$0.30(0.35)+0.30(0.45)=0.105+0.135=0.24=24\\%$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$0.30(0.35)+0.30(0.45)=0.105+0.135=0.24=24\\%$$</div>",
     "resolucion_img": ""
   },
   {
@@ -216,7 +216,7 @@
     ],
     "respuesta": "D) \\(x^2-x+1\\)",
     "resolucion": "Al multiplicar q(x) por x² − x + 1 se recupera exactamente p(x), por lo que la división es exacta y ese factor es el cociente.",
-    "resolucion_latex": "$$q(x)(x^2-x+1)=x^6+2x^4+2x^2+1=p(x)$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$q(x)(x^2-x+1)=x^6+2x^4+2x^2+1=p(x)$$</div>",
     "resolucion_img": ""
   },
   {
@@ -236,7 +236,7 @@
     ],
     "respuesta": "B) 8",
     "resolucion": "Si ganó g partidas, perdió 12 − g. La ganancia neta permite plantear una ecuación lineal.",
-    "resolucion_latex": "$$10g-4(12-g)=64\\Rightarrow14g=112\\Rightarrow g=8$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$10g-4(12-g)=64\\Rightarrow14g=112\\Rightarrow g=8$$</div>",
     "resolucion_img": ""
   },
   {
@@ -256,7 +256,7 @@
     ],
     "respuesta": "A) 655",
     "resolucion": "Para maximizar el número de archivos se toma el tamaño mínimo, 50 MB. La capacidad total es 32 768 MB y caben 655 archivos completos.",
-    "resolucion_latex": "$$32\\cdot1024=32768\\text{ MB},\\qquad \\left\\lfloor\\frac{32768}{50}\\right\\rfloor=655$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$32\\cdot1024=32768\\text{ MB},\\qquad \\left\\lfloor\\frac{32768}{50}\\right\\rfloor=655$$</div>",
     "resolucion_img": ""
   },
   {
@@ -276,7 +276,7 @@
     ],
     "respuesta": "D) \\(\\frac{8}{15}\\)",
     "resolucion": "Cada radicando del numerador puede expresarse usando el factor común 15^x + 1. Al dividir por el denominador, los términos se reducen a 1/5 y 1/3.",
-    "resolucion_latex": "$$\\sqrt[x]{3^x+5^{-x}}=\\frac{\\sqrt[x]{15^x+1}}5,\\quad \\sqrt[x]{3^{-x}+5^x}=\\frac{\\sqrt[x]{15^x+1}}3\\Rightarrow E=\\frac15+\\frac13=\\frac8{15}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\sqrt[x]{3^x+5^{-x}}=\\frac{\\sqrt[x]{15^x+1}}5,\\quad \\sqrt[x]{3^{-x}+5^x}=\\frac{\\sqrt[x]{15^x+1}}3\\Rightarrow E=\\frac15+\\frac13=\\frac8{15}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -296,7 +296,7 @@
     ],
     "respuesta": "C) 1025",
     "resolucion": "Se sustituyen 5 y 10 en la función y se usa la relación de la tabla. Esto permite hallar b = 6; luego se evalúa f(35).",
-    "resolucion_latex": "$$100-10b+10=10(25-5b+10)\\Rightarrow b=6,\\qquad f(35)=35^2-6(35)+10=1025$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$100-10b+10=10(25-5b+10)\\Rightarrow b=6,\\qquad f(35)=35^2-6(35)+10=1025$$</div>",
     "resolucion_img": ""
   },
   {
@@ -316,7 +316,7 @@
     ],
     "respuesta": "A) 421",
     "resolucion": "Sea x el total semanal. La cantidad pendiente es x − 90. Al resolver la desigualdad y combinarla con x < 427, el menor entero posible es 421.",
-    "resolucion_latex": "$$x-90>\\frac35x+78\\Rightarrow\\frac25x>168\\Rightarrow x>420\\Rightarrow x_{\\min}=421$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$x-90>\\frac35x+78\\Rightarrow\\frac25x>168\\Rightarrow x>420\\Rightarrow x_{\\min}=421$$</div>",
     "resolucion_img": ""
   },
   {
@@ -325,18 +325,18 @@
     "tema": "Inecuaciones",
     "contexto": "",
     "contexto_img": "",
-    "pregunta": "Un comerciante tiene 3000 unidades de un producto que hoy cuesta $ 5 y cuyo precio aumentará $ 0,50 el próximo mes. Desea que el ingreso total no sea menor que $ 15 900. ¿Cuál es el ingreso máximo que puede obtener por la venta al precio actual?",
+    "pregunta": "Un comerciante tiene 3000 unidades de un producto que hoy cuesta <span>$</span> 5 y cuyo precio aumentará <span>$</span> 0,50 el próximo mes. Desea que el ingreso total no sea menor que <span>$</span> 15 900. ¿Cuál es el ingreso máximo que puede obtener por la venta al precio actual?",
     "pregunta_b64": "",
     "pregunta_img": "",
     "opciones": [
-      "A) $ 5995",
-      "B) $ 6000",
-      "C) $ 6005",
-      "D) $ 4000"
+      "<span>A) $ 5995</span>",
+      "<span>B) $ 6000</span>",
+      "<span>C) $ 6005</span>",
+      "<span>D) $ 4000</span>"
     ],
-    "respuesta": "B) $ 6000",
-    "resolucion": "Si vende x unidades ahora, las restantes se venderán a $ 5,50. La condición exige que x no exceda 1200; por tanto, el mayor ingreso posible al precio actual es $ 6000.",
-    "resolucion_latex": "$$5x+5.5(3000-x)\\ge15900\\Rightarrow x\\le1200,\\qquad 5(1200)=6000$$",
+    "respuesta": "<span>B) $ 6000</span>",
+    "resolucion": "Si vende x unidades ahora, las restantes se venderán a <span>$</span> 5,50. La condición exige que x no exceda 1200; por tanto, el mayor ingreso posible al precio actual es <span>$</span> 6000.",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$5x+5.5(3000-x)\\ge15900\\Rightarrow x\\le1200,\\qquad 5(1200)=6000$$</div>",
     "resolucion_img": ""
   },
   {
@@ -356,7 +356,7 @@
     ],
     "respuesta": "B) 38",
     "resolucion": "Al reducir la ecuación se obtiene x² = 20. Se reemplaza este valor directamente en la expresión solicitada.",
-    "resolucion_latex": "$$\\frac{(x-2)^2+(x+2)^2}{x^2-4}=3\\Rightarrow2x^2+8=3x^2-12\\Rightarrow x^2=20,\\qquad x^4-19x^2+18=400-380+18=38$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\frac{(x-2)^2+(x+2)^2}{x^2-4}=3\\Rightarrow2x^2+8=3x^2-12\\Rightarrow x^2=20,\\qquad x^4-19x^2+18=400-380+18=38$$</div>",
     "resolucion_img": ""
   },
   {
@@ -376,7 +376,7 @@
     ],
     "respuesta": "A) 5500 cm²",
     "resolucion": "Sea w el ancho de la lámina; su largo es w + 45. La base de la caja mide (w − 30) por (w + 15) y su altura es 15. La solución positiva es w = 55, por lo que el largo es 100.",
-    "resolucion_latex": "$$15(w-30)(w+15)=26250\\Rightarrow(w-30)(w+15)=1750\\Rightarrow w=55,\\qquad A=55(55+45)=5500\\text{ cm}^2$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$15(w-30)(w+15)=26250\\Rightarrow(w-30)(w+15)=1750\\Rightarrow w=55,\\qquad A=55(55+45)=5500\\text{ cm}^2$$</div>",
     "resolucion_img": ""
   },
   {
@@ -396,7 +396,7 @@
     ],
     "respuesta": "A) 8",
     "resolucion": "Sea u el peso de un cubo y s el de una esfera. Las balanzas dan 2 = 2u + s y 3 + u = 2s. Al resolver, u = 0,2 y s = 1,6; por ello una esfera pesa lo mismo que ocho cubos.",
-    "resolucion_latex": "$$2=2u+s,\\quad3+u=2s\\Rightarrow u=\\frac15,\\ s=\\frac85\\Rightarrow\\frac{s}{u}=8$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$2=2u+s,\\quad3+u=2s\\Rightarrow u=\\frac15,\\ s=\\frac85\\Rightarrow\\frac{s}{u}=8$$</div>",
     "resolucion_img": ""
   },
   {
@@ -416,7 +416,7 @@
     ],
     "respuesta": "D) \\(450\\pi\\text{ cm}^3\\)",
     "resolucion": "El volumen total es 2250π cm³. Se consumieron 16 de 20 porciones, así que quedó la quinta parte del volumen.",
-    "resolucion_latex": "$$V=\\pi(15)^2(10)=2250\\pi,\\qquad V_{\\text{sobrante}}=\\frac4{20}(2250\\pi)=450\\pi\\text{ cm}^3$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$V=\\pi(15)^2(10)=2250\\pi,\\qquad V_{\\text{sobrante}}=\\frac4{20}(2250\\pi)=450\\pi\\text{ cm}^3$$</div>",
     "resolucion_img": ""
   },
   {
@@ -436,7 +436,7 @@
     ],
     "respuesta": "C) \\(\\frac{2400}{49}\\)",
     "resolucion": "El otro cateto mide 12. El lado del cuadrado inscrito en el ángulo recto es ab/(a+b) = 48/7. La suma de los dos triángulos es el área del triángulo grande menos el área del cuadrado.",
-    "resolucion_latex": "$$b=\\sqrt{20^2-16^2}=12,\\quad L=\\frac{12\\cdot16}{12+16}=\\frac{48}{7},\\qquad A=\\frac{12\\cdot16}{2}-\\left(\\frac{48}{7}\\right)^2=\\frac{2400}{49}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$b=\\sqrt{20^2-16^2}=12,\\quad L=\\frac{12\\cdot16}{12+16}=\\frac{48}{7},\\qquad A=\\frac{12\\cdot16}{2}-\\left(\\frac{48}{7}\\right)^2=\\frac{2400}{49}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -456,7 +456,7 @@
     ],
     "respuesta": "A) 54",
     "resolucion": "Se aplica el teorema de Pitágoras y se toma la solución positiva x = 5. Los catetos miden 9 y 12, por lo que el área es 54.",
-    "resolucion_latex": "$$(2x-1)^2+[2(x+1)]^2=(3x)^2\\Rightarrow x=5,\\qquad A=\\frac{9\\cdot12}{2}=54$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$(2x-1)^2+[2(x+1)]^2=(3x)^2\\Rightarrow x=5,\\qquad A=\\frac{9\\cdot12}{2}=54$$</div>",
     "resolucion_img": ""
   },
   {
@@ -476,7 +476,7 @@
     ],
     "respuesta": "A) 32",
     "resolucion": "La hipotenusa mide 8. Por las relaciones métricas, cada cateto al cuadrado es el producto de la hipotenusa por su proyección sobre ella.",
-    "resolucion_latex": "$$AB^2=BD\\cdot BC=2\\cdot8=16,\\quad AC^2=DC\\cdot BC=6\\cdot8=48,\\quad AC^2-AB^2=32$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$AB^2=BD\\cdot BC=2\\cdot8=16,\\quad AC^2=DC\\cdot BC=6\\cdot8=48,\\quad AC^2-AB^2=32$$</div>",
     "resolucion_img": ""
   },
   {
@@ -496,7 +496,7 @@
     ],
     "respuesta": "B) 134 m",
     "resolucion": "Al comparar el área del cuadrado exterior con el rectángulo interior se obtiene un lado exterior de 23 m. En el contorno en forma de U, el borde exterior mide 3x + 4 y el borde interior mide 3x − 8; su suma es 134 m.",
-    "resolucion_latex": "$$x^2-(x-4)(x-2)=130\\Rightarrow6x-8=130\\Rightarrow x=23,\\qquad P=(3x+4)+(3x-8)=6x-4=134\\text{ m}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$x^2-(x-4)(x-2)=130\\Rightarrow6x-8=130\\Rightarrow x=23,\\qquad P=(3x+4)+(3x-8)=6x-4=134\\text{ m}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -516,7 +516,7 @@
     ],
     "respuesta": "A) 16 m",
     "resolucion": "Si R y r son los radios, el área de la corona da R² − r² = 64. La perpendicular desde el centro a la cuerda la biseca; por Pitágoras, la mitad de AB mide 8.",
-    "resolucion_latex": "$$\\pi(R^2-r^2)=64\\pi\\Rightarrow R^2-r^2=64,\\qquad \\frac{AB}{2}=\\sqrt{R^2-r^2}=8\\Rightarrow AB=16\\text{ m}$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\pi(R^2-r^2)=64\\pi\\Rightarrow R^2-r^2=64,\\qquad \\frac{AB}{2}=\\sqrt{R^2-r^2}=8\\Rightarrow AB=16\\text{ m}$$</div>",
     "resolucion_img": ""
   },
   {
@@ -536,7 +536,7 @@
     ],
     "respuesta": "A) 7 cm²",
     "resolucion": "Se ubica el cuadrado en el plano: A(0,0), B(4,0), C(4,4), D(0,4). Así, M(4,2), N(2,1) y P(3,2,5). La fórmula del polígono para A-N-P-D da un área de 7 cm².",
-    "resolucion_latex": "$$A(0,0),\\ N(2,1),\\ P\\left(3,\\frac52\\right),\\ D(0,4)\\Rightarrow \\text{Área}=\\frac12|17-3|=7\\text{ cm}^2$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$A(0,0),\\ N(2,1),\\ P\\left(3,\\frac52\\right),\\ D(0,4)\\Rightarrow \\text{Área}=\\frac12|17-3|=7\\text{ cm}^2$$</div>",
     "resolucion_img": ""
   },
   {
@@ -576,7 +576,7 @@
     ],
     "respuesta": "A) 39 cm²",
     "resolucion": "La hipotenusa mide 13 y la altura es la media geométrica de los dos segmentos, es decir, 6. El área es la mitad del producto de la hipotenusa por la altura.",
-    "resolucion_latex": "$$c=4+9=13,\\quad h=\\sqrt{4\\cdot9}=6,\\quad A=\\frac{13\\cdot6}{2}=39\\text{ cm}^2$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$c=4+9=13,\\quad h=\\sqrt{4\\cdot9}=6,\\quad A=\\frac{13\\cdot6}{2}=39\\text{ cm}^2$$</div>",
     "resolucion_img": ""
   },
   {
@@ -596,7 +596,7 @@
     ],
     "respuesta": "C) 15°",
     "resolucion": "De la figura se obtiene α + x = 45°. Como BM es mediana, AM = MC; al comparar los dos triángulos formados y aplicar la ley de senos resulta α = 30°. Por tanto, x = 15°.",
-    "resolucion_latex": "$$\\alpha+x=45^\\circ,\\qquad \\frac{\\sin x}{\\sin\\alpha}=\\frac{\\sin\\alpha}{\\sin(135^\\circ-\\alpha)}\\Rightarrow\\alpha=30^\\circ\\Rightarrow x=15^\\circ$$",
+    "resolucion_latex": "<div style=\"overflow-x:auto;overflow-y:hidden;padding-bottom:7px\">$$\\alpha+x=45^\\circ,\\qquad \\frac{\\sin x}{\\sin\\alpha}=\\frac{\\sin\\alpha}{\\sin(135^\\circ-\\alpha)}\\Rightarrow\\alpha=30^\\circ\\Rightarrow x=15^\\circ$$</div>",
     "resolucion_img": ""
   },
   {
@@ -1200,4 +1200,3 @@
     "resolucion_img": ""
   }
 ]
-
